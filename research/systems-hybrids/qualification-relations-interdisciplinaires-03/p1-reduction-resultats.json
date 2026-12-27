@@ -1,0 +1,21 @@
+{
+  "scalarComparisons": 39032,
+  "matrixComparisons": 21609,
+  "examples": [
+    {
+      "x": "1/4",
+      "fixedInnovationC5": "341/512",
+      "thermalC5": "1023/1792"
+    },
+    {
+      "x": "1/2",
+      "fixedInnovationC5": "31/48",
+      "thermalC5": "31/48"
+    },
+    {
+      "x": "3/4",
+      "fixedInnovationC5": "781/1536",
+      "thermalC5": "781/1280"
+    }
+  ]
+}
