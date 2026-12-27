@@ -1,0 +1,43 @@
+{
+  "sources": 65,
+  "observed": 40,
+  "prospective": 25,
+  "historical_rows": 66,
+  "alias": "R01 = O33",
+  "rows": 65,
+  "unique": 65,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "historical_mismatch": [],
+  "historical_status": {
+    "ARCH": 43,
+    "Q-CARB": 2,
+    "Q-IF": 5,
+    "SUSP": 15
+  },
+  "status": {
+    "AR": 41,
+    "Q-CARB": 2,
+    "Q-IF": 5,
+    "S": 16,
+    "X": 1
+  },
+  "groups": {
+    "G01": 5,
+    "G02": 4,
+    "G03": 6,
+    "G04": 3,
+    "G05": 2,
+    "G06": 3,
+    "G07": 5,
+    "G08": 3,
+    "G09": 7,
+    "G10": 8,
+    "G11": 6,
+    "G12": 5,
+    "G13": 4,
+    "G14": 2,
+    "G15": 2
+  }
+}
