@@ -1,0 +1,167 @@
+{
+  "tests": {
+    "DAG": {
+      "cases": 82944,
+      "checks": 165888,
+      "bad": 0,
+      "edgeFalse": 840,
+      "robustCount": 5854,
+      "possibleCount": 29724,
+      "configs": 1296,
+      "worldCount": 456976
+    },
+    "directedSample": {
+      "cases": 20736,
+      "checks": 41472,
+      "bad": 0,
+      "edgeFalse": 165,
+      "robustCount": 6254,
+      "possibleCount": 10813,
+      "configs": 1296,
+      "worldCount": 456976,
+      "seed": 1892273259
+    }
+  },
+  "empirical": {
+    "sourceBlobSha": "ce9fd83aec4b83df5f980a776be6af8d92a73397",
+    "genotypes": 32,
+    "paths": 120,
+    "nReplicatesReported": 12,
+    "counts": [
+      {
+        "k": {
+          "p": 0,
+          "q": 1
+        },
+        "guaranteed": 86,
+        "possible": 86,
+        "edgePossible": 86,
+        "robustExistence": true,
+        "possibleExistence": true
+      },
+      {
+        "k": {
+          "p": 1,
+          "q": 4
+        },
+        "guaranteed": 49,
+        "possible": 108,
+        "edgePossible": 108,
+        "robustExistence": true,
+        "possibleExistence": true
+      },
+      {
+        "k": {
+          "p": 1,
+          "q": 2
+        },
+        "guaranteed": 28,
+        "possible": 114,
+        "edgePossible": 114,
+        "robustExistence": true,
+        "possibleExistence": true
+      },
+      {
+        "k": {
+          "p": 1,
+          "q": 1
+        },
+        "guaranteed": 2,
+        "possible": 120,
+        "edgePossible": 120,
+        "robustExistence": true,
+        "possibleExistence": true
+      },
+      {
+        "k": {
+          "p": 51,
+          "q": 47
+        },
+        "guaranteed": 0,
+        "possible": 120,
+        "edgePossible": 120,
+        "robustExistence": false,
+        "possibleExistence": true
+      },
+      {
+        "k": {
+          "p": 2,
+          "q": 1
+        },
+        "guaranteed": 0,
+        "possible": 120,
+        "edgePossible": 120,
+        "robustExistence": false,
+        "possibleExistence": true
+      },
+      {
+        "k": {
+          "p": 3,
+          "q": 1
+        },
+        "guaranteed": 0,
+        "possible": 120,
+        "edgePossible": 120,
+        "robustExistence": false,
+        "possibleExistence": true
+      }
+    ],
+    "guaranteedThreshold": {
+      "p": 51,
+      "q": 47
+    },
+    "witnesses": [
+      [
+        0,
+        8,
+        24,
+        25,
+        27,
+        31
+      ],
+      [
+        0,
+        8,
+        24,
+        25,
+        29,
+        31
+      ]
+    ],
+    "cut": {
+      "S": [
+        0,
+        2,
+        4,
+        8,
+        6,
+        18,
+        20,
+        10,
+        12,
+        24,
+        22,
+        14,
+        26,
+        28,
+        30
+      ],
+      "edges": 16,
+      "maxRatio": {
+        "u": 24,
+        "v": 25,
+        "p": 51,
+        "q": 47
+      },
+      "targetExcluded": true
+    },
+    "allPossibleThreshold": {
+      "p": 39,
+      "q": 41
+    },
+    "anyPossibleThreshold": {
+      "p": -51,
+      "q": 47
+    }
+  }
+}
