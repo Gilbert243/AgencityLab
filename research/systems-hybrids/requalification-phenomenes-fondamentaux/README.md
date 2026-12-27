@@ -135,3 +135,7 @@ JERPAT-9 ne représente pas une observation. On peut y mettre des cycles cachés
 ## 8. Clôture
 
 Les 65 fiches, la diversification de huit fiches, le registre des éliminations, la classification, les preuves, les programmes et sorties, les références et la contre-expertise sont conservés sur la branche dédiée. Quatre axes et deux reproductions du coordinateur, pas quatre copies d'un même inventaire. L'objectif d'enrichir réellement la diversité avant équations a été suivi, avec des épreuves hors champ de l'autonomie. L'étape théorique et numérique est clôturée au regard des moyens disponibles. Aucune prépublication issue de cette campagne seule, aucune nouvelle campagne automatique, aucune modification de main ni de la théorie historique. 
+
+## Suite d'orientation — cartographie des portes d'entrée
+
+Le mandat suivant a distingué la sélection des véritables problèmes scientifiques de la recherche immédiate de solutions. Voir [Cartographie des portes d'entrée scientifiques](CARTOGRAPHIE-PORTES-ENTREE-SCIENTIFIQUES.md) : 13 orientations argumentées, affectation des 73 fiches sans doublon, 18 groupes préservés, enjeux et degrés de qualification. Aucune investigation de résolution, nouveau théorème, modification du formalisme de l'agencité ou nouveau programme engagé. Les décisions historiques de cette campagne restent intactes.
