@@ -22,6 +22,8 @@ Ce dossier accueille les recherches concernant la théorie de l'Agencité, ses q
 - [JERPAT-9](systems-hybrids/02-JERPAT-9-REFERENTIEL.md) : objet permanent d'expériences de pensée.
 - [Campagne de recensement et sélection — 27 décembre 2026](systems-hybrids/recensement-phenomenes-2026-12-27/README.md) : inventaires, contre-expertise, arbitrage ; aucune revendication de nouvelle loi.
 
+- [Deuxième campagne — relations fondamentales entre les sciences](systems-hybrids/relations-fondamentales-2026-12-27/README.md) : 65 fiches réexaminées, deux frontières conditionnelles, épreuves et arbitrage.
+
 ## Organisation de travail
 - main contient les méthodes consolidées, rapports, résultats positifs et négatifs qualifiés, et études clairement étiquetées.
 - Une branche `research/<identifiant>` peut isoler une investigation lourde, une hypothèse ou un changement du code; fusion après revue. Ne pas créer de branche vide ni modifier les équations canoniques pour faire passer un test.
