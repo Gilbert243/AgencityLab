@@ -19,6 +19,8 @@ Ce dossier accueille les recherches concernant la théorie de l'Agencité, ses q
 ## Études initiales
 - [Phénomènes et contraintes des systèmes hybrides](systems-hybrids/00-ETUDE-PHENOMENES-CONTRAINTES.md) : revue exploratoire, pas une validation expérimentale de la théorie.
 - [Cartographie des convergences](systems-hybrids/01-CARTOGRAPHIE-CONVERGENCES.md) : photographie prospective initiale, non exhaustive.
+- [JERPAT-9](systems-hybrids/02-JERPAT-9-REFERENTIEL.md) : objet permanent d'expériences de pensée.
+- [Campagne de recensement et sélection — 27 décembre 2026](systems-hybrids/recensement-phenomenes-2026-12-27/README.md) : inventaires, contre-expertise, arbitrage ; aucune revendication de nouvelle loi.
 
 ## Organisation de travail
 - main contient les méthodes consolidées, rapports, résultats positifs et négatifs qualifiés, et études clairement étiquetées.
