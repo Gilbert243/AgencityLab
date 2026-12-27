@@ -1,0 +1,57 @@
+{
+  "booleanFunctions": 272,
+  "terminalCases": 6336,
+  "terminalComparisons": 80768,
+  "staticDominanceChecks": 80768,
+  "bayesComparisons": 80768,
+  "bayesDominanceChecks": 80768,
+  "bayesStrictVsNative": 66096,
+  "multiHorizonCases": 100,
+  "multiFunctionCases": 1536,
+  "multiFunctionChecks": 91136,
+  "decisionCases": 180,
+  "decisionChecks": 10680,
+  "mixingKernelChecks": 8192,
+  "graphCount": 1094,
+  "graphChecks": 163550,
+  "degreeFailureCases": 30,
+  "quadraticChecks": 624,
+  "hardnessChecks": 9313,
+  "example": {
+    "K23sameRates": [
+      {
+        "T": 1,
+        "s": 0.8,
+        "r": 0.5,
+        "allHubs": 0.7,
+        "mixed": 0.6950000000000001
+      },
+      {
+        "T": 2,
+        "s": 0.6400000000000001,
+        "r": 0.25,
+        "allHubs": 0.5800000000000001,
+        "mixed": 0.58455
+      }
+    ],
+    "s": 0.8,
+    "r": 0.2,
+    "static1": 0.71,
+    "static2": 0.71,
+    "switch12": 0.74,
+    "K23": {
+      "short": {
+        "s": 0.9,
+        "r": 0.6,
+        "allHubs": 0.77,
+        "mixed": 0.7625
+      },
+      "long": {
+        "s": 0.8,
+        "r": 0.1,
+        "allHubs": 0.54,
+        "mixed": 0.575
+      }
+    }
+  }
+}
