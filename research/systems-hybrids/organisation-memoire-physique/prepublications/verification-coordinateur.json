@@ -1,0 +1,66 @@
+{
+  "uniformBoolean": {
+    "tests": 57344,
+    "mismatch": 0,
+    "maxGap": 1.1102230246251565e-16,
+    "byK": {
+      "0.02,0.11,1": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      },
+      "0.02,0.11,2": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      },
+      "0.03,0.4,1": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      },
+      "0.03,0.4,2": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      },
+      "0.1,0.11,1": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      },
+      "0.1,0.11,2": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      },
+      "0,0.2,1": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      },
+      "0,0.2,2": {
+        "count": 7168,
+        "schedules": 28,
+        "vertices": 3
+      }
+    },
+    "twoDeadline": {
+      "static1": 0.71,
+      "static2": 0.7100000000000001,
+      "adaptive": 0.74
+    }
+  },
+  "arbitraryPrior": {
+    "tests": 2800,
+    "mismatch": 0,
+    "maxGap": 2.220446049250313e-16,
+    "seed_end": 2812911516
+  },
+  "finiteDecision": {
+    "tests": 6300,
+    "mismatch": 0,
+    "maxGap": 2.220446049250313e-16,
+    "seed_end": 3064019863
+  }
+}
