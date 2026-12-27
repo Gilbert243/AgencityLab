@@ -1,0 +1,18 @@
+{
+  "seed_initial": 27122026,
+  "seed_final": 1261072122,
+  "checks": {
+    "gramian_chains": 55440,
+    "gramian_objective": 55440,
+    "reciprocal_decay": 197005,
+    "reciprocal_cayley": 5,
+    "snr_thresholds": 2000,
+    "snr_exact_variational": 302000,
+    "parity_reduction": 33804,
+    "adaptive_boolean_bound": 5120,
+    "blackwell_pair_entries": 160000,
+    "blackwell_decision_values": 10000
+  },
+  "total": 820814,
+  "note": "double precision, independent synthetic numerical checks; no physical measurements"
+}
