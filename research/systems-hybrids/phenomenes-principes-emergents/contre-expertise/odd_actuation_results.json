@@ -1,0 +1,79 @@
+{
+  "grid_checks": 12120,
+  "mismatches": 0,
+  "max_realpart_difference_quartic_vs_matrix": 0.00021911812628672145,
+  "max_static_matrix_error": 2.220446049250313e-16,
+  "ode_cases": [
+    {
+      "rho": 1,
+      "h": 1,
+      "eigen_growth": -0.2928932188134523,
+      "norm_growth_fit": -0.29289321869677454,
+      "final_norm": 3.983221414380194e-07,
+      "initial_norm": 1.14564392373896
+    },
+    {
+      "rho": 1,
+      "h": 1.9,
+      "eigen_growth": -0.025320565519103666,
+      "norm_growth_fit": -0.025320565523541352,
+      "final_norm": 0.28617526880242455,
+      "initial_norm": 1.14564392373896
+    },
+    {
+      "rho": 1,
+      "h": 2.1,
+      "eigen_growth": 0.024695076595959875,
+      "norm_growth_fit": 0.024695076587798452,
+      "final_norm": 3.5714090509479757,
+      "initial_norm": 1.14564392373896
+    },
+    {
+      "rho": 0.01,
+      "h": 3,
+      "eigen_growth": -0.9076762178677671,
+      "norm_growth_fit": -0.907676407989628,
+      "final_norm": 2.3329229967765465e-13,
+      "initial_norm": 1.14564392373896
+    },
+    {
+      "rho": 0.1,
+      "h": 3,
+      "eigen_growth": -0.18752479836183336,
+      "norm_growth_fit": -0.18752479842109632,
+      "final_norm": 0.00023224667916106907,
+      "initial_norm": 1.14564392373896
+    },
+    {
+      "rho": 1,
+      "h": 3,
+      "eigen_growth": 0.22474487139158905,
+      "norm_growth_fit": 0.22474487138594512,
+      "final_norm": 86821.04716295085,
+      "initial_norm": 1.14564392373896
+    },
+    {
+      "rho": 10,
+      "h": 3,
+      "eigen_growth": -0.0187524798361833,
+      "norm_growth_fit": -0.018752597189171095,
+      "final_norm": 0.27074690596344264,
+      "initial_norm": 1.14564392373896
+    },
+    {
+      "rho": 100,
+      "h": 3,
+      "eigen_growth": -0.009076762178677715,
+      "norm_growth_fit": -0.009077106747924722,
+      "final_norm": 0.4923640010463288,
+      "initial_norm": 1.14564392373896
+    }
+  ],
+  "at_rho_1_min_remaining_ratio": 0.8,
+  "suppression_target": {
+    "delta": 0.1,
+    "h_min": 19.949874371066198,
+    "rho_min": 0.002525284651613481,
+    "rho_max": 395.99496213667226
+  }
+}

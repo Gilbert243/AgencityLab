@@ -1,0 +1,207 @@
+{
+  "asymptotic_threshold": 1.793282132900761,
+  "thresholds": [
+    {
+      "epsilon": 0.01,
+      "threshold_n8192": 1.793327571350926,
+      "threshold_n1024": 1.7933275713696815
+    },
+    {
+      "epsilon": 0.05,
+      "threshold_n8192": 1.794419693873505,
+      "threshold_n1024": 1.7944196938736348
+    },
+    {
+      "epsilon": 0.1,
+      "threshold_n8192": 1.7978525141729196,
+      "threshold_n1024": 1.7978525141728723
+    },
+    {
+      "epsilon": 0.2,
+      "threshold_n8192": 1.8118949460860856,
+      "threshold_n1024": 1.8118949460860818
+    },
+    {
+      "epsilon": 0.4,
+      "threshold_n8192": 1.8737007214907424,
+      "threshold_n1024": 1.8737007214907526
+    },
+    {
+      "epsilon": 0.6,
+      "threshold_n8192": 2.0041162503170153,
+      "threshold_n1024": 2.004116250317015
+    },
+    {
+      "epsilon": 0.8,
+      "threshold_n8192": 2.3022742166527137,
+      "threshold_n1024": 2.302274216652715
+    },
+    {
+      "epsilon": 0.9,
+      "threshold_n8192": 2.674966165593914,
+      "threshold_n1024": 2.6749661655939145
+    },
+    {
+      "epsilon": 0.95,
+      "threshold_n8192": 3.120687635926705,
+      "threshold_n1024": 3.1206876359267044
+    },
+    {
+      "epsilon": 0.99,
+      "threshold_n8192": 4.488606296699143,
+      "threshold_n1024": 4.488606296699143
+    }
+  ],
+  "arbitrary_waveforms": {
+    "two_level_asymmetric": {
+      "r_min": 0.2,
+      "r_max": 3.4,
+      "r_mean": 1.0,
+      "p": 0.5114083119567588,
+      "threshold": 0.780046546107744,
+      "negative_left": true,
+      "positive_right": true
+    },
+    "three_level": {
+      "r_min": 0.2,
+      "r_max": 2.0,
+      "r_mean": 1.0,
+      "p": 0.6666666666666666,
+      "threshold": 1.9991134269975777,
+      "negative_left": true,
+      "positive_right": true
+    },
+    "multiharmonic": {
+      "r_min": 0.5209618629751855,
+      "r_max": 1.62129411517943,
+      "r_mean": 1.0,
+      "p": 0.9461765950962852,
+      "threshold": 1.772337730107452,
+      "negative_left": true,
+      "positive_right": true
+    }
+  },
+  "tests": {
+    "threshold_grid_refinement": true,
+    "threshold_sign": true,
+    "work_equivalence": true,
+    "equal_mean_flow_no_improvement": true,
+    "optimal_pressure_dominates": true,
+    "arbitrary_waveform_sign": true,
+    "small_amplitude_expansion": true
+  },
+  "selected_rows": [
+    {
+      "epsilon": 0.8,
+      "Damkohler": 0.1,
+      "pressure_equal_power": 0.7745966692414833,
+      "mean_flow_equal_power": 1.2909944487358056,
+      "peak_flow_equal_power": 3.872978789460145,
+      "min_flow_equal_power": 0.43033153916814787,
+      "relative_gain_equal_power": -0.013322168379578225,
+      "relative_gain_equal_mean_flow": -0.03069191483987943,
+      "relative_gain_optimal_pressure": 0.003370719140397327,
+      "power_equal_power": 0.9999999999999999,
+      "power_equal_mean_flow": 0.6,
+      "power_optimal_pressure": 0.9999999999999999,
+      "peak_pressure_optimal": 1.5071674528262475,
+      "min_pressure_optimal": 0.3531967075219892
+    },
+    {
+      "epsilon": 0.8,
+      "Damkohler": 0.5,
+      "pressure_equal_power": 0.7745966692414833,
+      "mean_flow_equal_power": 1.2909944487358056,
+      "peak_flow_equal_power": 3.872978789460145,
+      "min_flow_equal_power": 0.43033153916814787,
+      "relative_gain_equal_power": -0.04601193397331016,
+      "relative_gain_equal_mean_flow": -0.1118854288100114,
+      "relative_gain_optimal_pressure": 0.0173412670082016,
+      "power_equal_power": 0.9999999999999999,
+      "power_equal_mean_flow": 0.6,
+      "power_optimal_pressure": 1.0,
+      "peak_pressure_optimal": 1.476389905651796,
+      "min_pressure_optimal": 0.36671060116890514
+    },
+    {
+      "epsilon": 0.8,
+      "Damkohler": 1,
+      "pressure_equal_power": 0.7745966692414833,
+      "mean_flow_equal_power": 1.2909944487358056,
+      "peak_flow_equal_power": 3.872978789460145,
+      "min_flow_equal_power": 0.43033153916814787,
+      "relative_gain_equal_power": -0.05437537996660102,
+      "relative_gain_equal_mean_flow": -0.15486666214832812,
+      "relative_gain_optimal_pressure": 0.035791492727234475,
+      "power_equal_power": 0.9999999999999999,
+      "power_equal_mean_flow": 0.6,
+      "power_optimal_pressure": 1.0,
+      "peak_pressure_optimal": 1.4323641128351894,
+      "min_pressure_optimal": 0.3850154820956318
+    },
+    {
+      "epsilon": 0.8,
+      "Damkohler": 2,
+      "pressure_equal_power": 0.7745966692414833,
+      "mean_flow_equal_power": 1.2909944487358056,
+      "peak_flow_equal_power": 3.872978789460145,
+      "min_flow_equal_power": 0.43033153916814787,
+      "relative_gain_equal_power": -0.01736336798697924,
+      "relative_gain_equal_mean_flow": -0.15790161374073397,
+      "relative_gain_optimal_pressure": 0.07504520253667213,
+      "power_equal_power": 0.9999999999999999,
+      "power_equal_mean_flow": 0.6,
+      "power_optimal_pressure": 1.0,
+      "peak_pressure_optimal": 1.3254493403667849,
+      "min_pressure_optimal": 0.42555801187236025
+    },
+    {
+      "epsilon": 0.8,
+      "Damkohler": 4,
+      "pressure_equal_power": 0.7745966692414833,
+      "mean_flow_equal_power": 1.2909944487358056,
+      "peak_flow_equal_power": 3.872978789460145,
+      "min_flow_equal_power": 0.43033153916814787,
+      "relative_gain_equal_power": 0.10032195425619261,
+      "relative_gain_equal_mean_flow": -0.09400291844293629,
+      "relative_gain_optimal_pressure": 0.1527308115844903,
+      "power_equal_power": 0.9999999999999999,
+      "power_equal_mean_flow": 0.6,
+      "power_optimal_pressure": 0.9999999999999999,
+      "peak_pressure_optimal": 1.0889488275241137,
+      "min_pressure_optimal": 0.5106935813114061
+    },
+    {
+      "epsilon": 0.8,
+      "Damkohler": 8,
+      "pressure_equal_power": 0.7745966692414833,
+      "mean_flow_equal_power": 1.2909944487358056,
+      "peak_flow_equal_power": 3.872978789460145,
+      "min_flow_equal_power": 0.43033153916814787,
+      "relative_gain_equal_power": 0.2330657456652523,
+      "relative_gain_equal_mean_flow": -0.02207649771003084,
+      "relative_gain_optimal_pressure": 0.24521716922365555,
+      "power_equal_power": 0.9999999999999999,
+      "power_equal_mean_flow": 0.6,
+      "power_optimal_pressure": 1.0,
+      "peak_pressure_optimal": 0.8783812455533933,
+      "min_pressure_optimal": 0.6318104611897316
+    },
+    {
+      "epsilon": 0.8,
+      "Damkohler": 16,
+      "pressure_equal_power": 0.7745966692414833,
+      "mean_flow_equal_power": 1.2909944487358056,
+      "peak_flow_equal_power": 3.872978789460145,
+      "min_flow_equal_power": 0.43033153916814787,
+      "relative_gain_equal_power": 0.28541596934063906,
+      "relative_gain_equal_mean_flow": -0.0011629117010945045,
+      "relative_gain_optimal_pressure": 0.28592175978368406,
+      "power_equal_power": 0.9999999999999999,
+      "power_equal_mean_flow": 0.6,
+      "power_optimal_pressure": 0.9999999999999998,
+      "peak_pressure_optimal": 0.791217523447968,
+      "min_pressure_optimal": 0.7363851167288452
+    }
+  ]
+}
