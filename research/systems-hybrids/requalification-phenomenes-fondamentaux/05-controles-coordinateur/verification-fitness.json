@@ -1,0 +1,68 @@
+{
+  "paths": 120,
+  "counts": [
+    {
+      "k": 0,
+      "guaranteed": 86,
+      "possible": 86
+    },
+    {
+      "k": 0.25,
+      "guaranteed": 49,
+      "possible": 108
+    },
+    {
+      "k": 0.5,
+      "guaranteed": 28,
+      "possible": 114
+    },
+    {
+      "k": 1,
+      "guaranteed": 2,
+      "possible": 120
+    },
+    {
+      "k": 2,
+      "guaranteed": 0,
+      "possible": 120
+    },
+    {
+      "k": 3,
+      "guaranteed": 0,
+      "possible": 120
+    }
+  ],
+  "kStar": 1.0851063829787233,
+  "witness": [
+    "00000",
+    "01000",
+    "11000",
+    "11001",
+    "11101",
+    "11111"
+  ],
+  "bottleneck": {
+    "u": "11000",
+    "v": "11001",
+    "numerator": 51,
+    "denominator": 47
+  },
+  "reachableAtThreshold": [
+    "00000",
+    "00010",
+    "00100",
+    "00110",
+    "01000",
+    "01010",
+    "01100",
+    "01110",
+    "10010",
+    "10100",
+    "10110",
+    "11000",
+    "11010",
+    "11100",
+    "11110"
+  ],
+  "targetReachable": false
+}

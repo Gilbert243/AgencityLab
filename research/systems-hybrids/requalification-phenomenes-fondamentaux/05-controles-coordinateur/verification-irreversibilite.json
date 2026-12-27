@@ -1,0 +1,116 @@
+{
+  "config": {
+    "c": 0.5,
+    "rates": [
+      1,
+      3
+    ],
+    "eps": [
+      0.5,
+      0.25,
+      0.1,
+      0.01,
+      0.001,
+      0.000001
+    ],
+    "steps": 200000,
+    "seedInitial": 20261227
+  },
+  "time": 79538.38594029906,
+  "macroChanges": 39902,
+  "events": [
+    39024,
+    121074
+  ],
+  "dwells": [
+    39294.82401724605,
+    40243.56192305372
+  ],
+  "rows": [
+    {
+      "eps": 0.5,
+      "stationaryEntropyRate": 0,
+      "empiricalEntropyRate": 0,
+      "clockwise": [
+        19418,
+        60379
+      ],
+      "counterclockwise": [
+        19606,
+        60695
+      ],
+      "sameObservationHash": 2295623211
+    },
+    {
+      "eps": 0.25,
+      "stationaryEntropyRate": 1.0986122886681098,
+      "empiricalEntropyRate": 1.0967837272866665,
+      "clockwise": [
+        29108,
+        90644
+      ],
+      "counterclockwise": [
+        9916,
+        30430
+      ],
+      "sameObservationHash": 2295623211
+    },
+    {
+      "eps": 0.1,
+      "stationaryEntropyRate": 3.5155593237379517,
+      "empiricalEntropyRate": 3.542205632198812,
+      "clockwise": [
+        35070,
+        109092
+      ],
+      "counterclockwise": [
+        3954,
+        11982
+      ],
+      "sameObservationHash": 2295623211
+    },
+    {
+      "eps": 0.01,
+      "stationaryEntropyRate": 9.006434906263795,
+      "empiricalEntropyRate": 9.07025969840141,
+      "clockwise": [
+        38631,
+        119918
+      ],
+      "counterclockwise": [
+        393,
+        1156
+      ],
+      "sameObservationHash": 2295623211
+    },
+    {
+      "eps": 0.001,
+      "stationaryEntropyRate": 13.785882538182513,
+      "empiricalEntropyRate": 13.871101296588325,
+      "clockwise": [
+        38978,
+        120941
+      ],
+      "counterclockwise": [
+        46,
+        133
+      ],
+      "sameObservationHash": 2295623211
+    },
+    {
+      "eps": 0.000001,
+      "stationaryEntropyRate": 27.630963853889316,
+      "empiricalEntropyRate": 27.808055092452975,
+      "clockwise": [
+        39024,
+        121073
+      ],
+      "counterclockwise": [
+        0,
+        1
+      ],
+      "sameObservationHash": 2295623211
+    }
+  ],
+  "note": "Coupling exact by construction; hash illustrative, not an independence test. Simulated jump process, not physical measurement."
+}
