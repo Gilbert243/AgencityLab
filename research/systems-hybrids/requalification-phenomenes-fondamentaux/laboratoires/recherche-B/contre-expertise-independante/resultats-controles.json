@@ -1,0 +1,58 @@
+{
+  "provenance": {
+    "date": "2026-12-28",
+    "runtime": "Python 3.13.5",
+    "method": "Execution locale de la premiere implementation independante (meme contrat, version de code de reference legerement differente de celle sur GitHub)",
+    "repeat_identical": true,
+    "sha256_output": "205dc13ba8f78ce08cd0957d4409a373b600d69c87b1222ce2d30513764b226b"
+  },
+  "B1_B2": {
+    "minimal_budget_start1": 2,
+    "restorable_start0_budget2": false,
+    "restorable_start1_budget2": true,
+    "same_future_with_budget1": true,
+    "same_present": true,
+    "structural_dead_end_start0": true
+  },
+  "B3": {
+    "path": [
+      0,
+      2,
+      1
+    ],
+    "restores_function": true,
+    "restores_original_configuration": false
+  },
+  "B4": {
+    "each_world_solvable": true,
+    "uniform_action_under_same_observation": false,
+    "policy_with_observed_identity": true,
+    "required_distinguishing_bits": 1
+  },
+  "population": {
+    "graphs": 4096,
+    "oracle_checks": 32768,
+    "monotonicity_checks": 24576,
+    "edge_removal_checks": 4095,
+    "same_current_different_options": 768,
+    "same_current_same_options": 3328,
+    "both_have_future1": 3072,
+    "both_restorable_budget3": 2640,
+    "only_one_restorable_budget3": 816,
+    "neither_restorable_budget3": 640
+  },
+  "adverse_controls": {
+    "reversible_line_before": [
+      0,
+      1,
+      2
+    ],
+    "reversible_line_after": [
+      1,
+      2,
+      3
+    ],
+    "partial_observation_common_action_exists": true
+  },
+  "scope": "Exact on finite mathematical models and within stated quantifiers; no empirical sampling or physical validation"
+}
