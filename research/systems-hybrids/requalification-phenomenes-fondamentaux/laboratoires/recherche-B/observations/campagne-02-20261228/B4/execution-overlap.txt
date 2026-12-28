@@ -1,0 +1,1 @@
+{"structural_holdout": {"new_contract": 80, "duplicate_within_holdout": 0, "new_contract_offline": 19, "new_contract_repaired": 19, "previous_contract": 16, "previous_contract_offline": 15, "previous_contract_repaired": 15, "previous_contract_baseline_causal": 9, "new_contract_baseline_causal": 16}, "random_holdout": {"new_contract": 64, "duplicate_within_holdout": 0}}

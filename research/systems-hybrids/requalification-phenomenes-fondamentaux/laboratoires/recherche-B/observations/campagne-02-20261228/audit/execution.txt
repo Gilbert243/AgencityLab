@@ -1,0 +1,174 @@
+{
+  "B2_rows": 468,
+  "B2_contexts": [
+    0,
+    10,
+    32,
+    64,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    91
+  ],
+  "B2_cap_denial_combinations": [
+    [
+      1,
+      [
+        "clip2",
+        "renew"
+      ]
+    ],
+    [
+      2,
+      [
+        "clip1"
+      ]
+    ],
+    [
+      2,
+      [
+        "clip2",
+        "renew"
+      ]
+    ],
+    [
+      2,
+      [
+        "left"
+      ]
+    ],
+    [
+      3,
+      [
+        "renew"
+      ]
+    ],
+    [
+      4,
+      []
+    ],
+    [
+      5,
+      []
+    ],
+    [
+      5,
+      [
+        "right"
+      ]
+    ]
+  ],
+  "B3": [
+    {
+      "id": "development:352",
+      "exact_roles_all_paths": {
+        "total": null,
+        "renew": null
+      },
+      "candidate_profiles": [
+        {
+          "state": [
+            15,
+            12,
+            0,
+            2,
+            0,
+            31,
+            2
+          ],
+          "handoff_h": 1,
+          "handoff_c": 1,
+          "total": null,
+          "renew": null,
+          "total_if_renew": null
+        },
+        {
+          "state": [
+            15,
+            3,
+            0,
+            2,
+            0,
+            31,
+            2
+          ],
+          "handoff_h": 3,
+          "handoff_c": 3,
+          "total": 3,
+          "renew": 0,
+          "total_if_renew": 3
+        }
+      ]
+    },
+    {
+      "id": "holdout:125",
+      "exact_roles_all_paths": {
+        "total": [
+          7,
+          3
+        ],
+        "renew": null
+      },
+      "candidate_profiles": [
+        {
+          "state": [
+            13,
+            12,
+            1,
+            2,
+            0,
+            28,
+            4
+          ],
+          "handoff_h": 3,
+          "handoff_c": 4,
+          "total": 7,
+          "renew": null,
+          "total_if_renew": null
+        },
+        {
+          "state": [
+            15,
+            12,
+            1,
+            0,
+            0,
+            28,
+            6
+          ],
+          "handoff_h": 4,
+          "handoff_c": 6,
+          "total": 7,
+          "renew": 1,
+          "total_if_renew": 7
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "i": 4,
+      "tasks": [
+        "A",
+        "B"
+      ],
+      "without": false,
+      "forced_full_at_start": true
+    },
+    {
+      "i": 100,
+      "tasks": [
+        "A",
+        "C",
+        "D"
+      ],
+      "without": true,
+      "forced_full_at_start": false
+    }
+  ],
+  "source_digest_verified": true
+}

@@ -1,0 +1,2718 @@
+{
+  "counts": {
+    "structural_holdout": {
+      "new_contract": 80,
+      "duplicate_within_holdout": 0,
+      "new_contract_offline": 19,
+      "new_contract_repaired": 19,
+      "previous_contract": 16,
+      "previous_contract_offline": 15,
+      "previous_contract_repaired": 15,
+      "previous_contract_baseline_causal": 9,
+      "new_contract_baseline_causal": 16
+    },
+    "random_holdout": {
+      "new_contract": 64,
+      "duplicate_within_holdout": 0
+    }
+  },
+  "rows": [
+    {
+      "case": "h0",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": true,
+        "pointwise": false
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h1",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ],
+        "ideal_post_bits": 1,
+        "ideal_post_labels": 2,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h2",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h3",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h4",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ],
+        "ideal_post_bits": 1,
+        "ideal_post_labels": 2,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h5",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "q0",
+            1,
+            0
+          ],
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h6",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h7",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "0/3",
+            1,
+            1
+          ],
+          [
+            "1/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h8",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": true,
+        "pointwise": false
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h9",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h10",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h11",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h12",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ]
+        ],
+        "ideal_post_bits": 1,
+        "ideal_post_labels": 2,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h13",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h14",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h15",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h16",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h17",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h18",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h19",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h20",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h21",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "q0",
+            1,
+            0
+          ],
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h22",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h23",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h24",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": true,
+        "pointwise": false
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h25",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h26",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h27",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h28",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h29",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q0",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h30",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h31",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h32",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": true,
+        "pointwise": false
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h33",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h34",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h35",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h36",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h37",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h38",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h39",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "1/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h40",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h41",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h42",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h43",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h44",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health3 demand=1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h45",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "q0",
+            1,
+            0
+          ],
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h46",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h47",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h48",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h49",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h50",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h51",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h52",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health3 demand=1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h53",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h54",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h55",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "1/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h56",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h57",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h58",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h59",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h60",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h61",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h62",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h63",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h64",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base demand=1",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h65",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h66",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h67",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h68",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "health3 demand=1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h69",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "q0",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h70",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h71",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "0/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h72",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base demand=1",
+            1,
+            2
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h73",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h74",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h75",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h76",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "health3 demand=1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h77",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h78",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "base",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h79",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": true,
+        "choices": [
+          [
+            "1/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": 0,
+        "ideal_post_labels": 1,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 0
+    },
+    {
+      "case": "h80",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": true,
+        "pointwise": false
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h81",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h82",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h83",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h84",
+      "status": "previous_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ],
+        "ideal_post_bits": 1,
+        "ideal_post_labels": 2,
+        "offline": true,
+        "pointwise": true
+      },
+      "paid_repair": 1
+    },
+    {
+      "case": "h85",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h86",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h87",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/3",
+            1,
+            1
+          ],
+          [
+            "1/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h88",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h89",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h90",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h91",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h92",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h93",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h94",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h95",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/3",
+            1,
+            1
+          ],
+          [
+            "1/3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h96",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h97",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/1",
+            1,
+            0
+          ],
+          [
+            "0/3",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h98",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h99",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/1 demand=1",
+            1,
+            1
+          ],
+          [
+            "0/3 demand=1",
+            1,
+            1
+          ],
+          [
+            "1/1 demand=1",
+            1,
+            2
+          ],
+          [
+            "1/3 demand=1",
+            1,
+            2
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h100",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h101",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q0",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h102",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h103",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/1",
+            1,
+            1
+          ],
+          [
+            "1/1",
+            1,
+            2
+          ],
+          [
+            "1/3",
+            1,
+            2
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h104",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h105",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h106",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h107",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h108",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h109",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h110",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h111",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h112",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h113",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h114",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h115",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h116",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h117",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h118",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health3 demand=1",
+            1,
+            1
+          ],
+          [
+            "health3 demand=2",
+            1,
+            2
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h119",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "1/2 demand=2",
+            1,
+            1
+          ],
+          [
+            "1/3 demand=1",
+            1,
+            2
+          ],
+          [
+            "1/3 demand=2",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h120",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h121",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "0/1",
+            1,
+            0
+          ],
+          [
+            "0/3",
+            1,
+            0
+          ],
+          [
+            "1/1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h122",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h123",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h124",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h125",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h126",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q1",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h127",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h128",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h129",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h130",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h131",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h132",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h133",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h134",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h135",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h136",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health3",
+            1,
+            1
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h137",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h138",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h139",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h140",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h141",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h142",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h143",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health2 demand=2",
+            1,
+            2
+          ],
+          [
+            "health3 demand=1",
+            1,
+            1
+          ],
+          [
+            "health3 demand=2",
+            1,
+            2
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h144",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h145",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h146",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h147",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "base demand=1",
+            1,
+            2
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h148",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h149",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h150",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "health2 demand=2",
+            1,
+            0
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h151",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h152",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h153",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h154",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [
+          [
+            "q0",
+            1,
+            2
+          ]
+        ],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h155",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h156",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h157",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h158",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    },
+    {
+      "case": "h159",
+      "status": "new_contract",
+      "duplicate_within_holdout": false,
+      "baseline": {
+        "causal": false,
+        "choices": [],
+        "ideal_post_bits": null,
+        "ideal_post_labels": null,
+        "offline": false,
+        "pointwise": false
+      },
+      "paid_repair": null
+    }
+  ]
+}

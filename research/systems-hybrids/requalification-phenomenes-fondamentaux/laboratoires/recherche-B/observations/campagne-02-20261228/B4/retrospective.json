@@ -1,0 +1,9425 @@
+{
+  "counts": {
+    "offline_only": 1305,
+    "pointwise_only": 590,
+    "unique_gaps": 190,
+    "max_ideal_post_bits": 1
+  },
+  "cases": [
+    {
+      "id": "r0",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        45,
+        46,
+        47
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r2",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        50,
+        51
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r3",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        84,
+        85,
+        86,
+        87
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r4",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        101,
+        102,
+        103
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r5",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        106,
+        107
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r6",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        140,
+        141,
+        142,
+        143
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ],
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r7",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        157,
+        158,
+        159
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ],
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r8",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        162,
+        163
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r9",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        196,
+        197,
+        198,
+        199
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ],
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r10",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        213,
+        214,
+        215
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ],
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r11",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        218,
+        219
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r12",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        252,
+        253,
+        254,
+        255
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r13",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        269,
+        270,
+        271
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r14",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        274,
+        275
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r15",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        364,
+        365,
+        366,
+        367
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ],
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r16",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        381,
+        382,
+        383
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ],
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r17",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        386,
+        387
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r18",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        476,
+        477,
+        478,
+        479
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r19",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        493,
+        494,
+        495
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r20",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        498,
+        499
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r21",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        532,
+        533,
+        534,
+        535
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r22",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        549,
+        550,
+        551
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r23",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        554,
+        555
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r24",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        588,
+        589,
+        590,
+        591
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ],
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r25",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        605,
+        606,
+        607
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ],
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r26",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        610,
+        611
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r27",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        644,
+        645,
+        646,
+        647
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ],
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r28",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        661,
+        662,
+        663
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ],
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r29",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1,
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        666,
+        667
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health3 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r30",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2268,
+        2269,
+        2270,
+        2271
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r31",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2285,
+        2286,
+        2287
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r32",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2290,
+        2291
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r33",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2324,
+        2325,
+        2326,
+        2327
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r34",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2341,
+        2342,
+        2343
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r35",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2346,
+        2347
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r36",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2380,
+        2381,
+        2382,
+        2383
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r37",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2397,
+        2398,
+        2399
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r38",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2402,
+        2403
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r39",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2436,
+        2437,
+        2438,
+        2439
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r40",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2453,
+        2454,
+        2455
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r41",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2458,
+        2459
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r42",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2492,
+        2493,
+        2494,
+        2495
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r43",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2509,
+        2510,
+        2511
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r44",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2514,
+        2515
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r45",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2604,
+        2605,
+        2606,
+        2607
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r46",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2621,
+        2622,
+        2623
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r47",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2626,
+        2627
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r48",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2716,
+        2717,
+        2718,
+        2719
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r49",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2733,
+        2734,
+        2735
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r50",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2738,
+        2739
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r51",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2772,
+        2773,
+        2774,
+        2775
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r52",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2789,
+        2790,
+        2791
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r53",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2794,
+        2795
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r54",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2828,
+        2829,
+        2830,
+        2831
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r55",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2845,
+        2846,
+        2847
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r56",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2850,
+        2851
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r57",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        2884,
+        2885,
+        2886,
+        2887
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r58",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        2901,
+        2902,
+        2903
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r59",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        2906,
+        2907
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r60",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3388,
+        3389,
+        3390,
+        3391
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r61",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3405,
+        3406,
+        3407
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r62",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3410,
+        3411
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r63",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3444,
+        3445,
+        3446,
+        3447
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r64",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3461,
+        3462,
+        3463
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r65",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3466,
+        3467
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r66",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3500,
+        3501,
+        3502,
+        3503
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r67",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3517,
+        3518,
+        3519
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r68",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3522,
+        3523
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r69",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3556,
+        3557,
+        3558,
+        3559
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r70",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3573,
+        3574,
+        3575
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r71",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3578,
+        3579
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r72",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3612,
+        3613,
+        3614,
+        3615
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r73",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3629,
+        3630,
+        3631
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r74",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3634,
+        3635
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r75",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3724,
+        3725,
+        3726,
+        3727
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r76",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3741,
+        3742,
+        3743
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r77",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3746,
+        3747
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r78",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3836,
+        3837,
+        3838,
+        3839
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r79",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3853,
+        3854,
+        3855
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r80",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3858,
+        3859
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r81",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3892,
+        3893,
+        3894,
+        3895
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r82",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3909,
+        3910,
+        3911
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r83",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3914,
+        3915
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r84",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        3948,
+        3949,
+        3950,
+        3951
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r85",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        3965,
+        3966,
+        3967
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r86",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        3970,
+        3971
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r87",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        4004,
+        4005,
+        4006,
+        4007
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r88",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        4021,
+        4022,
+        4023
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r89",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 2,
+          "id": "0/2"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        4026,
+        4027
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health2 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r90",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        5628,
+        5629,
+        5630,
+        5631
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r91",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        5645,
+        5646,
+        5647
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r92",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        5650,
+        5651
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r93",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        5684,
+        5685,
+        5686,
+        5687
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r94",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        5701,
+        5702,
+        5703
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r95",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        5706,
+        5707
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r96",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        5740,
+        5741,
+        5742,
+        5743
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r97",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        5757,
+        5758,
+        5759
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r98",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        5762,
+        5763
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r99",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        5796,
+        5797,
+        5798,
+        5799
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r100",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        5813,
+        5814,
+        5815
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r101",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        5818,
+        5819
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r102",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        5852,
+        5853,
+        5854,
+        5855
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r103",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        5869,
+        5870,
+        5871
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r104",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        5874,
+        5875
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r105",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        5964,
+        5965,
+        5966,
+        5967
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r106",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        5981,
+        5982,
+        5983
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r107",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        5986,
+        5987
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r108",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        6076,
+        6077,
+        6078,
+        6079
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r109",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        6093,
+        6094,
+        6095
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r110",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        6098,
+        6099
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r111",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        6132,
+        6133,
+        6134,
+        6135
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r112",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        6149,
+        6150,
+        6151
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r113",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        6154,
+        6155
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            2,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r114",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        6188,
+        6189,
+        6190,
+        6191
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r115",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        6205,
+        6206,
+        6207
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r116",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        6210,
+        6211
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r117",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        6244,
+        6245,
+        6246,
+        6247
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r118",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        6261,
+        6262,
+        6263
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r119",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 1,
+          "id": "1/1"
+        },
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        6266,
+        6267
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            2,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r120",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11228,
+        11229,
+        11230,
+        11231
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r121",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11245,
+        11246,
+        11247
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r122",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11284,
+        11285,
+        11286,
+        11287
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r123",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11301,
+        11302,
+        11303
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r124",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11340,
+        11341,
+        11342,
+        11343
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r125",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11357,
+        11358,
+        11359
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r126",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11396,
+        11397,
+        11398,
+        11399
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r127",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11413,
+        11414,
+        11415
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r128",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11452,
+        11453,
+        11454,
+        11455
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r129",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11469,
+        11470,
+        11471
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r130",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11564,
+        11565,
+        11566,
+        11567
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r131",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11581,
+        11582,
+        11583
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r132",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11676,
+        11677,
+        11678,
+        11679
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r133",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11693,
+        11694,
+        11695
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r134",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11732,
+        11733,
+        11734,
+        11735
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r135",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11749,
+        11750,
+        11751
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r136",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11788,
+        11789,
+        11790,
+        11791
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r137",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11805,
+        11806,
+        11807
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r138",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        11844,
+        11845,
+        11846,
+        11847
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r139",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        11861,
+        11862,
+        11863
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r140",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12348,
+        12349,
+        12350,
+        12351
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r141",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12365,
+        12366,
+        12367
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r142",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12404,
+        12405,
+        12406,
+        12407
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r143",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12421,
+        12422,
+        12423
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r144",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12460,
+        12461,
+        12462,
+        12463
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r145",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12477,
+        12478,
+        12479
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r146",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12516,
+        12517,
+        12518,
+        12519
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r147",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12533,
+        12534,
+        12535
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r148",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12572,
+        12573,
+        12574,
+        12575
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r149",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12589,
+        12590,
+        12591
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r150",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12684,
+        12685,
+        12686,
+        12687
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r151",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12701,
+        12702,
+        12703
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r152",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12796,
+        12797,
+        12798,
+        12799
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r153",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12813,
+        12814,
+        12815
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r154",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12852,
+        12853,
+        12854,
+        12855
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r155",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12869,
+        12870,
+        12871
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r156",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12908,
+        12909,
+        12910,
+        12911
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r157",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12925,
+        12926,
+        12927
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r158",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        12964,
+        12965,
+        12966,
+        12967
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r159",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 2,
+          "id": "1/2"
+        }
+      ],
+      "demands": [
+        2
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        12981,
+        12982,
+        12983
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=2",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r160",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        15708,
+        15709,
+        15710,
+        15711
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r161",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        15725,
+        15726,
+        15727
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r162",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        15730,
+        15731
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            1,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r163",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        15764,
+        15765,
+        15766,
+        15767
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r164",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        15781,
+        15782,
+        15783
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r165",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        15786,
+        15787
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            1,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r166",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        15820,
+        15821,
+        15822,
+        15823
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r167",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        15837,
+        15838,
+        15839
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r168",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        15842,
+        15843
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r169",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        15876,
+        15877,
+        15878,
+        15879
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r170",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        15893,
+        15894,
+        15895
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r171",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 1,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        15898,
+        15899
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r172",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        15932,
+        15933,
+        15934,
+        15935
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r173",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        15949,
+        15950,
+        15951
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r174",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        15954,
+        15955
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            1,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r175",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        16044,
+        16045,
+        16046,
+        16047
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r176",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        16061,
+        16062,
+        16063
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r177",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 1,
+      "H": 2,
+      "C": 2,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        16066,
+        16067
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r178",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        16156,
+        16157,
+        16158,
+        16159
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r179",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        16173,
+        16174,
+        16175
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r180",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        16178,
+        16179
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            1,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r181",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        16212,
+        16213,
+        16214,
+        16215
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r182",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        16229,
+        16230,
+        16231
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r183",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": false,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        16234,
+        16235
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1",
+            1,
+            0
+          ],
+          [
+            "health3",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r184",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        16268,
+        16269,
+        16270,
+        16271
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r185",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        16285,
+        16286,
+        16287
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r186",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": false,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        16290,
+        16291
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r187",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "none",
+      "width": 4,
+      "archived_rows": [
+        16324,
+        16325,
+        16326,
+        16327
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "base demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r188",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "continuity",
+      "width": 4,
+      "archived_rows": [
+        16341,
+        16342,
+        16343
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "q0 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r189",
+      "cohort": "retrospective_gap",
+      "worlds": [
+        {
+          "perm": 0,
+          "health": 3,
+          "id": "0/3"
+        },
+        {
+          "perm": 1,
+          "health": 3,
+          "id": "1/3"
+        },
+        {
+          "perm": 0,
+          "health": 1,
+          "id": "0/1"
+        }
+      ],
+      "demands": [
+        1
+      ],
+      "keys": 2,
+      "H": 2,
+      "C": 1,
+      "known": true,
+      "reversible": true,
+      "wait": true,
+      "kind": "health",
+      "width": 2,
+      "archived_rows": [
+        16346,
+        16347
+      ],
+      "historical": {
+        "offline": true,
+        "pointwise": true,
+        "causal": false,
+        "ideal_post_labels": 2,
+        "ideal_post_bits": 1,
+        "choices": [
+          [
+            "health1 demand=1",
+            1,
+            0
+          ],
+          [
+            "health3 demand=1",
+            2,
+            0
+          ]
+        ]
+      }
+    }
+  ]
+}

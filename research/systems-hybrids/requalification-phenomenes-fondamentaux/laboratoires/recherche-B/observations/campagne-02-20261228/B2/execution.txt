@@ -1,0 +1,253 @@
+{
+  "summary": {
+    "exploration": {
+      "contexts": 80,
+      "states_budget": 14000,
+      "quartet:saturated": 22764,
+      "cost_monotone": 68292,
+      "quartet:all_no": 8472,
+      "quartets": 35840,
+      "quartet:complement": 714,
+      "quartet:stock_only": 2135,
+      "quartet:cycle_only": 718,
+      "quartet:substitute": 1037
+    },
+    "confirmation": {
+      "contexts": 60,
+      "states_budget": 8260,
+      "quartet:all_no": 7094,
+      "quartet:saturated": 10041,
+      "cost_monotone": 30123,
+      "quartet:cycle_only": 956,
+      "quartets": 19712,
+      "quartet:complement": 403,
+      "quartet:substitute": 392,
+      "quartet:stock_only": 826
+    }
+  },
+  "qualified_oracle_checks": 360,
+  "witnesses": {
+    "exploration:complement": {
+      "context": 0,
+      "contract": {
+        "split": "exploration",
+        "p": 0,
+        "rails": 0,
+        "cap": 4,
+        "deny": []
+      },
+      "H": 2,
+      "C": 4,
+      "stock": 0,
+      "cycles": 0,
+      "target": "B",
+      "quartet": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "options": [
+        null,
+        null,
+        null,
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "exploration:substitute": {
+      "context": 0,
+      "contract": {
+        "split": "exploration",
+        "p": 0,
+        "rails": 0,
+        "cap": 4,
+        "deny": []
+      },
+      "H": 3,
+      "C": 5,
+      "stock": 1,
+      "cycles": 0,
+      "target": "B",
+      "quartet": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "options": [
+        null,
+        [
+          5,
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "confirmation:complement": {
+      "context": 80,
+      "contract": {
+        "split": "confirmation",
+        "p": 3,
+        "rails": 8,
+        "cap": 5,
+        "deny": []
+      },
+      "H": 2,
+      "C": 4,
+      "stock": 0,
+      "cycles": 0,
+      "target": "A",
+      "quartet": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "options": [
+        null,
+        null,
+        null,
+        [
+          3,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    "confirmation:substitute": {
+      "context": 80,
+      "contract": {
+        "split": "confirmation",
+        "p": 3,
+        "rails": 8,
+        "cap": 5,
+        "deny": []
+      },
+      "H": 2,
+      "C": 4,
+      "stock": 0,
+      "cycles": 0,
+      "target": "D",
+      "quartet": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "options": [
+        null,
+        [
+          3,
+          2,
+          1,
+          4,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "original_controls": [
+    {
+      "context": {
+        "p": 4,
+        "rails": 3,
+        "cap": 4,
+        "deny": [
+          "right",
+          "renew"
+        ]
+      },
+      "H": 4,
+      "C": 6,
+      "stock": 1,
+      "cycles": 1,
+      "target": "A",
+      "options": [
+        null,
+        null,
+        null,
+        [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "context": {
+        "p": 0,
+        "rails": 3,
+        "cap": 4,
+        "deny": []
+      },
+      "H": 6,
+      "C": 8,
+      "stock": 1,
+      "cycles": 3,
+      "target": "D",
+      "options": [
+        null,
+        null,
+        null,
+        [
+          8,
+          6,
+          2,
+          4,
+          2,
+          0
+        ]
+      ]
+    }
+  ],
+  "physical_measurements": 0
+}

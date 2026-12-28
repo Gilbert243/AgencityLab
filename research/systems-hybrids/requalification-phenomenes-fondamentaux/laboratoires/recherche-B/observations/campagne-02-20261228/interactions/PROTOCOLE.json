@@ -1,0 +1,64 @@
+{
+  "exploration_seed": 28261221,
+  "confirmation_seed": 28261222,
+  "contexts_each": 24,
+  "budgets": [
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      8
+    ]
+  ],
+  "menus": {
+    "none": [],
+    "position": [
+      "position"
+    ],
+    "full": [
+      "full"
+    ],
+    "both": [
+      "position",
+      "full"
+    ]
+  },
+  "sensors": {
+    "position": {
+      "cost": 1,
+      "ticks": 1,
+      "bits": 3
+    },
+    "full": {
+      "cost": 2,
+      "ticks": 1,
+      "bits": 16
+    }
+  },
+  "reads_max": 1,
+  "passive_observation": "function after action, no tariff in this symbolic contract",
+  "prior_options_H_C": [
+    2,
+    3
+  ],
+  "future": "demand revealed after handoff, same global H/C/remaining reads and bits, no refreshed budget",
+  "model": {
+    "kinds": [
+      "slide",
+      "clip",
+      "renew"
+    ],
+    "cap": 4,
+    "finite_cycles": true
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "source_sha256": "dfa7c208b20d5df14701df8bdc68e1dfcda92ef3a944492415a0a1de7b8ff765",
+  "seed": 994731,
+  "counts": {
+    "development": {
+      "rows": 400,
+      "candidates": 1390,
+      "pareto": 706,
+      "initial_loss": 185,
+      "restorable": 352,
+      "levels": {
+        "service": 352,
+        "joint_original": 292,
+        "role_configuration": 276,
+        "serial_configuration": 264,
+        "full_state": 115
+      },
+      "strict_witnesses": {
+        "future:joint_original": {
+          "count": 1,
+          "first": "development:352"
+        },
+        "future:role_configuration": {
+          "count": 1,
+          "first": "development:352"
+        },
+        "future:serial_configuration": {
+          "count": 1,
+          "first": "development:352"
+        },
+        "future:full_state": {
+          "count": 0,
+          "first": null
+        },
+        "renew:joint_original": {
+          "count": 1,
+          "first": "development:352"
+        },
+        "renew:role_configuration": {
+          "count": 18,
+          "first": "development:0"
+        },
+        "renew:serial_configuration": {
+          "count": 18,
+          "first": "development:0"
+        },
+        "renew:full_state": {
+          "count": 7,
+          "first": "development:0"
+        }
+      },
+      "gap": {
+        "service": 0,
+        "joint_original": 55,
+        "role_configuration": 93,
+        "serial_configuration": 84,
+        "full_state": 28
+      },
+      "counterexamples": {
+        "joint_original": {
+          "count": 125,
+          "first": "development:1"
+        },
+        "role_configuration": {
+          "count": 220,
+          "first": "development:0"
+        },
+        "serial_configuration": {
+          "count": 210,
+          "first": "development:0"
+        },
+        "full_state": {
+          "count": 80,
+          "first": "development:0"
+        }
+      }
+    },
+    "holdout": {
+      "rows": 240,
+      "candidates": 239,
+      "pareto": 217,
+      "initial_loss": 197,
+      "restorable": 114,
+      "levels": {
+        "service": 114,
+        "joint_original": 54,
+        "role_configuration": 24,
+        "serial_configuration": 19,
+        "full_state": 0
+      },
+      "strict_witnesses": {
+        "future:joint_original": {
+          "count": 0,
+          "first": null
+        },
+        "future:role_configuration": {
+          "count": 0,
+          "first": null
+        },
+        "future:serial_configuration": {
+          "count": 0,
+          "first": null
+        },
+        "future:full_state": {
+          "count": 0,
+          "first": null
+        },
+        "renew:joint_original": {
+          "count": 0,
+          "first": null
+        },
+        "renew:role_configuration": {
+          "count": 1,
+          "first": "holdout:125"
+        },
+        "renew:serial_configuration": {
+          "count": 1,
+          "first": "holdout:125"
+        },
+        "renew:full_state": {
+          "count": 0,
+          "first": null
+        }
+      },
+      "gap": {
+        "service": 0,
+        "joint_original": 25,
+        "role_configuration": 13,
+        "serial_configuration": 10,
+        "full_state": 0
+      },
+      "counterexamples": {
+        "joint_original": {
+          "count": 27,
+          "first": "holdout:25"
+        },
+        "role_configuration": {
+          "count": 16,
+          "first": "holdout:47"
+        },
+        "serial_configuration": {
+          "count": 12,
+          "first": "holdout:47"
+        },
+        "full_state": {
+          "count": 0,
+          "first": null
+        }
+      }
+    }
+  }
+}

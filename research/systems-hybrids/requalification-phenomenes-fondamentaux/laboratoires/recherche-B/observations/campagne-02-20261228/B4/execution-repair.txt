@@ -1,0 +1,1 @@
+{"random_holdout": {"NO": 3072, "checks": 145071, "rows": 3072}, "retrospective_gap": {"NO": 3648, "YES": 5472, "cert_scenarios": 15264, "checks": 218940, "required_recourse_scenarios": 15264, "rows": 9120}, "structural_holdout": {"NO": 3282, "YES": 1326, "cert_scenarios": 2802, "checks": 221230, "required_recourse_scenarios": 2010, "rows": 4608}}

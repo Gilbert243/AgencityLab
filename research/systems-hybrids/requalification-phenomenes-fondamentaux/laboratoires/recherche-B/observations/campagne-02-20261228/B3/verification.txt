@@ -1,0 +1,1 @@
+{"oracle_cases": 58, "future_joint_profiles": 272, "strict_witnesses_rechecked": 11, "errors": 0}

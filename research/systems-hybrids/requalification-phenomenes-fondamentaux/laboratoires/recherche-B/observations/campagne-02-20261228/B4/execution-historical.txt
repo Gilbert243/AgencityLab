@@ -1,0 +1,1 @@
+{"offline_only": 1305, "pointwise_only": 590, "unique_gaps": 190, "max_ideal_post_bits": 1}
