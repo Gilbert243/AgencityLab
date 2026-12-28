@@ -143,3 +143,6 @@ Le mandat suivant a distingué la sélection des véritables problèmes scientif
 
 ## Qualification internationale des quatre portes (28 décembre 2026)
 [Rapport consolidé](qualification-internationale/00-RAPPORT-CONSOLIDE.md). Quatre investigations documentaires et contre-expertise. I et II prioritaires sous contrat resserré, III conditionnelle, IV satellite ; aucune contribution originale ni nouveau programme de résolution revendiqués. Les anciennes décisions, données, preuves et travaux restent intacts.
+
+## Investigation approfondie (28 décembre 2026)
+[Rapport d'orientation](investigation-approfondie/00-RAPPORT-ORIENTATION.md). Quatre investigations complémentaires, antériorités approfondies, premiers contrôles discriminants et banc séquentiel à tâches conjointement réalisables. I et II distinctes et prioritaires, III conditionnelle, IV réserve. Aucune découverte internationale revendiquée ni validation matérielle propre. Les documents antérieurs restent inchangés.

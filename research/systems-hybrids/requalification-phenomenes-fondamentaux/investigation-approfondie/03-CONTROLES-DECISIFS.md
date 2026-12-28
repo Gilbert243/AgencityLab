@@ -1,0 +1,28 @@
+# Premières investigations décisives (contrôles classiques, pas revendication originale)
+## I – Rétention des options sous causalité
+Graphe non orienté de quatre configurations, attente possible, une transformation par demande, trois tâches non vides étiquetées. Demande révélée avant action ; avenir inconnu. Tous les graphes/ensembles connus, pas de modèle matériel. Définir Pre(V) = {q : pour toute tâche i, il existe q' dans N(q) ∩ S_i ∩ V}. Itérer V_0=Q, V_h=Pre(V_{h−1}). C'est la programmation dynamique de viabilité standard. Confrontation indépendante : énumérer toutes politiques de première réponse (triplets), puis toutes suites de deux tâches.
+| Épreuve | Nombre |
+|---|---:|
+| Graphes × triplets × états initiaux | 864 000 |
+| Garantie sur demande unique | 553 696 |
+| Garantie causale deux étapes | 535 000 |
+| Faisabilité clairvoyante de toutes les séquences | 535 024 |
+| Faux positifs d'extrapolation unitaire | 18 696 |
+| Faux positifs clairvoyance | 24 |
+| Politiques candidates parcourues (arrêt au premier succès) | 609 816 |
+| Divergence DP et énumération | 0 |
+
+Témoin : étoile centre 0 et trois feuilles, A={1,2}, B={1,3}, C={2,3}, initial 0. Toutes paires ont intersection non vide, toute séquence peut être planifiée si avenir connu. Première demande A : aller en 1 laisse C impossible, aller en 2 laisse B impossible à l'étape suivante. Donc couverture ou faisabilité clairvoyante ne garantit pas une politique commune. Comptes de cas synthétiques, non probabilités physiques. Deux calculs effectués indépendamment par agent I et coordinateur, code [causal](calculs/causal.mjs), [sortie](calculs/causal.json). Verdict classique : élimine formule générique, conserve oracle exact pour I-H1.
+## II – Compatibilité, invariant et immobilisation
+Étoile résistive positive à m entrées, une sortie. p_i=k_i/S, S=Σk_i. Initial k_i=1. Ancienne A:p_1=1/m, nouvelle B:p_2=t, 0<t<1−1/m. Répartition w=(1/m,t,(1−1/m−t)/(m−2),...). Pour construire une réponse sous norme fixée K=Σk_i²/2=m/2, k=√m w/||w|| vérifie A,B. Le chemin par interpolation positive normalisée maintient A mais utilise la connaissance de A.
+Si k_1 est gelé à 1 *et* K conservé, A impose S=m, égalité de Cauchy-Schwarz impose k_i=1 pour tous i, donc t=1/m. Ce contrat restrictif rend A∩B inaccessible même quand les deux contraintes séparément ont un témoin. Sans K mais k_1 gelé, k=m w satisfait les deux. Sans gel mais K fixé, le témoin normalisé le fait. B seul sous gradient idéal symétrique conduit conditionnellement à p_1=(1−t)/(m−1), si convergence sans autre restriction.
+Frontière exacte d'erreur ancienne sous gel + K: A_c=t²+(1−t)²/(m−2), D=(1−t)/(m−2), C=1/(m−2)−(m−1); Smax=(D+√(D²−A_c C))/A_c. Cauchy sur le reste des conductances donne t²S²+((1−t)S−1)²/(m−2)≤m−1, égalité avec reste uniforme. Lorsque témoin positif, minimum p_1−1/m=1/Smax−1/m. m=3,t=.5: B seul 0.083333, gel+K .03269207, témoin conjoint 0. À l'état homogène δk_1=0, Σδk_i=0 sur tangente ; dA=0 et dB peut être non nul. L'obstruction finie est du second ordre, pas une contradiction au certificat différentiel correct.
+Agent II et coordinateur ont exécuté 6 138 instances (m=3…64, t intérieur selon code) ; max écart de norme 6.1107e−13, B 5.1070e−15, A conjoint 8.674e−17. [Code](calculs/etoile.mjs), [sortie](calculs/etoile.json). La construction est une déduction classique, non la simulation d'une trajectoire EP sous seuil. Le gel + K est un contrat explicite additionnel ; la règle masquée ne conserve généralement pas K (contrôle suivant).
+## II – Conservation de la règle non masquée et rupture par seuil
+Dans l'étoile à trois entrées, p_j=k_j/S, L=(p_j−t)²/2. u=−∇L, u_i=(t−p_j)(δ_ij−p_j)/S. Homogénéité donne k·u=0 et K constant pour flot continu non masqué. Masquer v_i=u_i si |u_i|>λ sinon 0 : dK/dt=k·v=−k·(u omis), non nécessairement nul. C'est la loi de fuite, cohérente avec Dangol, et non une loi nouvelle. Pas d'Euler fini : ΔK=dt k·v+(dt²/2)||v||² ; même sans masque il subsiste le terme du second ordre. Biais et clipping changent encore le contrat.
+Exécuté sur 125 triplets k=1..5, 3 entrées, 9 cibles, 6 seuils : 20 250 combinaisons, 60 750 pas contrôlés sur 3 dt. 5 871 tous actifs, 12 210 tous inactifs, 2 169 partiels ; taux K >0 dans 1 872 et <0 dans 297, zéro aucun partiel. Erreur maximale identité 1.044e−14 ; max |k·u| 4.857e−17. Voir [script](calculs/controle-masse.mjs), [sortie](calculs/controle-masse.json). Importance : ne pas attribuer automatiquement au seuil de Chatterjee une conservation démontrée pour la règle idéale McGinnis/Dangol ; ni comparer des politiques sous hypothèses incompatibles. Pas de mesure de puissance ou de matière.
+## Contrôles transversaux indépendants
+- 64 graphes non orientés 4 états, A={0,1,2}, B={2,3}, start 0. 64 tous statiquement faisables, 48 atteignent intersection librement, 40 maintiennent A durant trajet, 8 nécessitent interruption. Contrôle classique de continuité.
+- Ancienne contrainte x²+y²=1 et L_B=((x+1)²+y²)/2, initial (1,0). Projection tangente du gradient nulle ; arc (cos t,sin t) préserve A et réalise B. Neuf points, max erreur A=0 numérique, perte 2→7.499e−33. Stationnarité classique, pas un diagnostic de trajectoire globale.
+- Diviseur résistif : (3,4) vs (4,3) même K=12.5, sorties 3/7 vs4/7. Depuis (2,2) et k_i≥1, feuille K=4, maximum p=√7/(1+√7)=.7257081 < .75, pourtant (3,1) réalise .75 hors feuille. Ajouter diviseur indépendant de tâche A : même séparation sous coexistence. Si la règle brise K aux bornes, cette conclusion ne s'applique pas.
+[Script](calculs/transversal.mjs), [sortie](calculs/transversal.json) exécutés par coordinateur après épreuves des agents; résultats concordants. Ces exemples délimitent les contrats, ils n'établissent aucune priorité internationale.

@@ -1,0 +1,640 @@
+{
+  "seed": 31415926,
+  "epochs": 800,
+  "eta": 2,
+  "tol": 0.015,
+  "gradientChecks": 166,
+  "maxGradientError": 3.614175798916097e-12,
+  "chosen": {
+    "threshold": 0.001,
+    "anchor": 0.01
+  },
+  "summaries": [
+    {
+      "method": "none",
+      "param": 0,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 77,
+        "joint": 77,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.007050474008523515,
+        "meanWrites": 0,
+        "meanSweeps": 0,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 160,
+        "joint": 160,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.006806065976194367,
+        "meanWrites": 0,
+        "meanSweeps": 0,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "free",
+      "param": 0,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 100,
+        "joint": 86,
+        "retentionCond": 0.86,
+        "meanJointRMSE": 0.00564740653488516,
+        "meanWrites": 479.72,
+        "meanSweeps": 43.35,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 200,
+        "joint": 173,
+        "retentionCond": 0.865,
+        "meanJointRMSE": 0.0055480725832167685,
+        "meanWrites": 477.675,
+        "meanSweeps": 43.33,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.0002,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 100,
+        "joint": 86,
+        "retentionCond": 0.86,
+        "meanJointRMSE": 0.0057451641577205715,
+        "meanWrites": 117.99,
+        "meanSweeps": 30.77,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 200,
+        "joint": 175,
+        "retentionCond": 0.875,
+        "meanJointRMSE": 0.005652340728957468,
+        "meanWrites": 133.37,
+        "meanSweeps": 32.625,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.0005,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 100,
+        "joint": 85,
+        "retentionCond": 0.85,
+        "meanJointRMSE": 0.005985527522813634,
+        "meanWrites": 48.48,
+        "meanSweeps": 17.82,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 199,
+        "joint": 175,
+        "retentionCond": 0.8793969849246231,
+        "meanJointRMSE": 0.005930187860401749,
+        "meanWrites": 52.66,
+        "meanSweeps": 18.835,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.001,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 99,
+        "joint": 88,
+        "retentionCond": 0.8888888888888888,
+        "meanJointRMSE": 0.00621124923401781,
+        "meanWrites": 19.91,
+        "meanSweeps": 9.88,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 196,
+        "joint": 179,
+        "retentionCond": 0.9132653061224489,
+        "meanJointRMSE": 0.006207310936565622,
+        "meanWrites": 19.265,
+        "meanSweeps": 9.785,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.002,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 92,
+        "joint": 86,
+        "retentionCond": 0.9347826086956522,
+        "meanJointRMSE": 0.006505629369429146,
+        "meanWrites": 6.06,
+        "meanSweeps": 4.8,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 184,
+        "joint": 173,
+        "retentionCond": 0.9402173913043478,
+        "meanJointRMSE": 0.006449004571311153,
+        "meanWrites": 5.075,
+        "meanSweeps": 4.025,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.005,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 79,
+        "joint": 79,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.006815909997735171,
+        "meanWrites": 0.61,
+        "meanSweeps": 1.57,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 161,
+        "joint": 161,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.006679624477312047,
+        "meanWrites": 0.49,
+        "meanSweeps": 1.44,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.0005,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 100,
+        "joint": 86,
+        "retentionCond": 0.86,
+        "meanJointRMSE": 0.005636711347867076,
+        "meanWrites": 593.6,
+        "meanSweeps": 54.02,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 200,
+        "joint": 175,
+        "retentionCond": 0.875,
+        "meanJointRMSE": 0.005558768470198675,
+        "meanWrites": 563.135,
+        "meanSweeps": 51.185,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.002,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 100,
+        "joint": 86,
+        "retentionCond": 0.86,
+        "meanJointRMSE": 0.005657769577324516,
+        "meanWrites": 908.29,
+        "meanSweeps": 83.81,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 199,
+        "joint": 174,
+        "retentionCond": 0.8743718592964824,
+        "meanJointRMSE": 0.005579664412109019,
+        "meanWrites": 877.085,
+        "meanSweeps": 78.375,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.01,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 100,
+        "joint": 88,
+        "retentionCond": 0.88,
+        "meanJointRMSE": 0.00575171731383545,
+        "meanWrites": 3254,
+        "meanSweeps": 282.05,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 197,
+        "joint": 181,
+        "retentionCond": 0.9187817258883249,
+        "meanJointRMSE": 0.005735665848479224,
+        "meanWrites": 2969.065,
+        "meanSweeps": 263.62,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.03,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 92,
+        "joint": 88,
+        "retentionCond": 0.9565217391304348,
+        "meanJointRMSE": 0.005952375897740825,
+        "meanWrites": 1774.39,
+        "meanSweeps": 166.05,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 188,
+        "joint": 179,
+        "retentionCond": 0.9521276595744681,
+        "meanJointRMSE": 0.005912578499362291,
+        "meanWrites": 1651.805,
+        "meanSweeps": 154.77,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "joint",
+      "param": 0,
+      "cal": {
+        "n": 100,
+        "A": 100,
+        "B": 100,
+        "joint": 100,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.0034752889539694863,
+        "meanWrites": 2787.45,
+        "meanSweeps": 478.6,
+        "meanAexposures": 239.3
+      },
+      "test": {
+        "n": 200,
+        "A": 200,
+        "B": 200,
+        "joint": 200,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.0035396303852229414,
+        "meanWrites": 3188.925,
+        "meanSweeps": 548.3,
+        "meanAexposures": 274.15
+      }
+    }
+  ],
+  "need": [
+    {
+      "method": "none",
+      "param": 0,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 0,
+        "joint": 0,
+        "retentionCond": null,
+        "meanJointRMSE": 0.014929342715832536,
+        "meanWrites": 0,
+        "meanSweeps": 0,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 0,
+        "joint": 0,
+        "retentionCond": null,
+        "meanJointRMSE": 0.014920432621179808,
+        "meanWrites": 0,
+        "meanSweeps": 0,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "free",
+      "param": 0,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 23,
+        "joint": 9,
+        "retentionCond": 0.391304347826087,
+        "meanJointRMSE": 0.011867563617356636,
+        "meanWrites": 782.0434782608696,
+        "meanSweeps": 71.30434782608695,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 40,
+        "joint": 13,
+        "retentionCond": 0.325,
+        "meanJointRMSE": 0.01209095769397318,
+        "meanWrites": 1134.675,
+        "meanSweeps": 98.25,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.0002,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 23,
+        "joint": 9,
+        "retentionCond": 0.391304347826087,
+        "meanJointRMSE": 0.011949516044304657,
+        "meanWrites": 324.1304347826087,
+        "meanSweeps": 66.21739130434783,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 40,
+        "joint": 15,
+        "retentionCond": 0.375,
+        "meanJointRMSE": 0.01228024734076787,
+        "meanWrites": 413.65,
+        "meanSweeps": 85.3,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.0005,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 23,
+        "joint": 8,
+        "retentionCond": 0.34782608695652173,
+        "meanJointRMSE": 0.012307950021571663,
+        "meanWrites": 155.1304347826087,
+        "meanSweeps": 48.26086956521739,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 39,
+        "joint": 15,
+        "retentionCond": 0.38461538461538464,
+        "meanJointRMSE": 0.012729513890334911,
+        "meanWrites": 190.875,
+        "meanSweeps": 51.15,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.001,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 22,
+        "joint": 11,
+        "retentionCond": 0.5,
+        "meanJointRMSE": 0.012500029465866466,
+        "meanWrites": 72.65217391304348,
+        "meanSweeps": 30.608695652173914,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 36,
+        "joint": 19,
+        "retentionCond": 0.5277777777777778,
+        "meanJointRMSE": 0.013107501048954173,
+        "meanWrites": 80.725,
+        "meanSweeps": 33.275,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.002,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 15,
+        "joint": 9,
+        "retentionCond": 0.6,
+        "meanJointRMSE": 0.012832880102863806,
+        "meanWrites": 25.217391304347824,
+        "meanSweeps": 16.52173913043478,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 24,
+        "joint": 13,
+        "retentionCond": 0.5416666666666666,
+        "meanJointRMSE": 0.013436145190098591,
+        "meanWrites": 23.975,
+        "meanSweeps": 14.85,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "threshold",
+      "param": 0.005,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 2,
+        "joint": 2,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.013964010709363775,
+        "meanWrites": 2.5652173913043477,
+        "meanSweeps": 3.4347826086956523,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 1,
+        "joint": 1,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.014288225126768214,
+        "meanWrites": 2.45,
+        "meanSweeps": 3.2,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.0005,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 23,
+        "joint": 9,
+        "retentionCond": 0.391304347826087,
+        "meanJointRMSE": 0.01182647940775517,
+        "meanWrites": 985.9130434782609,
+        "meanSweeps": 91.26086956521739,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 40,
+        "joint": 15,
+        "retentionCond": 0.375,
+        "meanJointRMSE": 0.012153202734202619,
+        "meanWrites": 1332.3,
+        "meanSweeps": 114.825,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.002,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 23,
+        "joint": 9,
+        "retentionCond": 0.391304347826087,
+        "meanJointRMSE": 0.011850679831534533,
+        "meanWrites": 1971.695652173913,
+        "meanSweeps": 185.82608695652175,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 39,
+        "joint": 14,
+        "retentionCond": 0.358974358974359,
+        "meanJointRMSE": 0.012195967224158869,
+        "meanWrites": 2366.425,
+        "meanSweeps": 200.475,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.01,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 23,
+        "joint": 11,
+        "retentionCond": 0.4782608695652174,
+        "meanJointRMSE": 0.012053507467565328,
+        "meanWrites": 8114.391304347826,
+        "meanSweeps": 699.0434782608696,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 37,
+        "joint": 21,
+        "retentionCond": 0.5675675675675675,
+        "meanJointRMSE": 0.012643083987318043,
+        "meanWrites": 8197.775,
+        "meanSweeps": 703.925,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "anchor",
+      "param": 0.03,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 15,
+        "joint": 11,
+        "retentionCond": 0.7333333333333333,
+        "meanJointRMSE": 0.01242059023593418,
+        "meanWrites": 3364,
+        "meanSweeps": 318.39130434782606,
+        "meanAexposures": 0
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 28,
+        "joint": 19,
+        "retentionCond": 0.6785714285714286,
+        "meanJointRMSE": 0.013010587546457342,
+        "meanWrites": 3410.475,
+        "meanSweeps": 315.475,
+        "meanAexposures": 0
+      }
+    },
+    {
+      "method": "joint",
+      "param": 0,
+      "cal": {
+        "n": 23,
+        "A": 23,
+        "B": 23,
+        "joint": 23,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.004160682995274679,
+        "meanWrites": 6909.782608695652,
+        "meanSweeps": 1175.7391304347825,
+        "meanAexposures": 587.8695652173913
+      },
+      "test": {
+        "n": 40,
+        "A": 40,
+        "B": 40,
+        "joint": 40,
+        "retentionCond": 1,
+        "meanJointRMSE": 0.004342786087203649,
+        "meanWrites": 8008.3,
+        "meanSweeps": 1352.85,
+        "meanAexposures": 676.425
+      }
+    }
+  ]
+}
