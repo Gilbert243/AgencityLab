@@ -1,0 +1,22 @@
+{
+  "B1B2": {
+    "json_equal_except_environment_metadata": true,
+    "byte_identical": true,
+    "sha1_git_reference": "30d46f0ac36adc52b01b7dc7ff5ea61995f8b5d2"
+  },
+  "B3": {
+    "json_equal_except_environment_metadata": true,
+    "byte_identical": true,
+    "sha1_git_reference": "458a0ab8f2823d65fc936a4c1106bfdf8ac24d93"
+  },
+  "B4": {
+    "json_equal_except_environment_metadata": true,
+    "byte_identical": true,
+    "sha1_git_reference": "7d5e6566dbd3c6c1b2b53aff7ebaa92f4cb3a595"
+  },
+  "cross": {
+    "json_equal_except_environment_metadata": true,
+    "byte_identical": true,
+    "sha1_git_reference": "bf10c415f3a9b372ab874d5685c886521ecf7ef4"
+  }
+}

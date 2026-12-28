@@ -1,0 +1,857 @@
+{
+  "B1": [
+    {
+      "after_costs": {
+        "A": 1,
+        "B": 0
+      },
+      "after_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 3,
+      "before_costs": {
+        "A": 0,
+        "B": 1
+      },
+      "before_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 0,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 2,
+      "budget": 1,
+      "case": "preserver",
+      "cost_change": {
+        "A": 1,
+        "B": -1
+      },
+      "current": [
+        "A",
+        "B"
+      ],
+      "horizon": 1,
+      "intervention": "right",
+      "lost": [],
+      "opened": [],
+      "preserved": [
+        "A",
+        "B"
+      ],
+      "restore_full_initial_state_cost": 1,
+      "restore_initial_function_cost": 1,
+      "states_oracle_work": [
+        {
+          "edges": 1,
+          "labels": 2
+        },
+        {
+          "edges": 2,
+          "labels": 3
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 0,
+        "B": 1,
+        "C": 1
+      },
+      "after_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 2,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 3,
+      "before_costs": {
+        "A": 1,
+        "B": 0
+      },
+      "before_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 3,
+      "budget": 1,
+      "case": "ouvrir",
+      "cost_change": {
+        "A": -1,
+        "B": 1
+      },
+      "current": [
+        "B",
+        "A"
+      ],
+      "horizon": 1,
+      "intervention": "right",
+      "lost": [],
+      "opened": [
+        "C"
+      ],
+      "preserved": [
+        "A",
+        "B"
+      ],
+      "restore_full_initial_state_cost": 1,
+      "restore_initial_function_cost": 1,
+      "states_oracle_work": [
+        {
+          "edges": 2,
+          "labels": 3
+        },
+        {
+          "edges": 2,
+          "labels": 3
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 1,
+        "B": 0
+      },
+      "after_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 3,
+      "before_costs": {
+        "A": 0,
+        "B": 1,
+        "C": 1
+      },
+      "before_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 2,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 3,
+      "budget": 1,
+      "case": "fermer",
+      "cost_change": {
+        "A": 1,
+        "B": -1
+      },
+      "current": [
+        "A",
+        "B"
+      ],
+      "horizon": 1,
+      "intervention": "left",
+      "lost": [
+        "C"
+      ],
+      "opened": [],
+      "preserved": [
+        "A",
+        "B"
+      ],
+      "restore_full_initial_state_cost": 1,
+      "restore_initial_function_cost": 1,
+      "states_oracle_work": [
+        {
+          "edges": 2,
+          "labels": 3
+        },
+        {
+          "edges": 2,
+          "labels": 3
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 1,
+        "C": 0,
+        "D": 1
+      },
+      "after_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 3,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 3,
+      "before_costs": {
+        "A": 0,
+        "B": 1,
+        "C": 1
+      },
+      "before_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 2,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 3,
+      "budget": 1,
+      "case": "ouvrir-et-fermer",
+      "cost_change": {
+        "A": 1,
+        "C": -1
+      },
+      "current": [
+        "A",
+        "C"
+      ],
+      "horizon": 1,
+      "intervention": "right",
+      "lost": [
+        "B"
+      ],
+      "opened": [
+        "D"
+      ],
+      "preserved": [
+        "A",
+        "C"
+      ],
+      "restore_full_initial_state_cost": 1,
+      "restore_initial_function_cost": 1,
+      "states_oracle_work": [
+        {
+          "edges": 2,
+          "labels": 3
+        },
+        {
+          "edges": 2,
+          "labels": 3
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 1,
+        "B": 0,
+        "C": 2,
+        "D": 3
+      },
+      "after_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 5,
+      "before_costs": {
+        "A": 0,
+        "B": 1,
+        "C": 3,
+        "D": 4
+      },
+      "before_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 0,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 5,
+      "budget": 5,
+      "case": "cout-sans-perte",
+      "cost_change": {
+        "A": 1,
+        "B": -1,
+        "C": -1,
+        "D": -1
+      },
+      "current": [
+        "A",
+        "B"
+      ],
+      "horizon": 5,
+      "intervention": "right",
+      "lost": [],
+      "opened": [],
+      "preserved": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "restore_full_initial_state_cost": 1,
+      "restore_initial_function_cost": 1,
+      "states_oracle_work": [
+        {
+          "edges": 14,
+          "labels": 11
+        },
+        {
+          "edges": 17,
+          "labels": 13
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 0,
+        "B": 1,
+        "C": 1
+      },
+      "after_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 2,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 3,
+      "before_costs": {
+        "A": 0,
+        "B": 1
+      },
+      "before_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 0,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 2,
+      "budget": 1,
+      "case": "meme-fonction-futurs-differents",
+      "cost_change": {
+        "A": 0,
+        "B": 0
+      },
+      "current": [
+        "A",
+        "A"
+      ],
+      "horizon": 1,
+      "intervention": null,
+      "lost": [],
+      "opened": [
+        "C"
+      ],
+      "preserved": [
+        "A",
+        "B"
+      ],
+      "restore_full_initial_state_cost": null,
+      "restore_initial_function_cost": 0,
+      "states_oracle_work": [
+        {
+          "edges": 1,
+          "labels": 2
+        },
+        {
+          "edges": 2,
+          "labels": 3
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 1,
+        "B": 0,
+        "C": 2,
+        "D": 3
+      },
+      "after_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 5,
+      "before_costs": {
+        "A": 0,
+        "B": 1,
+        "C": 3,
+        "D": 4
+      },
+      "before_state": {
+        "cycles": 8,
+        "lock": 0,
+        "rails": 15,
+        "slot": 0,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 5,
+      "budget": 5,
+      "case": "fonctions-differentes-futurs-equivalents",
+      "cost_change": {
+        "A": 1,
+        "B": -1,
+        "C": -1,
+        "D": -1
+      },
+      "current": [
+        "A",
+        "B"
+      ],
+      "horizon": 5,
+      "intervention": null,
+      "lost": [],
+      "opened": [],
+      "preserved": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "restore_full_initial_state_cost": 1,
+      "restore_initial_function_cost": 1,
+      "states_oracle_work": [
+        {
+          "edges": 14,
+          "labels": 11
+        },
+        {
+          "edges": 17,
+          "labels": 13
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "after_costs": {
+        "A": 0
+      },
+      "after_state": {
+        "cycles": 0,
+        "lock": 0,
+        "rails": 15,
+        "slot": 2,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 4,
+      "before_costs": {
+        "A": 1,
+        "B": 0
+      },
+      "before_state": {
+        "cycles": 1,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 10,
+      "budget": 3,
+      "case": "consommer-et-satisfaire",
+      "cost_change": {
+        "A": -1
+      },
+      "current": [
+        "B",
+        "A"
+      ],
+      "horizon": 2,
+      "intervention": "right",
+      "lost": [
+        "B"
+      ],
+      "opened": [],
+      "preserved": [
+        "A"
+      ],
+      "restore_full_initial_state_cost": null,
+      "restore_initial_function_cost": null,
+      "states_oracle_work": [
+        {
+          "edges": 9,
+          "labels": 10
+        },
+        {
+          "edges": 3,
+          "labels": 4
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "B": 0
+      },
+      "after_state": {
+        "cycles": 3,
+        "lock": 2,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 1,
+      "before_costs": {
+        "A": 1,
+        "B": 0,
+        "C": 2,
+        "D": 3
+      },
+      "before_state": {
+        "cycles": 3,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 21,
+      "budget": 5,
+      "case": "verrouillage",
+      "cost_change": {
+        "B": 0
+      },
+      "current": [
+        "B",
+        "B"
+      ],
+      "horizon": 3,
+      "intervention": "seal",
+      "lost": [
+        "A",
+        "C",
+        "D"
+      ],
+      "opened": [],
+      "preserved": [
+        "B"
+      ],
+      "restore_full_initial_state_cost": null,
+      "restore_initial_function_cost": 0,
+      "states_oracle_work": [
+        {
+          "edges": 23,
+          "labels": 22
+        },
+        {
+          "edges": 0,
+          "labels": 1
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 3,
+        "B": 0,
+        "C": 4
+      },
+      "after_state": {
+        "cycles": 3,
+        "lock": 1,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 2
+      },
+      "after_states": 12,
+      "before_costs": {
+        "A": 1,
+        "B": 0,
+        "C": 2,
+        "D": 3
+      },
+      "before_state": {
+        "cycles": 3,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "before_states": 29,
+      "budget": 5,
+      "case": "temporaire",
+      "cost_change": {
+        "A": 2,
+        "B": 0,
+        "C": 2
+      },
+      "current": [
+        "B",
+        "B"
+      ],
+      "horizon": 4,
+      "intervention": "hold",
+      "lost": [
+        "D"
+      ],
+      "opened": [],
+      "preserved": [
+        "A",
+        "B",
+        "C"
+      ],
+      "restore_full_initial_state_cost": 2,
+      "restore_initial_function_cost": 0,
+      "states_oracle_work": [
+        {
+          "edges": 37,
+          "labels": 34
+        },
+        {
+          "edges": 14,
+          "labels": 14
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 1,
+        "B": 0,
+        "C": 2
+      },
+      "after_state": {
+        "cycles": 3,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 12,
+      "before_costs": {
+        "A": 3,
+        "B": 0
+      },
+      "before_state": {
+        "cycles": 0,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 1,
+        "timer": 0
+      },
+      "before_states": 15,
+      "budget": 3,
+      "case": "renouvellement",
+      "cost_change": {
+        "A": -2,
+        "B": 0
+      },
+      "current": [
+        "B",
+        "B"
+      ],
+      "horizon": 2,
+      "intervention": "renew",
+      "lost": [],
+      "opened": [
+        "C"
+      ],
+      "preserved": [
+        "A",
+        "B"
+      ],
+      "restore_full_initial_state_cost": null,
+      "restore_initial_function_cost": 0,
+      "states_oracle_work": [
+        {
+          "edges": 14,
+          "labels": 15
+        },
+        {
+          "edges": 12,
+          "labels": 12
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 1,
+        "B": 0,
+        "C": 2
+      },
+      "after_state": {
+        "cycles": 3,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 12,
+      "before_costs": {
+        "A": 1,
+        "B": 0
+      },
+      "before_state": {
+        "cycles": 3,
+        "lock": 0,
+        "rails": 13,
+        "slot": 1,
+        "stock": 1,
+        "timer": 0
+      },
+      "before_states": 18,
+      "budget": 3,
+      "case": "ouvrir-topologie",
+      "cost_change": {
+        "A": 0,
+        "B": 0
+      },
+      "current": [
+        "B",
+        "B"
+      ],
+      "horizon": 2,
+      "intervention": "clip1",
+      "lost": [],
+      "opened": [
+        "C"
+      ],
+      "preserved": [
+        "A",
+        "B"
+      ],
+      "restore_full_initial_state_cost": null,
+      "restore_initial_function_cost": 0,
+      "states_oracle_work": [
+        {
+          "edges": 17,
+          "labels": 18
+        },
+        {
+          "edges": 12,
+          "labels": 12
+        }
+      ]
+    },
+    {
+      "after_costs": {
+        "A": 1,
+        "B": 0
+      },
+      "after_state": {
+        "cycles": 3,
+        "lock": 0,
+        "rails": 13,
+        "slot": 1,
+        "stock": 0,
+        "timer": 0
+      },
+      "after_states": 8,
+      "before_costs": {
+        "A": 1,
+        "B": 0,
+        "C": 2
+      },
+      "before_state": {
+        "cycles": 3,
+        "lock": 0,
+        "rails": 15,
+        "slot": 1,
+        "stock": 1,
+        "timer": 0
+      },
+      "before_states": 25,
+      "budget": 3,
+      "case": "fermer-topologie",
+      "cost_change": {
+        "A": 0,
+        "B": 0
+      },
+      "current": [
+        "B",
+        "B"
+      ],
+      "horizon": 2,
+      "intervention": "clip1",
+      "lost": [
+        "C"
+      ],
+      "opened": [],
+      "preserved": [
+        "A",
+        "B"
+      ],
+      "restore_full_initial_state_cost": null,
+      "restore_initial_function_cost": 0,
+      "states_oracle_work": [
+        {
+          "edges": 25,
+          "labels": 25
+        },
+        {
+          "edges": 7,
+          "labels": 8
+        }
+      ]
+    },
+    {
+      "after": {
+        "A": 0,
+        "B": 1
+      },
+      "before": {
+        "A": 0,
+        "B": 1,
+        "C": 1
+      },
+      "case": "politique-versus-matiere",
+      "lost": [
+        "C"
+      ],
+      "state_unchanged": true
+    },
+    {
+      "case": "budget-versus-impossible",
+      "high_budget": {
+        "A": 3,
+        "B": 0
+      },
+      "low_budget": {
+        "B": 0
+      }
+    },
+    {
+      "case": "degradation-probabiliste",
+      "existential_reachability": true,
+      "horizon": 3,
+      "hypothetical_jam_probability": "1/3",
+      "optimal_probability": "4/9",
+      "target": "C",
+      "uniform_guarantee": false
+    }
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "verification": {
+    "causal_cases": 80,
+    "divergences": 0,
+    "layered_labels": 81816,
+    "numeric": "integer and exact Fraction, deterministic exhaustive checks",
+    "oracle_cases": 23040,
+    "path_nodes": 82824,
+    "resource_checks": 7968,
+    "sensitivity_cases": 640,
+    "transition_checks": 76800
+  }
+}
