@@ -1,0 +1,10 @@
+{
+  "histories": 510,
+  "suffixes": 3586,
+  "witnessChecks": 7172,
+  "grid": 1552592,
+  "individual": 11709264,
+  "boundedQuery": 11709264,
+  "terminal": 3586,
+  "mismatch": 0
+}

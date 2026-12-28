@@ -1,0 +1,10 @@
+{
+  "T": 64,
+  "initialCorners": 16640,
+  "queryCorners": 16640,
+  "witnesses": 357760,
+  "globalCases": 9792,
+  "globalFeasible": 1692,
+  "relaxedCases": 9792,
+  "relaxedFeasible": 1764
+}
