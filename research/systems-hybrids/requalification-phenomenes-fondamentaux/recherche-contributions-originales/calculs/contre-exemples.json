@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "mask": 0,
+      "positive": 0,
+      "negative": 0,
+      "difference": 0
+    },
+    {
+      "mask": 1,
+      "positive": 0.3333333333333333,
+      "negative": 0.3333333333333333,
+      "difference": 0
+    },
+    {
+      "mask": 2,
+      "positive": 0.3333333333333333,
+      "negative": 0.3333333333333333,
+      "difference": 0
+    },
+    {
+      "mask": 3,
+      "positive": 0.625,
+      "negative": 0.625,
+      "difference": 0
+    },
+    {
+      "mask": 4,
+      "positive": -0.3333333333333333,
+      "negative": -0.3333333333333333,
+      "difference": 0
+    },
+    {
+      "mask": 5,
+      "positive": 0,
+      "negative": 0,
+      "difference": 0
+    },
+    {
+      "mask": 6,
+      "positive": 0,
+      "negative": 0,
+      "difference": 0
+    },
+    {
+      "mask": 7,
+      "positive": 0.29411764705882354,
+      "negative": 0.2884615384615385,
+      "difference": 0.005656108597285048
+    }
+  ],
+  "grid": 75,
+  "series": [
+    {
+      "r": 0.1,
+      "exact": 1.0091743119266057,
+      "formula": 1.0091743119266054
+    },
+    {
+      "r": 0.25,
+      "exact": 1.0526315789473684,
+      "formula": 1.0526315789473684
+    },
+    {
+      "r": 0.5,
+      "exact": 1.2,
+      "formula": 1.2
+    },
+    {
+      "r": 0.75,
+      "exact": 1.4736842105263157,
+      "formula": 1.4736842105263157
+    },
+    {
+      "r": 0.9,
+      "exact": 1.7431192660550459,
+      "formula": 1.7431192660550459
+    }
+  ]
+}

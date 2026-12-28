@@ -1,0 +1,77 @@
+{
+  "witness": {
+    "trace": [
+      {
+        "ref": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "bright": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "ref": [
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "bright": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "ref": [
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "bright": [
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    ],
+    "calls": 115,
+    "reconstructionCalls": 19,
+    "cnt": 256,
+    "bad": 0
+  },
+  "reconstruction": {
+    "rn": 40,
+    "ncase": 800,
+    "rerr": 0,
+    "maxact": 7,
+    "maxrec": 64,
+    "initialDark": 0,
+    "unreachable": 0
+  },
+  "distance": {
+    "graphs": 50,
+    "targets": 223,
+    "configs": 1848,
+    "checks": 10888,
+    "errors": 0,
+    "counts": {
+      "0": 99,
+      "1": 85,
+      "2": 15,
+      "3": 3
+    },
+    "infinite": 21,
+    "ampchecks": 515,
+    "ampbad": 0
+  }
+}

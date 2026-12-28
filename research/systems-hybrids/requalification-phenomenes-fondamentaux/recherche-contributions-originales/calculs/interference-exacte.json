@@ -1,0 +1,80 @@
+{
+  "counts": [
+    {
+      "h": 1,
+      "total": 4,
+      "zero": 1,
+      "nonzero": 3
+    },
+    {
+      "h": 2,
+      "total": 16,
+      "zero": 7,
+      "nonzero": 9
+    },
+    {
+      "h": 3,
+      "total": 64,
+      "zero": 37,
+      "nonzero": 27
+    },
+    {
+      "h": 4,
+      "total": 256,
+      "zero": 175,
+      "nonzero": 81
+    },
+    {
+      "h": 5,
+      "total": 1024,
+      "zero": 781,
+      "nonzero": 243
+    },
+    {
+      "h": 6,
+      "total": 4096,
+      "zero": 3367,
+      "nonzero": 729
+    },
+    {
+      "h": 7,
+      "total": 151,
+      "zero": 134,
+      "nonzero": 17
+    },
+    {
+      "h": 8,
+      "total": 151,
+      "zero": 134,
+      "nonzero": 17
+    },
+    {
+      "h": 9,
+      "total": 151,
+      "zero": 139,
+      "nonzero": 12
+    },
+    {
+      "h": 10,
+      "total": 151,
+      "zero": 144,
+      "nonzero": 7
+    },
+    {
+      "h": 11,
+      "total": 151,
+      "zero": 143,
+      "nonzero": 8
+    },
+    {
+      "h": 12,
+      "total": 151,
+      "zero": 148,
+      "nonzero": 3
+    }
+  ],
+  "total": 6366,
+  "zero": 5210,
+  "nonzero": 1156,
+  "mismatch": 0
+}

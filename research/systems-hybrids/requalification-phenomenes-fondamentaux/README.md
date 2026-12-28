@@ -146,3 +146,6 @@ Le mandat suivant a distingué la sélection des véritables problèmes scientif
 
 ## Investigation approfondie (28 décembre 2026)
 [Rapport d'orientation](investigation-approfondie/00-RAPPORT-ORIENTATION.md). Quatre investigations complémentaires, antériorités approfondies, premiers contrôles discriminants et banc séquentiel à tâches conjointement réalisables. I et II distinctes et prioritaires, III conditionnelle, IV réserve. Aucune découverte internationale revendiquée ni validation matérielle propre. Les documents antérieurs restent inchangés.
+
+## Phase de production de contributions scientifiques (28 décembre 2026)
+[Arbitrage consolidé](recherche-contributions-originales/00-RAPPORT-CONSOLIDE.md). Un candidat mathématique spécialisé (mémoire sous slabs compatibles, précision finie) démontré, antériorités à approfondir ; deux résultats exacts de réseau physique déclassés après antériorités. Calculs reproductibles, aucune revendication mondiale ni mesure physique, main intacte.

@@ -1,0 +1,10 @@
+{
+  "P": 1000003,
+  "graphs": 1098,
+  "pairs": 26704,
+  "subsets": 32766,
+  "checks": 251084,
+  "circuits": 12,
+  "proper": 8178,
+  "full": 12
+}

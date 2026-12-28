@@ -1,0 +1,7 @@
+// Counterexample to unqualified singleton/pair identification of cross-transfer.
+function solve(A,v){let n=v.length,M=A.map((r,i)=>[...r,v[i]]);for(let i=0;i<n;i++){let k=i;for(let j=i+1;j<n;j++)if(Math.abs(M[j][i])>Math.abs(M[k][i]))k=j;[M[i],M[k]]=[M[k],M[i]];let d=M[i][i];for(let j=i;j<=n;j++)M[i][j]/=d;for(let k=0;k<n;k++)if(k!==i){let d=M[k][i];for(let j=i;j<=n;j++)M[k][j]-=d*M[i][j];}}return M.map(r=>r[n]);}
+function transfer(sign,x){let M=[[1,.2,sign*.2],[.2,1,.2],[sign*.2,.2,1]],a=M.map((r,i)=>r.map((v,j)=>v*x[j]+(i===j?1:0)));let p=solve(a,[1,1,1]);return p[0]*x[0]+p[1]*x[1]-p[2]*x[2];}
+let rows=[];for(let mask=0;mask<8;mask++){let x=Array.from({length:3},(_,i)=>mask>>i&1?.5:0),positive=transfer(1,x),negative=transfer(-1,x);rows.push({mask,positive,negative,difference:positive-negative});if(mask<7&&Math.abs(positive-negative)>1e-14)throw Error('partial difference');}
+let grid=0;for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)for(let t of [.01,.1,.5,1,2])for(let u of [.01,.1,.5,1,2]){let x=[0,0,0];x[i]=t;x[j]=u;grid++;if(Math.abs(transfer(1,x)-transfer(-1,x))>1e-12)throw Error('pair differs');}
+const series=[.1,.25,.5,.75,.9].map(r=>{let C=1,delta=1,g1=C/r,g2=C/(1-r),exact=(g1+delta)*g2/(g1+delta+g2),formula=C+delta*r*r/(1+delta*r*(1-r)/C);if(Math.abs(exact-formula)>1e-14)throw Error('series');return {r,exact,formula};});
+console.log(JSON.stringify({rows,grid,series},null,2));
