@@ -1,0 +1,169 @@
+[
+  {
+    "id": 145,
+    "status": "NO",
+    "min_tree": 7,
+    "offline": [
+      "NO",
+      "NO"
+    ],
+    "choices": 20
+  },
+  {
+    "id": 156,
+    "status": "YES",
+    "min_tree": 2,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 6
+  },
+  {
+    "id": 1610,
+    "status": "YES",
+    "min_tree": 5,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 272
+  },
+  {
+    "id": 1622,
+    "status": "YES",
+    "min_tree": 5,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 272
+  },
+  {
+    "id": 1623,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 42
+  },
+  {
+    "id": 1624,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 272
+  },
+  {
+    "id": 2400,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 2
+  },
+  {
+    "id": 2401,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 3
+  },
+  {
+    "id": 2406,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 3
+  },
+  {
+    "id": 2407,
+    "status": "YES",
+    "min_tree": 4,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 10
+  },
+  {
+    "id": 2412,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 2
+  },
+  {
+    "id": 2413,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 3
+  },
+  {
+    "id": 2617,
+    "status": "YES",
+    "min_tree": 5,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 12
+  },
+  {
+    "id": 2629,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "YES",
+      "YES"
+    ],
+    "choices": 2
+  },
+  {
+    "id": 4536,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "NO"
+    ],
+    "choices": 0
+  },
+  {
+    "id": 4542,
+    "status": "YES",
+    "min_tree": 2,
+    "offline": [
+      "YES"
+    ],
+    "choices": 1
+  },
+  {
+    "id": 4548,
+    "status": "NO",
+    "min_tree": null,
+    "offline": [
+      "NO"
+    ],
+    "choices": 0
+  }
+]

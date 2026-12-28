@@ -1,0 +1,16 @@
+{
+  "both_resolved_at_300": 39,
+  "strict_at_300": 8,
+  "both_resolved_at_500": 65,
+  "strict_at_500": 18,
+  "both_resolved_at_1000": 109,
+  "strict_at_1000": 42,
+  "time_saved_ticks_1": 27,
+  "strict_prep_eval_increase": 44,
+  "only_serial_resolved_at_300": 26,
+  "neither_resolved_at_300": 46,
+  "time_saved_ticks_2": 10,
+  "only_serial_resolved_at_500": 36,
+  "neither_resolved_at_500": 10,
+  "only_serial_resolved_at_1000": 2
+}

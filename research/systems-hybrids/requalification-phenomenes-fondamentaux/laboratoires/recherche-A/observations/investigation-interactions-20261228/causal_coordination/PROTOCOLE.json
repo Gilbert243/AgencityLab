@@ -1,0 +1,747 @@
+{
+  "scope": "Exact symbolic civil resistive star, two increment-only actuators; no physical measurements",
+  "seed": 2026122905,
+  "contexts": [
+    {
+      "id": "e0",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/10",
+      "B": "2/5",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "e1",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/10",
+      "B": "2/5",
+      "tolB": "1/30",
+      "delta": "1/4"
+    },
+    {
+      "id": "e2",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/5",
+      "B": "2/5",
+      "tolB": "1/15",
+      "delta": "1/4"
+    },
+    {
+      "id": "e3",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "0",
+      "B": "2/5",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "e4",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        }
+      ],
+      "tolA": "1/10",
+      "B": "2/5",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "e5",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/10",
+      "B": "2/5",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "e6",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/5",
+      "B": "2/5",
+      "tolB": "1/15",
+      "delta": "0"
+    },
+    {
+      "id": "e7",
+      "cohort": "exploration",
+      "K": 4,
+      "start": [
+        2,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/10",
+      "B": "2/5",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "e8",
+      "cohort": "exploration",
+      "K": 4,
+      "start": [
+        1,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/10",
+      "B": "1/2",
+      "tolB": "1/15",
+      "delta": "0"
+    },
+    {
+      "id": "e9",
+      "cohort": "exploration",
+      "K": 4,
+      "start": [
+        2,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/10",
+      "B": "1/2",
+      "tolB": "1/15",
+      "delta": "0"
+    },
+    {
+      "id": "e10",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/10",
+      "B": "3/5",
+      "tolB": "1/15",
+      "delta": "0"
+    },
+    {
+      "id": "e11",
+      "cohort": "exploration",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/10",
+      "B": "1/3",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "c0",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        2,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/5",
+      "B": "1/2",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "c1",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/20",
+      "B": "1/2",
+      "tolB": "1/30",
+      "delta": "1/4"
+    },
+    {
+      "id": "c2",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        }
+      ],
+      "tolA": "1/5",
+      "B": "2/5",
+      "tolB": "1/10",
+      "delta": "0"
+    },
+    {
+      "id": "c3",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        2,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/20",
+      "B": "1/2",
+      "tolB": "1/30",
+      "delta": "1/4"
+    },
+    {
+      "id": "c4",
+      "cohort": "confirmation",
+      "K": 4,
+      "start": [
+        1,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/5",
+      "B": "2/5",
+      "tolB": "1/30",
+      "delta": "0"
+    },
+    {
+      "id": "c5",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        1,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/5",
+      "B": "3/5",
+      "tolB": "1/15",
+      "delta": "0"
+    },
+    {
+      "id": "c6",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        1,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/20",
+      "B": "1/2",
+      "tolB": "1/10",
+      "delta": "1/4"
+    },
+    {
+      "id": "c7",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        1,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/20",
+      "B": "1/4",
+      "tolB": "1/10",
+      "delta": "1/4"
+    },
+    {
+      "id": "c8",
+      "cohort": "confirmation",
+      "K": 4,
+      "start": [
+        1,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 1,
+          "f": 1
+        }
+      ],
+      "tolA": "1/5",
+      "B": "3/5",
+      "tolB": "1/10",
+      "delta": "0"
+    },
+    {
+      "id": "c9",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        2,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        }
+      ],
+      "tolA": "1/20",
+      "B": "2/5",
+      "tolB": "1/10",
+      "delta": "0"
+    },
+    {
+      "id": "c10",
+      "cohort": "confirmation",
+      "K": 3,
+      "start": [
+        2,
+        1
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        }
+      ],
+      "tolA": "1/10",
+      "B": "3/5",
+      "tolB": "1/10",
+      "delta": "0"
+    },
+    {
+      "id": "c11",
+      "cohort": "confirmation",
+      "K": 4,
+      "start": [
+        2,
+        2
+      ],
+      "worlds": [
+        {
+          "perm": 0,
+          "f": 1
+        },
+        {
+          "perm": 0,
+          "f": 2
+        },
+        {
+          "perm": 1,
+          "f": 2
+        }
+      ],
+      "tolA": "1/20",
+      "B": "1/2",
+      "tolB": "1/30",
+      "delta": "1/4"
+    }
+  ],
+  "resources": [
+    {
+      "id": "r0",
+      "H": 2,
+      "C": 2,
+      "W": 2,
+      "R": 0,
+      "I": 0,
+      "L": 4,
+      "P": 10000,
+      "S": 5000
+    },
+    {
+      "id": "r1",
+      "H": 2,
+      "C": 3,
+      "W": 2,
+      "R": 1,
+      "I": 4,
+      "L": 8,
+      "P": 10000,
+      "S": 5000
+    },
+    {
+      "id": "r2",
+      "H": 3,
+      "C": 3,
+      "W": 2,
+      "R": 1,
+      "I": 4,
+      "L": 8,
+      "P": 10000,
+      "S": 5000
+    },
+    {
+      "id": "r3",
+      "H": 3,
+      "C": 4,
+      "W": 2,
+      "R": 2,
+      "I": 8,
+      "L": 12,
+      "P": 10000,
+      "S": 5000
+    },
+    {
+      "id": "r4",
+      "H": 4,
+      "C": 5,
+      "W": 3,
+      "R": 2,
+      "I": 8,
+      "L": 12,
+      "P": 10000,
+      "S": 5000
+    },
+    {
+      "id": "r5",
+      "H": 4,
+      "C": 6,
+      "W": 4,
+      "R": 2,
+      "I": 8,
+      "L": 12,
+      "P": 10000,
+      "S": 5000
+    },
+    {
+      "id": "r6",
+      "H": 3,
+      "C": 4,
+      "W": 2,
+      "R": 2,
+      "I": 8,
+      "L": 2,
+      "P": 10000,
+      "S": 5000
+    },
+    {
+      "id": "r7",
+      "H": 3,
+      "C": 4,
+      "W": 2,
+      "R": 2,
+      "I": 8,
+      "L": 12,
+      "P": 12,
+      "S": 12
+    },
+    {
+      "id": "r8",
+      "H": 3,
+      "C": 4,
+      "W": 2,
+      "R": 2,
+      "I": 8,
+      "L": 8,
+      "P": 10000,
+      "S": 5000
+    }
+  ],
+  "orgs": [
+    {
+      "id": "serial",
+      "couple": false,
+      "setup_time": 0,
+      "setup_cost": 0
+    },
+    {
+      "id": "coupled_ideal",
+      "couple": true,
+      "setup_time": 0,
+      "setup_cost": 0
+    },
+    {
+      "id": "coupled_setup1",
+      "couple": true,
+      "setup_time": 1,
+      "setup_cost": 1
+    },
+    {
+      "id": "coupled_setup2",
+      "couple": true,
+      "setup_time": 1,
+      "setup_cost": 2
+    }
+  ],
+  "sensors": [
+    {
+      "id": "none",
+      "diagnose": false,
+      "feedback": null,
+      "snapshot": false
+    },
+    {
+      "id": "diagnose",
+      "diagnose": true,
+      "feedback": null,
+      "snapshot": false
+    },
+    {
+      "id": "feedback1",
+      "diagnose": false,
+      "feedback": 1,
+      "snapshot": false
+    },
+    {
+      "id": "feedback2",
+      "diagnose": false,
+      "feedback": 2,
+      "snapshot": false
+    },
+    {
+      "id": "snapshot",
+      "diagnose": false,
+      "feedback": null,
+      "snapshot": true
+    },
+    {
+      "id": "both",
+      "diagnose": true,
+      "feedback": 1,
+      "snapshot": false
+    }
+  ],
+  "controller": "Tree without shared nodes; total record cap L, fixed common encoding for both architectures. No implicit unbounded observation memory. Compile budget P candidate actions examined and S memo states; cap exhaustion UNKNOWN.",
+  "robustness": "Transient independent box errors around nominal conductances, no drift. Linear-fractional response extrema at endpoints and box corners. Sensor reports exact nominal state or plant parameters; this is not a model of noisy physical sensors.",
+  "oracle_cases": "All e0-e4 and c0-c3 with r0/r1/r2, org serial/coupled_ideal/setup1, none/diagnose/feedback1; independent per-world successful traces and compatible policy reconstruction may use a 200000-choice cap; abstention counted separately.",
+  "planned": "Matched organization, setup, sensing, memory, compilation comparisons; no elimination based on success."
+}

@@ -1,0 +1,4586 @@
+{
+  "by_org": {
+    "confirmation": {
+      "coupled_ideal": {
+        "NO": 402,
+        "UNKNOWN": 23,
+        "YES": 223
+      },
+      "coupled_setup1": {
+        "NO": 413,
+        "UNKNOWN": 17,
+        "YES": 218
+      },
+      "coupled_setup2": {
+        "NO": 439,
+        "UNKNOWN": 9,
+        "YES": 200
+      },
+      "serial": {
+        "NO": 459,
+        "UNKNOWN": 18,
+        "YES": 171
+      }
+    },
+    "exploration": {
+      "coupled_ideal": {
+        "NO": 340,
+        "UNKNOWN": 37,
+        "YES": 271
+      },
+      "coupled_setup1": {
+        "NO": 385,
+        "UNKNOWN": 22,
+        "YES": 241
+      },
+      "coupled_setup2": {
+        "NO": 456,
+        "UNKNOWN": 7,
+        "YES": 185
+      },
+      "serial": {
+        "NO": 445,
+        "UNKNOWN": 28,
+        "YES": 175
+      }
+    }
+  },
+  "contrasts": {
+    "confirmation": {
+      "both_vs_none": {
+        "NO->NO": 263,
+        "NO->UNKNOWN": 18,
+        "NO->YES": 21,
+        "YES->UNKNOWN": 5,
+        "YES->YES": 125,
+        "decided": 409,
+        "pairs": 432,
+        "unqualified": 23
+      },
+      "compile_cap12_to_r3": {
+        "NO->NO": 141,
+        "UNKNOWN->NO": 49,
+        "UNKNOWN->YES": 18,
+        "YES->YES": 80,
+        "decided": 221,
+        "pairs": 288,
+        "unqualified": 67
+      },
+      "coupled_ideal_vs_serial": {
+        "NO->NO": 402,
+        "NO->UNKNOWN": 4,
+        "NO->YES": 53,
+        "UNKNOWN->UNKNOWN": 18,
+        "YES->UNKNOWN": 1,
+        "YES->YES": 170,
+        "decided": 625,
+        "pairs": 648,
+        "unqualified": 23
+      },
+      "coupled_setup1_vs_serial": {
+        "NO->NO": 408,
+        "NO->UNKNOWN": 4,
+        "NO->YES": 47,
+        "UNKNOWN->NO": 3,
+        "UNKNOWN->UNKNOWN": 13,
+        "UNKNOWN->YES": 2,
+        "YES->NO": 2,
+        "YES->YES": 169,
+        "decided": 626,
+        "pairs": 648,
+        "unqualified": 22
+      },
+      "coupled_setup2_vs_serial": {
+        "NO->NO": 423,
+        "NO->YES": 36,
+        "UNKNOWN->NO": 6,
+        "UNKNOWN->UNKNOWN": 9,
+        "UNKNOWN->YES": 3,
+        "YES->NO": 10,
+        "YES->YES": 161,
+        "decided": 630,
+        "pairs": 648,
+        "unqualified": 18
+      },
+      "coupling_and_diagnose": {
+        "0000": 63,
+        "0011": 6,
+        "0101": 9,
+        "1111": 26,
+        "quartets": 108,
+        "unqualified": 4
+      },
+      "coupling_and_feedback1": {
+        "0000": 69,
+        "0101": 9,
+        "1111": 26,
+        "quartets": 108,
+        "unqualified": 4
+      },
+      "diagnose_vs_none": {
+        "NO->NO": 269,
+        "NO->UNKNOWN": 12,
+        "NO->YES": 21,
+        "YES->UNKNOWN": 2,
+        "YES->YES": 128,
+        "decided": 418,
+        "pairs": 432,
+        "unqualified": 14
+      },
+      "feedback1_vs_diagnose": {
+        "NO->NO": 269,
+        "UNKNOWN->NO": 3,
+        "UNKNOWN->UNKNOWN": 10,
+        "UNKNOWN->YES": 1,
+        "YES->NO": 21,
+        "YES->YES": 128,
+        "decided": 418,
+        "pairs": 432,
+        "unqualified": 14
+      },
+      "feedback1_vs_none": {
+        "NO->NO": 293,
+        "NO->UNKNOWN": 9,
+        "YES->UNKNOWN": 1,
+        "YES->YES": 129,
+        "decided": 422,
+        "pairs": 432,
+        "unqualified": 10
+      },
+      "feedback1_vs_snapshot": {
+        "NO->NO": 290,
+        "UNKNOWN->NO": 3,
+        "UNKNOWN->UNKNOWN": 10,
+        "UNKNOWN->YES": 1,
+        "YES->YES": 128,
+        "decided": 418,
+        "pairs": 432,
+        "unqualified": 14
+      },
+      "feedback2_vs_none": {
+        "NO->NO": 296,
+        "NO->UNKNOWN": 6,
+        "YES->YES": 130,
+        "decided": 426,
+        "pairs": 432,
+        "unqualified": 6
+      },
+      "feedback_price2_to_1": {
+        "NO->NO": 293,
+        "NO->UNKNOWN": 3,
+        "UNKNOWN->UNKNOWN": 6,
+        "YES->UNKNOWN": 1,
+        "YES->YES": 129,
+        "decided": 422,
+        "pairs": 432,
+        "unqualified": 10
+      },
+      "memory_r6_to_r3": {
+        "NO->NO": 190,
+        "NO->YES": 8,
+        "YES->YES": 90,
+        "decided": 288,
+        "pairs": 288
+      },
+      "memory_r8_to_r3": {
+        "NO->NO": 190,
+        "YES->YES": 98,
+        "decided": 288,
+        "pairs": 288
+      },
+      "snapshot_vs_none": {
+        "NO->NO": 290,
+        "NO->UNKNOWN": 12,
+        "YES->UNKNOWN": 2,
+        "YES->YES": 128,
+        "decided": 418,
+        "pairs": 432,
+        "unqualified": 14
+      }
+    },
+    "exploration": {
+      "both_vs_none": {
+        "NO->NO": 196,
+        "NO->UNKNOWN": 26,
+        "NO->YES": 94,
+        "YES->UNKNOWN": 10,
+        "YES->YES": 106,
+        "decided": 396,
+        "pairs": 432,
+        "unqualified": 36
+      },
+      "compile_cap12_to_r3": {
+        "NO->NO": 134,
+        "UNKNOWN->NO": 30,
+        "UNKNOWN->YES": 64,
+        "YES->YES": 60,
+        "decided": 194,
+        "pairs": 288,
+        "unqualified": 94
+      },
+      "coupled_ideal_vs_serial": {
+        "NO->NO": 340,
+        "NO->UNKNOWN": 7,
+        "NO->YES": 98,
+        "UNKNOWN->UNKNOWN": 28,
+        "YES->UNKNOWN": 2,
+        "YES->YES": 173,
+        "decided": 611,
+        "pairs": 648,
+        "unqualified": 37
+      },
+      "coupled_setup1_vs_serial": {
+        "NO->NO": 359,
+        "NO->UNKNOWN": 2,
+        "NO->YES": 84,
+        "UNKNOWN->NO": 2,
+        "UNKNOWN->UNKNOWN": 20,
+        "UNKNOWN->YES": 6,
+        "YES->NO": 24,
+        "YES->YES": 151,
+        "decided": 618,
+        "pairs": 648,
+        "unqualified": 30
+      },
+      "coupled_setup2_vs_serial": {
+        "NO->NO": 381,
+        "NO->YES": 64,
+        "UNKNOWN->NO": 8,
+        "UNKNOWN->UNKNOWN": 7,
+        "UNKNOWN->YES": 13,
+        "YES->NO": 67,
+        "YES->YES": 108,
+        "decided": 620,
+        "pairs": 648,
+        "unqualified": 28
+      },
+      "coupling_and_diagnose": {
+        "0000": 39,
+        "0001": 1,
+        "0011": 24,
+        "0101": 8,
+        "0111": 10,
+        "1111": 16,
+        "quartets": 108,
+        "unqualified": 10
+      },
+      "coupling_and_feedback1": {
+        "0000": 66,
+        "0011": 2,
+        "0101": 20,
+        "1111": 16,
+        "quartets": 108,
+        "unqualified": 4
+      },
+      "diagnose_vs_none": {
+        "NO->NO": 202,
+        "NO->UNKNOWN": 18,
+        "NO->YES": 96,
+        "YES->UNKNOWN": 6,
+        "YES->YES": 110,
+        "decided": 408,
+        "pairs": 432,
+        "unqualified": 24
+      },
+      "feedback1_vs_diagnose": {
+        "NO->NO": 202,
+        "UNKNOWN->NO": 12,
+        "UNKNOWN->UNKNOWN": 9,
+        "UNKNOWN->YES": 3,
+        "YES->NO": 90,
+        "YES->UNKNOWN": 1,
+        "YES->YES": 115,
+        "decided": 407,
+        "pairs": 432,
+        "unqualified": 25
+      },
+      "feedback1_vs_none": {
+        "NO->NO": 304,
+        "NO->UNKNOWN": 6,
+        "NO->YES": 6,
+        "YES->UNKNOWN": 4,
+        "YES->YES": 112,
+        "decided": 422,
+        "pairs": 432,
+        "unqualified": 10
+      },
+      "feedback1_vs_snapshot": {
+        "NO->NO": 298,
+        "NO->YES": 2,
+        "UNKNOWN->NO": 6,
+        "UNKNOWN->UNKNOWN": 10,
+        "UNKNOWN->YES": 2,
+        "YES->YES": 114,
+        "decided": 414,
+        "pairs": 432,
+        "unqualified": 18
+      },
+      "feedback2_vs_none": {
+        "NO->NO": 308,
+        "NO->UNKNOWN": 4,
+        "NO->YES": 4,
+        "YES->UNKNOWN": 2,
+        "YES->YES": 114,
+        "decided": 426,
+        "pairs": 432,
+        "unqualified": 6
+      },
+      "feedback_price2_to_1": {
+        "NO->NO": 304,
+        "NO->UNKNOWN": 2,
+        "NO->YES": 2,
+        "UNKNOWN->UNKNOWN": 6,
+        "YES->UNKNOWN": 2,
+        "YES->YES": 116,
+        "decided": 422,
+        "pairs": 432,
+        "unqualified": 10
+      },
+      "memory_r6_to_r3": {
+        "NO->NO": 164,
+        "NO->YES": 52,
+        "YES->YES": 72,
+        "decided": 288,
+        "pairs": 288
+      },
+      "memory_r8_to_r3": {
+        "NO->NO": 164,
+        "NO->YES": 6,
+        "YES->YES": 118,
+        "decided": 288,
+        "pairs": 288
+      },
+      "snapshot_vs_none": {
+        "NO->NO": 300,
+        "NO->UNKNOWN": 12,
+        "NO->YES": 4,
+        "YES->UNKNOWN": 6,
+        "YES->YES": 110,
+        "decided": 414,
+        "pairs": 432,
+        "unqualified": 18
+      }
+    }
+  },
+  "example_ids": {
+    "confirmation-both_vs_none-NO_YES": [
+      2616,
+      2621
+    ],
+    "confirmation-coupled_ideal_vs_serial-NO_YES": [
+      4536,
+      4542
+    ],
+    "confirmation-coupled_setup1_vs_serial-NO_YES": [
+      4560,
+      4572
+    ],
+    "confirmation-coupled_setup1_vs_serial-YES_NO": [
+      2617,
+      2629
+    ],
+    "confirmation-coupled_setup2_vs_serial-NO_YES": [
+      4608,
+      4626
+    ],
+    "confirmation-coupled_setup2_vs_serial-YES_NO": [
+      2617,
+      2635
+    ],
+    "confirmation-coupling_and_diagnose-0011": [
+      2616,
+      2622,
+      2617,
+      2623
+    ],
+    "confirmation-coupling_and_diagnose-0101": [
+      4536,
+      4542,
+      4537,
+      4543
+    ],
+    "confirmation-coupling_and_feedback1-0101": [
+      4536,
+      4542,
+      4538,
+      4544
+    ],
+    "confirmation-diagnose_vs_none-NO_YES": [
+      2616,
+      2617
+    ],
+    "confirmation-feedback1_vs_diagnose-YES_NO": [
+      2617,
+      2618
+    ],
+    "confirmation-memory_r6_to_r3-NO_YES": [
+      2737,
+      2665
+    ],
+    "confirmation-offline_only": [
+      2592
+    ],
+    "confirmation-setup1-annulled": [
+      4536,
+      4542,
+      4548
+    ],
+    "confirmation-setup2-annulled": [
+      4536,
+      4542,
+      4554
+    ],
+    "exploration-both_vs_none-NO_YES": [
+      48,
+      53
+    ],
+    "exploration-coupled_ideal_vs_serial-NO_YES": [
+      0,
+      6
+    ],
+    "exploration-coupled_setup1_vs_serial-NO_YES": [
+      24,
+      36
+    ],
+    "exploration-coupled_setup1_vs_serial-YES_NO": [
+      864,
+      876
+    ],
+    "exploration-coupled_setup2_vs_serial-NO_YES": [
+      72,
+      90
+    ],
+    "exploration-coupled_setup2_vs_serial-YES_NO": [
+      49,
+      67
+    ],
+    "exploration-coupling_and_diagnose-0001": [
+      2400,
+      2406,
+      2401,
+      2407
+    ],
+    "exploration-coupling_and_diagnose-0011": [
+      1152,
+      1158,
+      1153,
+      1159
+    ],
+    "exploration-coupling_and_diagnose-0101": [
+      0,
+      6,
+      1,
+      7
+    ],
+    "exploration-coupling_and_diagnose-0111": [
+      48,
+      54,
+      49,
+      55
+    ],
+    "exploration-coupling_and_feedback1-0011": [
+      1608,
+      1614,
+      1610,
+      1616
+    ],
+    "exploration-coupling_and_feedback1-0101": [
+      0,
+      6,
+      2,
+      8
+    ],
+    "exploration-diagnose_vs_none-NO_YES": [
+      48,
+      49
+    ],
+    "exploration-feedback1_vs_diagnose-YES_NO": [
+      49,
+      50
+    ],
+    "exploration-feedback1_vs_none-NO_YES": [
+      1608,
+      1610
+    ],
+    "exploration-feedback1_vs_snapshot-NO_YES": [
+      1624,
+      1622
+    ],
+    "exploration-feedback2_vs_none-NO_YES": [
+      1608,
+      1611
+    ],
+    "exploration-feedback_price2_to_1-NO_YES": [
+      1623,
+      1622
+    ],
+    "exploration-memory_r6_to_r3-NO_YES": [
+      145,
+      73
+    ],
+    "exploration-memory_r8_to_r3-NO_YES": [
+      1273,
+      1153
+    ],
+    "exploration-offline_only": [
+      0
+    ],
+    "exploration-setup1-annulled": [
+      0,
+      6,
+      12
+    ],
+    "exploration-setup2-annulled": [
+      0,
+      6,
+      18
+    ],
+    "exploration-snapshot_vs_none-NO_YES": [
+      1608,
+      1612
+    ]
+  },
+  "setup_loss": {
+    "confirmation": {
+      "setup1_after_NO": 6,
+      "setup1_after_YES": 47,
+      "setup1_original_gain": 53,
+      "setup2_after_NO": 18,
+      "setup2_after_YES": 35,
+      "setup2_original_gain": 53
+    },
+    "exploration": {
+      "setup1_after_NO": 14,
+      "setup1_after_YES": 84,
+      "setup1_original_gain": 98,
+      "setup2_after_NO": 34,
+      "setup2_after_YES": 64,
+      "setup2_original_gain": 98
+    }
+  },
+  "stats": {
+    "confirmation": {
+      "NO": 1713,
+      "UNKNOWN": 67,
+      "YES": 812,
+      "offline_only": 151,
+      "replayed_worlds": 854,
+      "rows": 2592
+    },
+    "exploration": {
+      "NO": 1626,
+      "UNKNOWN": 94,
+      "YES": 872,
+      "offline_only": 813,
+      "replayed_worlds": 2042,
+      "rows": 2592
+    }
+  },
+  "witnesses": {
+    "e0/ r0/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 7,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 2
+      }
+    },
+    "e0/ r0/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 8,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 2
+      }
+    },
+    "e0/ r0/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 6,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 2
+      }
+    },
+    "e0/ r0/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 13,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e0/ r0/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 14,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e0/ r0/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 12,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e0/ r0/ serial/ diagnose": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 1,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e0/ r0/ serial/ feedback1": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 2,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e0/ r0/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 0,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e0/ r2/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 9,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 55,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r2/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 56,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r2/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 54,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r2/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 61,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r2/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 62,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r2/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 60,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r2/ serial/ diagnose": {
+      "answer": {
+        "checks": 11,
+        "min_tree": 7,
+        "policy": {
+          "a": "diagnose",
+          "children": {
+            "0/1": {
+              "a": "V",
+              "children": {
+                "-": {
+                  "a": "U",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            },
+            "1/1": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "V",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 7,
+        "status": "YES"
+      },
+      "id": 49,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          3,
+          3,
+          2,
+          1,
+          2
+        ],
+        "occupied_table_bits": 280,
+        "records": 7,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r2/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 50,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e0/ r2/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 48,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e0/ r3/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 9,
+        "status": "YES"
+      },
+      "id": 79,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r3/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 80,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r3/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 78,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r3/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 85,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r3/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 86,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r3/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 84,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r3/ serial/ diagnose": {
+      "answer": {
+        "checks": 19,
+        "min_tree": 7,
+        "policy": {
+          "a": "diagnose",
+          "children": {
+            "0/1": {
+              "a": "V",
+              "children": {
+                "-": {
+                  "a": "U",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            },
+            "1/1": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "V",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 11,
+        "status": "YES"
+      },
+      "id": 73,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          3,
+          3,
+          2,
+          1,
+          2
+        ],
+        "occupied_table_bits": 280,
+        "records": 7,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e0/ r3/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 74,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e0/ r3/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 72,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e0/ r6/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 9,
+        "status": "YES"
+      },
+      "id": 151,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e0/ r6/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 152,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e0/ r6/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 150,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e0/ r6/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 157,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e0/ r6/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 158,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e0/ r6/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 156,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e0/ r6/ serial/ diagnose": {
+      "answer": {
+        "checks": 19,
+        "min_tree": 7,
+        "policy": null,
+        "reason": "controller_records",
+        "states": 11,
+        "status": "NO"
+      },
+      "id": 145,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e0/ r6/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 146,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e0/ r6/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 144,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 223,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 224,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 222,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 229,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 230,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 228,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ serial/ diagnose": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 217,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ serial/ feedback1": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 218,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r0/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 216,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 7,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 2,
+        "status": "NO"
+      },
+      "id": 271,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 272,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 270,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 6,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 2,
+        "status": "NO"
+      },
+      "id": 277,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 5,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 278,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 276,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ serial/ diagnose": {
+      "answer": {
+        "checks": 5,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 2,
+        "status": "NO"
+      },
+      "id": 265,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 266,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r2/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 264,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 11,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 3,
+        "status": "NO"
+      },
+      "id": 295,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 296,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 294,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 3,
+        "status": "NO"
+      },
+      "id": 301,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 302,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 300,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ serial/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 3,
+        "status": "NO"
+      },
+      "id": 289,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 290,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r3/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 288,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 11,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 3,
+        "status": "NO"
+      },
+      "id": 367,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 368,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 366,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 3,
+        "status": "NO"
+      },
+      "id": 373,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 374,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 372,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ serial/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 3,
+        "status": "NO"
+      },
+      "id": 361,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 362,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e1/ r6/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 360,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e2/ r0/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 439,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 2
+      }
+    },
+    "e2/ r0/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 440,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 2
+      }
+    },
+    "e2/ r0/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 438,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 2
+      }
+    },
+    "e2/ r0/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 445,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e2/ r0/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 446,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e2/ r0/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 444,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e2/ r0/ serial/ diagnose": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 433,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e2/ r0/ serial/ feedback1": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 434,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e2/ r0/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 432,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e2/ r2/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 9,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 7,
+        "status": "YES"
+      },
+      "id": 487,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r2/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 488,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r2/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 486,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r2/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 493,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r2/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 494,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r2/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 492,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r2/ serial/ diagnose": {
+      "answer": {
+        "checks": 11,
+        "min_tree": 7,
+        "policy": {
+          "a": "diagnose",
+          "children": {
+            "0/1": {
+              "a": "V",
+              "children": {
+                "-": {
+                  "a": "U",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            },
+            "1/1": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "V",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 9,
+        "status": "YES"
+      },
+      "id": 481,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          3,
+          3,
+          2,
+          1,
+          2
+        ],
+        "occupied_table_bits": 280,
+        "records": 7,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r2/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 482,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e2/ r2/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 480,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e2/ r3/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 10,
+        "status": "YES"
+      },
+      "id": 511,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r3/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 512,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r3/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 510,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r3/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 517,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r3/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 518,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r3/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 516,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r3/ serial/ diagnose": {
+      "answer": {
+        "checks": 19,
+        "min_tree": 7,
+        "policy": {
+          "a": "diagnose",
+          "children": {
+            "0/1": {
+              "a": "V",
+              "children": {
+                "-": {
+                  "a": "U",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            },
+            "1/1": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "V",
+                  "children": {
+                    "-": {
+                      "a": "STOP",
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 13,
+        "status": "YES"
+      },
+      "id": 505,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          3,
+          3,
+          2,
+          1,
+          2
+        ],
+        "occupied_table_bits": 280,
+        "records": 7,
+        "runtime_register_bits": 12,
+        "scenarios": 2
+      }
+    },
+    "e2/ r3/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 506,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e2/ r3/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 504,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": null
+    },
+    "e2/ r6/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 10,
+        "status": "YES"
+      },
+      "id": 583,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e2/ r6/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 584,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e2/ r6/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 582,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e2/ r6/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 8,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 589,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e2/ r6/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 6,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 590,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e2/ r6/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 3,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 2,
+        "status": "YES"
+      },
+      "id": 588,
+      "offline": [
+        "YES",
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 2
+      }
+    },
+    "e2/ r6/ serial/ diagnose": {
+      "answer": {
+        "checks": 19,
+        "min_tree": 7,
+        "policy": null,
+        "reason": "controller_records",
+        "states": 13,
+        "status": "NO"
+      },
+      "id": 577,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e2/ r6/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 578,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e2/ r6/ serial/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 1,
+        "status": "NO"
+      },
+      "id": 576,
+      "offline": [
+        "NO",
+        "NO"
+      ],
+      "replay": null
+    },
+    "e4/ r0/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 871,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 1
+      }
+    },
+    "e4/ r0/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 872,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 1
+      }
+    },
+    "e4/ r0/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 870,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 62,
+        "records": 2,
+        "runtime_register_bits": 11,
+        "scenarios": 1
+      }
+    },
+    "e4/ r0/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 2,
+        "status": "NO"
+      },
+      "id": 877,
+      "offline": [
+        "NO"
+      ],
+      "replay": null
+    },
+    "e4/ r0/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 2,
+        "status": "NO"
+      },
+      "id": 878,
+      "offline": [
+        "NO"
+      ],
+      "replay": null
+    },
+    "e4/ r0/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 2,
+        "min_tree": null,
+        "policy": null,
+        "reason": "no_safe_causal_policy",
+        "states": 2,
+        "status": "NO"
+      },
+      "id": 876,
+      "offline": [
+        "NO"
+      ],
+      "replay": null
+    },
+    "e4/ r0/ serial/ diagnose": {
+      "answer": {
+        "checks": 4,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 865,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 93,
+        "records": 3,
+        "runtime_register_bits": 11,
+        "scenarios": 1
+      }
+    },
+    "e4/ r0/ serial/ feedback1": {
+      "answer": {
+        "checks": 4,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 866,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 93,
+        "records": 3,
+        "runtime_register_bits": 11,
+        "scenarios": 1
+      }
+    },
+    "e4/ r0/ serial/ none": {
+      "answer": {
+        "checks": 4,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 864,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 124,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 93,
+        "records": 3,
+        "runtime_register_bits": 11,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 12,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 8,
+        "status": "YES"
+      },
+      "id": 919,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 12,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 7,
+        "status": "YES"
+      },
+      "id": 920,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 918,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 9,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 925,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 7,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 5,
+        "status": "YES"
+      },
+      "id": 926,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 924,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ serial/ diagnose": {
+      "answer": {
+        "checks": 10,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 913,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 120,
+        "records": 3,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ serial/ feedback1": {
+      "answer": {
+        "checks": 10,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 5,
+        "status": "YES"
+      },
+      "id": 914,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 120,
+        "records": 3,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r2/ serial/ none": {
+      "answer": {
+        "checks": 4,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 912,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 320,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 120,
+        "records": 3,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 17,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 11,
+        "status": "YES"
+      },
+      "id": 943,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 8,
+        "status": "YES"
+      },
+      "id": 944,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 942,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 11,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 8,
+        "status": "YES"
+      },
+      "id": 949,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 12,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 7,
+        "status": "YES"
+      },
+      "id": 950,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 948,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 80,
+        "records": 2,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ serial/ diagnose": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 8,
+        "status": "YES"
+      },
+      "id": 937,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 120,
+        "records": 3,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ serial/ feedback1": {
+      "answer": {
+        "checks": 12,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 6,
+        "status": "YES"
+      },
+      "id": 938,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 120,
+        "records": 3,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r3/ serial/ none": {
+      "answer": {
+        "checks": 4,
+        "min_tree": 3,
+        "policy": {
+          "a": "V",
+          "children": {
+            "-": {
+              "a": "U",
+              "children": {
+                "-": {
+                  "a": "STOP",
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "reason": "success",
+        "states": 3,
+        "status": "YES"
+      },
+      "id": 936,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 480,
+        "maxima": [
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 120,
+        "records": 3,
+        "runtime_register_bits": 12,
+        "scenarios": 1
+      }
+    },
+    "e4/ r6/ coupled_ideal/ diagnose": {
+      "answer": {
+        "checks": 17,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 11,
+        "status": "YES"
+      },
+      "id": 1015,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 1
+      }
+    },
+    "e4/ r6/ coupled_ideal/ feedback1": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 8,
+        "status": "YES"
+      },
+      "id": 1016,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 1
+      }
+    },
+    "e4/ r6/ coupled_ideal/ none": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 1014,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 1
+      }
+    },
+    "e4/ r6/ coupled_setup1/ diagnose": {
+      "answer": {
+        "checks": 11,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 8,
+        "status": "YES"
+      },
+      "id": 1021,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 1
+      }
+    },
+    "e4/ r6/ coupled_setup1/ feedback1": {
+      "answer": {
+        "checks": 12,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 7,
+        "status": "YES"
+      },
+      "id": 1022,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 1
+      }
+    },
+    "e4/ r6/ coupled_setup1/ none": {
+      "answer": {
+        "checks": 5,
+        "min_tree": 2,
+        "policy": {
+          "a": "UV",
+          "children": {
+            "-": {
+              "a": "STOP",
+              "children": {}
+            }
+          }
+        },
+        "reason": "success",
+        "states": 4,
+        "status": "YES"
+      },
+      "id": 1020,
+      "offline": [
+        "YES"
+      ],
+      "replay": {
+        "allocated_table_bits": 44,
+        "maxima": [
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        "occupied_table_bits": 44,
+        "records": 2,
+        "runtime_register_bits": 10,
+        "scenarios": 1
+      }
+    },
+    "e4/ r6/ serial/ diagnose": {
+      "answer": {
+        "checks": 14,
+        "min_tree": 3,
+        "policy": null,
+        "reason": "controller_records",
+        "states": 8,
+        "status": "NO"
+      },
+      "id": 1009,
+      "offline": [
+        "NO"
+      ],
+      "replay": null
+    },
+    "e4/ r6/ serial/ feedback1": {
+      "answer": {
+        "checks": 12,
+        "min_tree": 3,
+        "policy": null,
+        "reason": "controller_records",
+        "states": 6,
+        "status": "NO"
+      },
+      "id": 1010,
+      "offline": [
+        "NO"
+      ],
+      "replay": null
+    },
+    "e4/ r6/ serial/ none": {
+      "answer": {
+        "checks": 4,
+        "min_tree": 3,
+        "policy": null,
+        "reason": "controller_records",
+        "states": 3,
+        "status": "NO"
+      },
+      "id": 1008,
+      "offline": [
+        "NO"
+      ],
+      "replay": null
+    }
+  }
+}
