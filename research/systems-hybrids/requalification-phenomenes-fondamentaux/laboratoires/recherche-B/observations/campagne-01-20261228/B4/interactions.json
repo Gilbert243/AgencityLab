@@ -1,0 +1,286 @@
+{
+  "interactions": {
+    "confirmation": {
+      "global_and_reversibility": {
+        "0000": 234,
+        "0011": 1,
+        "0101": 24,
+        "0111": 12,
+        "1111": 49,
+        "comparable": 320,
+        "quartets": 1280,
+        "unavailable": 960
+      },
+      "known_and_reversibility": {
+        "0000": 2064,
+        "0011": 46,
+        "0101": 34,
+        "0111": 17,
+        "1111": 559,
+        "comparable": 2720,
+        "quartets": 4480,
+        "unavailable": 1760
+      },
+      "known_and_wait": {
+        "0000": 2087,
+        "0111": 85,
+        "1111": 548,
+        "comparable": 2720,
+        "quartets": 4480,
+        "unavailable": 1760
+      },
+      "reversibility_and_wait": {
+        "0000": 2064,
+        "0011": 34,
+        "0101": 46,
+        "0111": 17,
+        "1111": 559,
+        "comparable": 2720,
+        "quartets": 4480,
+        "unavailable": 1760
+      },
+      "second_key_and_reversibility": {
+        "0000": 748,
+        "0101": 68,
+        "0111": 109,
+        "1111": 163,
+        "comparable": 1088,
+        "quartets": 1792,
+        "unavailable": 704
+      }
+    },
+    "exploration": {
+      "global_and_reversibility": {
+        "0000": 74,
+        "0011": 1,
+        "0101": 30,
+        "0111": 15,
+        "1111": 40,
+        "comparable": 160,
+        "quartets": 640,
+        "unavailable": 480
+      },
+      "known_and_reversibility": {
+        "0000": 756,
+        "0011": 72,
+        "0101": 16,
+        "0111": 8,
+        "1111": 508,
+        "comparable": 1360,
+        "quartets": 2240,
+        "unavailable": 880
+      },
+      "known_and_wait": {
+        "0000": 792,
+        "0111": 40,
+        "1111": 528,
+        "comparable": 1360,
+        "quartets": 2240,
+        "unavailable": 880
+      },
+      "reversibility_and_wait": {
+        "0000": 756,
+        "0011": 16,
+        "0101": 72,
+        "0111": 8,
+        "1111": 508,
+        "comparable": 1360,
+        "quartets": 2240,
+        "unavailable": 880
+      },
+      "second_key_and_reversibility": {
+        "0000": 204,
+        "0101": 68,
+        "0111": 152,
+        "1111": 120,
+        "comparable": 544,
+        "quartets": 896,
+        "unavailable": 352
+      }
+    }
+  },
+  "minimum_observation_budget": {
+    "confirmation": {
+      "0": 111,
+      "1": 60,
+      "none": 469
+    },
+    "exploration": {
+      "0": 96,
+      "1": 75,
+      "none": 149
+    }
+  },
+  "predictions_deduplicated_within_cohort": {
+    "c": {
+      "NO": 19830,
+      "UNKNOWN": 7828,
+      "YES": 10796,
+      "unique_parameter_groups": 2240
+    },
+    "e": {
+      "NO": 7426,
+      "UNKNOWN": 3520,
+      "YES": 4540,
+      "unique_parameter_groups": 980
+    }
+  },
+  "without_width3": {
+    "confirmation": {
+      "0": 111,
+      "2": 60,
+      "none": 469
+    },
+    "exploration": {
+      "0": 96,
+      "2": 75,
+      "none": 149
+    }
+  },
+  "witness_ids": {
+    "confirmation-global_and_reversibility-0011": [
+      9187,
+      9211,
+      9243,
+      9267
+    ],
+    "confirmation-global_and_reversibility-0101": [
+      11203,
+      11227,
+      11259,
+      11283
+    ],
+    "confirmation-global_and_reversibility-0111": [
+      11427,
+      11451,
+      11483,
+      11507
+    ],
+    "confirmation-known_and_reversibility-0011": [
+      11424,
+      11536,
+      11480,
+      11592
+    ],
+    "confirmation-known_and_reversibility-0101": [
+      8960,
+      9072,
+      9016,
+      9128
+    ],
+    "confirmation-known_and_reversibility-0111": [
+      9184,
+      9296,
+      9240,
+      9352
+    ],
+    "confirmation-known_and_wait-0111": [
+      8960,
+      9072,
+      8988,
+      9100
+    ],
+    "confirmation-reversibility_and_wait-0011": [
+      8960,
+      9016,
+      8988,
+      9044
+    ],
+    "confirmation-reversibility_and_wait-0101": [
+      11424,
+      11480,
+      11452,
+      11508
+    ],
+    "confirmation-reversibility_and_wait-0111": [
+      9184,
+      9240,
+      9212,
+      9268
+    ],
+    "confirmation-second_key_and_reversibility-0101": [
+      10304,
+      10752,
+      10360,
+      10808
+    ],
+    "confirmation-second_key_and_reversibility-0111": [
+      9184,
+      9632,
+      9240,
+      9688
+    ],
+    "exploration-global_and_reversibility-0011": [
+      227,
+      251,
+      283,
+      307
+    ],
+    "exploration-global_and_reversibility-0101": [
+      31,
+      55,
+      87,
+      111
+    ],
+    "exploration-global_and_reversibility-0111": [
+      255,
+      279,
+      311,
+      335
+    ],
+    "exploration-known_and_reversibility-0011": [
+      224,
+      336,
+      280,
+      392
+    ],
+    "exploration-known_and_reversibility-0101": [
+      6,
+      118,
+      62,
+      174
+    ],
+    "exploration-known_and_reversibility-0111": [
+      230,
+      342,
+      286,
+      398
+    ],
+    "exploration-known_and_wait-0111": [
+      6,
+      118,
+      34,
+      146
+    ],
+    "exploration-reversibility_and_wait-0011": [
+      6,
+      62,
+      34,
+      90
+    ],
+    "exploration-reversibility_and_wait-0101": [
+      224,
+      280,
+      252,
+      308
+    ],
+    "exploration-reversibility_and_wait-0111": [
+      230,
+      286,
+      258,
+      314
+    ],
+    "exploration-second_key_and_reversibility-0101": [
+      1344,
+      1792,
+      1400,
+      1848
+    ],
+    "exploration-second_key_and_reversibility-0111": [
+      224,
+      672,
+      280,
+      728
+    ]
+  }
+}

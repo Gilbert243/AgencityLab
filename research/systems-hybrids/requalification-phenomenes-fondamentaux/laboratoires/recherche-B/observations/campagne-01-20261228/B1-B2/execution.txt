@@ -1,0 +1,40 @@
+{
+  "exploration": {
+    "global_prefix_controls": 1166,
+    "prefix_contracts": 2097,
+    "loss": 825,
+    "opening_fresh": 173,
+    "same_present_loses_options": 564,
+    "same_present_opens_options": 245,
+    "same_present_same_set_cost_change": 185,
+    "independent_path_checks": 72,
+    "resource_matched_contracts": 75,
+    "stock_opens": 13,
+    "cycles_open": 8,
+    "policy_opens": 19,
+    "synergy_stock_cycles": 2,
+    "probability_monotone_controls": 300,
+    "existential_but_not_certain_q1_5": 31,
+    "all_functions_single": 46,
+    "all_functions_not_guaranteed_3_rounds": 39
+  },
+  "confirmation": {
+    "global_prefix_controls": 677,
+    "prefix_contracts": 1215,
+    "loss": 469,
+    "opening_fresh": 38,
+    "same_present_loses_options": 309,
+    "same_present_opens_options": 102,
+    "same_present_same_set_cost_change": 86,
+    "independent_path_checks": 81,
+    "resource_matched_contracts": 45,
+    "stock_opens": 9,
+    "cycles_open": 6,
+    "policy_opens": 18,
+    "synergy_stock_cycles": 1,
+    "probability_monotone_controls": 180,
+    "existential_but_not_certain_q1_5": 17,
+    "all_functions_single": 12,
+    "all_functions_not_guaranteed_3_rounds": 10
+  }
+}

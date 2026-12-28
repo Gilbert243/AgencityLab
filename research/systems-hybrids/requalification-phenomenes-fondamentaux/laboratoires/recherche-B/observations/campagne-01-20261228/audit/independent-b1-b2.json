@@ -1,0 +1,495 @@
+{
+  "raw_sha256": "afd08f9378f550b3be66ecb2044e25a6708c0423a1aee0dbd2fcb686dce8023b",
+  "B1_rows": 3312,
+  "B2_rows": 120,
+  "causal_rows": 58,
+  "exact_probability_values": 1920,
+  "independently_recomputed_summary": {
+    "exploration": {
+      "prefix_contracts": 2097,
+      "loss": 825,
+      "opening_fresh": 173,
+      "same_present_loses_options": 564,
+      "same_present_opens_options": 245,
+      "same_present_same_set_cost_change": 185,
+      "global_prefix_controls": 1166,
+      "all_functions_single": 46,
+      "all_functions_not_guaranteed_3_rounds": 39,
+      "resource_matched_contracts": 75,
+      "stock_opens": 13,
+      "cycles_open": 8,
+      "policy_opens": 19,
+      "synergy_stock_cycles": 2,
+      "probability_monotone_controls": 300,
+      "existential_but_not_certain_q1_5": 31
+    },
+    "confirmation": {
+      "prefix_contracts": 1215,
+      "loss": 469,
+      "opening_fresh": 38,
+      "same_present_loses_options": 309,
+      "same_present_opens_options": 102,
+      "same_present_same_set_cost_change": 86,
+      "global_prefix_controls": 677,
+      "all_functions_single": 12,
+      "all_functions_not_guaranteed_3_rounds": 10,
+      "resource_matched_contracts": 45,
+      "stock_opens": 9,
+      "cycles_open": 6,
+      "policy_opens": 18,
+      "synergy_stock_cycles": 1,
+      "probability_monotone_controls": 180,
+      "existential_but_not_certain_q1_5": 17
+    }
+  },
+  "synergy_witnesses": [
+    {
+      "split": "exploration",
+      "j": 15,
+      "H": 4,
+      "C": 6,
+      "state": {
+        "slot": 4,
+        "rails": 3,
+        "stock": 1,
+        "cycles": 1,
+        "lock": 0,
+        "timer": 0
+      },
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [
+          "right",
+          "renew"
+        ],
+        "jam": "0"
+      },
+      "gains": {
+        "A": {
+          "cost": 6,
+          "witness": [
+            "clip3",
+            "left",
+            "clip2",
+            "left"
+          ]
+        }
+      }
+    },
+    {
+      "split": "exploration",
+      "j": 15,
+      "H": 6,
+      "C": 8,
+      "state": {
+        "slot": 4,
+        "rails": 3,
+        "stock": 1,
+        "cycles": 1,
+        "lock": 0,
+        "timer": 0
+      },
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [
+          "right",
+          "renew"
+        ],
+        "jam": "0"
+      },
+      "gains": {
+        "A": {
+          "cost": 6,
+          "witness": [
+            "clip3",
+            "left",
+            "clip2",
+            "left"
+          ]
+        }
+      }
+    },
+    {
+      "split": "confirmation",
+      "j": 3,
+      "H": 6,
+      "C": 8,
+      "state": {
+        "slot": 0,
+        "rails": 3,
+        "stock": 1,
+        "cycles": 3,
+        "lock": 0,
+        "timer": 0
+      },
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [],
+        "jam": "0"
+      },
+      "gains": {
+        "D": {
+          "cost": 8,
+          "witness": [
+            "right",
+            "right",
+            "clip2",
+            "right",
+            "clip3",
+            "right"
+          ]
+        }
+      }
+    }
+  ],
+  "fresh_horizon_witnesses": [
+    {
+      "split": "exploration",
+      "j": 3,
+      "H": 4,
+      "C": 6,
+      "prefix_step": 1,
+      "prefix_cost": 1,
+      "before": {
+        "A": 0,
+        "B": 1,
+        "C": 5
+      },
+      "after_fresh": {
+        "B": 0,
+        "A": 1,
+        "C": 4,
+        "D": 5
+      },
+      "after_global": {
+        "B": 0,
+        "A": 1,
+        "C": 4
+      },
+      "opened_only_fresh": [
+        "D"
+      ],
+      "initial": {
+        "slot": 0,
+        "rails": 11,
+        "stock": 3,
+        "cycles": 4,
+        "lock": 0,
+        "timer": 0
+      },
+      "state": {
+        "slot": 1,
+        "rails": 11,
+        "stock": 3,
+        "cycles": 3,
+        "lock": 0,
+        "timer": 0
+      },
+      "action": "right",
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [],
+        "jam": "0"
+      }
+    },
+    {
+      "split": "exploration",
+      "j": 4,
+      "H": 2,
+      "C": 6,
+      "prefix_step": 2,
+      "prefix_cost": 4,
+      "before": {
+        "C": 0,
+        "A": 3,
+        "D": 3
+      },
+      "after_fresh": {
+        "C": 0,
+        "A": 1,
+        "B": 2
+      },
+      "after_global": {
+        "C": 0
+      },
+      "opened_only_fresh": [
+        "B"
+      ],
+      "initial": {
+        "slot": 3,
+        "rails": 2,
+        "stock": 2,
+        "cycles": 2,
+        "lock": 0,
+        "timer": 0
+      },
+      "state": {
+        "slot": 3,
+        "rails": 6,
+        "stock": 0,
+        "cycles": 4,
+        "lock": 0,
+        "timer": 0
+      },
+      "action": "clip2",
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [],
+        "jam": "0"
+      }
+    },
+    {
+      "split": "exploration",
+      "j": 9,
+      "H": 4,
+      "C": 3,
+      "prefix_step": 1,
+      "prefix_cost": 2,
+      "before": {
+        "A": 0,
+        "B": 1
+      },
+      "after_fresh": {
+        "A": 0,
+        "B": 1,
+        "C": 3
+      },
+      "after_global": {
+        "A": 0,
+        "B": 1
+      },
+      "opened_only_fresh": [
+        "C"
+      ],
+      "initial": {
+        "slot": 0,
+        "rails": 7,
+        "stock": 3,
+        "cycles": 1,
+        "lock": 0,
+        "timer": 0
+      },
+      "state": {
+        "slot": 0,
+        "rails": 7,
+        "stock": 2,
+        "cycles": 4,
+        "lock": 0,
+        "timer": 0
+      },
+      "action": "renew",
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [],
+        "jam": "0"
+      }
+    },
+    {
+      "split": "exploration",
+      "j": 10,
+      "H": 1,
+      "C": 3,
+      "prefix_step": 1,
+      "prefix_cost": 2,
+      "before": {
+        "B": 0
+      },
+      "after_fresh": {
+        "B": 0,
+        "A": 1
+      },
+      "after_global": {
+        "B": 0
+      },
+      "opened_only_fresh": [
+        "A"
+      ],
+      "initial": {
+        "slot": 1,
+        "rails": 8,
+        "stock": 2,
+        "cycles": 3,
+        "lock": 0,
+        "timer": 0
+      },
+      "state": {
+        "slot": 1,
+        "rails": 9,
+        "stock": 1,
+        "cycles": 3,
+        "lock": 0,
+        "timer": 0
+      },
+      "action": "clip0",
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [],
+        "jam": "0"
+      }
+    },
+    {
+      "split": "exploration",
+      "j": 10,
+      "H": 1,
+      "C": 6,
+      "prefix_step": 1,
+      "prefix_cost": 2,
+      "before": {
+        "B": 0
+      },
+      "after_fresh": {
+        "B": 0,
+        "A": 1
+      },
+      "after_global": {
+        "B": 0
+      },
+      "opened_only_fresh": [
+        "A"
+      ],
+      "initial": {
+        "slot": 1,
+        "rails": 8,
+        "stock": 2,
+        "cycles": 3,
+        "lock": 0,
+        "timer": 0
+      },
+      "state": {
+        "slot": 1,
+        "rails": 9,
+        "stock": 1,
+        "cycles": 3,
+        "lock": 0,
+        "timer": 0
+      },
+      "action": "clip0",
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [],
+        "jam": "0"
+      }
+    },
+    {
+      "split": "exploration",
+      "j": 15,
+      "H": 1,
+      "C": 3,
+      "prefix_step": 1,
+      "prefix_cost": 2,
+      "before": {
+        "D": 0
+      },
+      "after_fresh": {
+        "D": 0,
+        "C": 1
+      },
+      "after_global": {
+        "D": 0
+      },
+      "opened_only_fresh": [
+        "C"
+      ],
+      "initial": {
+        "slot": 4,
+        "rails": 3,
+        "stock": 1,
+        "cycles": 1,
+        "lock": 0,
+        "timer": 0
+      },
+      "state": {
+        "slot": 4,
+        "rails": 11,
+        "stock": 0,
+        "cycles": 1,
+        "lock": 0,
+        "timer": 0
+      },
+      "action": "clip3",
+      "model": {
+        "kinds": [
+          "slide",
+          "clip",
+          "renew",
+          "hold",
+          "seal"
+        ],
+        "finite_cycles": true,
+        "cap": 4,
+        "policy_deny": [
+          "right",
+          "renew"
+        ],
+        "jam": "0"
+      }
+    }
+  ],
+  "Dijkstra_cache": "CacheInfo(hits=7212, misses=9050, maxsize=None, currsize=9050)",
+  "bellman_cache": "CacheInfo(hits=16008, misses=79704, maxsize=None, currsize=79704)",
+  "divergences": []
+}

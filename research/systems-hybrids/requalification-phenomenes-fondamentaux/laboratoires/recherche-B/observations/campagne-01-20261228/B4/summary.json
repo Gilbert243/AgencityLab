@@ -1,0 +1,453 @@
+{
+  "context_statistics": {
+    "c0": {
+      "GUARANTEED": 595,
+      "NO_GUARANTEE": 85,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 85,
+      "rows": 1120
+    },
+    "c1": {
+      "GUARANTEED": 272,
+      "NO_GUARANTEE": 408,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c10": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c11": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c12": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c13": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c14": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c15": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c2": {
+      "GUARANTEED": 540,
+      "NO_GUARANTEE": 140,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 140,
+      "rows": 1120
+    },
+    "c3": {
+      "GUARANTEED": 540,
+      "NO_GUARANTEE": 140,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 140,
+      "rows": 1120
+    },
+    "c4": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c5": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c6": {
+      "GUARANTEED": 500,
+      "NO_GUARANTEE": 180,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 180,
+      "rows": 1120
+    },
+    "c7": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c8": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "c9": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "e0": {
+      "GUARANTEED": 460,
+      "NO_GUARANTEE": 220,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 220,
+      "rows": 1120
+    },
+    "e1": {
+      "GUARANTEED": 272,
+      "NO_GUARANTEE": 408,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "e2": {
+      "GUARANTEED": 500,
+      "NO_GUARANTEE": 180,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 180,
+      "rows": 1120
+    },
+    "e3": {
+      "GUARANTEED": 500,
+      "NO_GUARANTEE": 180,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 180,
+      "rows": 1120
+    },
+    "e4": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "e5": {
+      "GUARANTEED": 500,
+      "NO_GUARANTEE": 180,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "offline_only": 180,
+      "rows": 1120
+    },
+    "e6": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    },
+    "e7": {
+      "NO_GUARANTEE": 680,
+      "OBSERVATION_INADMISSIBLE": 440,
+      "rows": 1120
+    }
+  },
+  "contrasts": {
+    "confirmation": {
+      "effort_1_to_2": {
+        "comparable": 2176,
+        "improves": 354,
+        "one_or_both_unavailable": 1408,
+        "pairs": 3584,
+        "same": 1822
+      },
+      "effort_horizon_1_to_2": {
+        "comparable": 2176,
+        "improves": 109,
+        "one_or_both_unavailable": 1408,
+        "pairs": 3584,
+        "same": 2067
+      },
+      "effort_horizon_2_to_3": {
+        "comparable": 2176,
+        "one_or_both_unavailable": 1408,
+        "pairs": 3584,
+        "same": 2176
+      },
+      "fine_vs_none": {
+        "comparable": 1280,
+        "improves": 120,
+        "one_or_both_unavailable": 1280,
+        "pairs": 2560,
+        "same": 1160
+      },
+      "global_vs_none": {
+        "comparable": 640,
+        "improves": 60,
+        "one_or_both_unavailable": 1920,
+        "pairs": 2560,
+        "same": 580
+      },
+      "health_vs_none": {
+        "comparable": 1280,
+        "improves": 80,
+        "one_or_both_unavailable": 1280,
+        "pairs": 2560,
+        "same": 1200
+      },
+      "known_vs_late": {
+        "comparable": 5440,
+        "improves": 85,
+        "one_or_both_unavailable": 3520,
+        "pairs": 8960,
+        "same": 5355
+      },
+      "observation_budget_plus_one": {
+        "comparable": 6400,
+        "old_unavailable_new_guaranteed": 946,
+        "one_or_both_unavailable": 7040,
+        "pairs": 13440,
+        "same": 6400
+      },
+      "reversible": {
+        "comparable": 5440,
+        "improves": 109,
+        "one_or_both_unavailable": 3520,
+        "pairs": 8960,
+        "same": 5331
+      },
+      "second_key": {
+        "comparable": 2176,
+        "improves": 245,
+        "one_or_both_unavailable": 1408,
+        "pairs": 3584,
+        "same": 1931
+      },
+      "wait": {
+        "comparable": 5440,
+        "improves": 85,
+        "one_or_both_unavailable": 3520,
+        "pairs": 8960,
+        "same": 5355
+      },
+      "width3_vs_coarse4": {
+        "comparable": 1920,
+        "improves": 180,
+        "one_or_both_unavailable": 640,
+        "pairs": 2560,
+        "same": 1740
+      },
+      "width3_vs_width2": {
+        "comparable": 1280,
+        "old_unavailable_new_guaranteed": 171,
+        "one_or_both_unavailable": 1280,
+        "pairs": 2560,
+        "same": 1280
+      }
+    },
+    "exploration": {
+      "effort_1_to_2": {
+        "comparable": 1088,
+        "improves": 440,
+        "one_or_both_unavailable": 704,
+        "pairs": 1792,
+        "same": 648
+      },
+      "effort_horizon_1_to_2": {
+        "comparable": 1088,
+        "improves": 152,
+        "one_or_both_unavailable": 704,
+        "pairs": 1792,
+        "same": 936
+      },
+      "effort_horizon_2_to_3": {
+        "comparable": 1088,
+        "one_or_both_unavailable": 704,
+        "pairs": 1792,
+        "same": 1088
+      },
+      "fine_vs_none": {
+        "comparable": 640,
+        "improves": 150,
+        "one_or_both_unavailable": 640,
+        "pairs": 1280,
+        "same": 490
+      },
+      "global_vs_none": {
+        "comparable": 320,
+        "improves": 75,
+        "one_or_both_unavailable": 960,
+        "pairs": 1280,
+        "same": 245
+      },
+      "health_vs_none": {
+        "comparable": 640,
+        "one_or_both_unavailable": 640,
+        "pairs": 1280,
+        "same": 640
+      },
+      "known_vs_late": {
+        "comparable": 2720,
+        "improves": 40,
+        "one_or_both_unavailable": 1760,
+        "pairs": 4480,
+        "same": 2680
+      },
+      "observation_budget_plus_one": {
+        "comparable": 3200,
+        "old_unavailable_new_guaranteed": 876,
+        "one_or_both_unavailable": 3520,
+        "pairs": 6720,
+        "same": 3200
+      },
+      "reversible": {
+        "comparable": 2720,
+        "improves": 152,
+        "one_or_both_unavailable": 1760,
+        "pairs": 4480,
+        "same": 2568
+      },
+      "second_key": {
+        "comparable": 1088,
+        "improves": 288,
+        "one_or_both_unavailable": 704,
+        "pairs": 1792,
+        "same": 800
+      },
+      "wait": {
+        "comparable": 2720,
+        "improves": 40,
+        "one_or_both_unavailable": 1760,
+        "pairs": 4480,
+        "same": 2680
+      },
+      "width3_vs_coarse4": {
+        "comparable": 960,
+        "improves": 225,
+        "one_or_both_unavailable": 320,
+        "pairs": 1280,
+        "same": 735
+      },
+      "width3_vs_width2": {
+        "comparable": 640,
+        "old_unavailable_new_guaranteed": 171,
+        "one_or_both_unavailable": 640,
+        "pairs": 1280,
+        "same": 640
+      }
+    }
+  },
+  "examples": {
+    "confirmation-effort_1_to_2-improves": [
+      9408,
+      9632
+    ],
+    "confirmation-effort_horizon_1_to_2-improves": [
+      9016,
+      9240
+    ],
+    "confirmation-fine_vs_none-improves": [
+      11202,
+      11210
+    ],
+    "confirmation-global_vs_none-improves": [
+      11203,
+      11227
+    ],
+    "confirmation-health_vs_none-improves": [
+      11202,
+      11222
+    ],
+    "confirmation-known_vs_late-improves": [
+      8960,
+      9072
+    ],
+    "confirmation-offline_only": 8960,
+    "confirmation-pointwise_only": 11228,
+    "confirmation-reversible-improves": [
+      9184,
+      9240
+    ],
+    "confirmation-second_key-improves": [
+      9184,
+      9632
+    ],
+    "confirmation-wait-improves": [
+      8960,
+      8988
+    ],
+    "confirmation-width3_vs_coarse4-improves": [
+      11217,
+      11213
+    ],
+    "exploration-effort_1_to_2-improves": [
+      448,
+      672
+    ],
+    "exploration-effort_horizon_1_to_2-improves": [
+      56,
+      280
+    ],
+    "exploration-fine_vs_none-improves": [
+      30,
+      38
+    ],
+    "exploration-global_vs_none-improves": [
+      31,
+      55
+    ],
+    "exploration-known_vs_late-improves": [
+      6,
+      118
+    ],
+    "exploration-offline_only": 0,
+    "exploration-pointwise_only": 28,
+    "exploration-reversible-improves": [
+      224,
+      280
+    ],
+    "exploration-second_key-improves": [
+      224,
+      672
+    ],
+    "exploration-wait-improves": [
+      6,
+      34
+    ],
+    "exploration-width3_vs_coarse4-improves": [
+      45,
+      41
+    ]
+  },
+  "independent_failures": [],
+  "rows": 26880,
+  "statistics": {
+    "confirmation": {
+      "GUARANTEED": 2447,
+      "NO_GUARANTEE": 8433,
+      "OBSERVATION_INADMISSIBLE": 7040,
+      "abstention_cells": 44044,
+      "admissible": 10880,
+      "claim_cells": 117428,
+      "naive_nonuniform_cells": 44044,
+      "no_cells": 76068,
+      "offline_impossible": 7888,
+      "offline_only": 545,
+      "offline_uniform": 2992,
+      "pointwise": 2677,
+      "pointwise_only": 230,
+      "replayed_certificates": 2447,
+      "replayed_scenarios": 5394,
+      "rows": 17920,
+      "work_limit_controls": 10880,
+      "yes_cells": 41360
+    },
+    "exploration": {
+      "GUARANTEED": 2232,
+      "NO_GUARANTEE": 3208,
+      "OBSERVATION_INADMISSIBLE": 3520,
+      "abstention_cells": 19480,
+      "admissible": 5440,
+      "claim_cells": 55688,
+      "naive_nonuniform_cells": 19480,
+      "no_cells": 32200,
+      "offline_impossible": 2448,
+      "offline_only": 760,
+      "offline_uniform": 2992,
+      "pointwise": 2592,
+      "pointwise_only": 360,
+      "replayed_certificates": 2232,
+      "replayed_scenarios": 6384,
+      "rows": 8960,
+      "work_limit_controls": 5440,
+      "yes_cells": 23488
+    }
+  }
+}

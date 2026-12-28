@@ -1,0 +1,38 @@
+{
+  "schema": "B3-observations-v1",
+  "laboratoire": "B3-preservation-restauration/b3.mjs",
+  "qualification": "311769197315f95707b19aca93f4d1350ebf07ba",
+  "objet": "Observations systématiques des transformations exogènes, restauration des prédicats fonctionnels et de trois notions de configuration dans le modèle B3 qualifié, sans modifier sa loi de transition.",
+  "exploratoire": {
+    "nominal": "41 états admissibles p,e; trois régimes fixés (frugal: free=0 stock=0 lock=0; préparé: free=1 stock=6 lock=0; verrouillé: free=0 stock=6 lock=e); allowed=31, repl=0",
+    "perturbations": "témoin intact; chaque câble présent sectionné; chaque relais présent retiré; chacun des cinq connecteurs interdit dans allowed, y compris lorsqu'il n'est pas utilisé",
+    "salvage": [
+      false,
+      true
+    ],
+    "extra": [
+      0,
+      1
+    ],
+    "horizon": 4,
+    "budget": 4,
+    "deduplication": "aucune sélection par résultat; lignes étiquetées par interventions même si états après identiques; témoin intact unique par nominal"
+  },
+  "holdout": {
+    "N": 320,
+    "seed": 28122026,
+    "generateur": "LCG uint32 Math.imul(1664525,x)+1013904223; p parmi 9,11,13,15; e parmi sous-masques incident valides; lock sous-masque d'e; allowed=e|masque pseudo-aléatoire; free=2 ou 3; stock et repl sous-masques permis; perturbation composée retrait relais présent si possible + sectionnement d'une arête + restriction connecteur + salvage et supplément déterminés par tirages avant évaluation; AMENDEMENT: p stratifié cycle 9,11,13,15 (80 chacun); pick sur bits hauts (rand()>>>8)",
+    "horizon": [
+      5,
+      6
+    ],
+    "budget": [
+      3,
+      5,
+      7
+    ]
+  },
+  "oracles": "DP qualifiée et Dijkstra sans horizon/budget sur même modèle; DFS exhaustive à indices exploratoires multiples de 37 ou holdout multiples de 13; vérification de toutes trajectoires optimales déclarées; second contrat keep=['service'] lorsque service présent avant et après.",
+  "mesures": "fonctions présentes et coûts individuels des 7 cibles, simultanéité des fonctions initiales comme intersection de prédicats sur stateCosts, coûts et étapes, état exact et stock, perte et ouverture contractuelles à horizon identique, impossibilité finie vs hors budget/horizon, écarts de maintien continu, comparateurs appariés pour salvage/extra",
+  "limites": "pas de coût physique, pas de modélisation de panne aléatoire réelle, pas de nouveau théorème ni d'origine revendiquée; ensemble fini avec effets d'échantillonnage et contrôles redondants."
+}

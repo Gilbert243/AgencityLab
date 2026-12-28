@@ -1,0 +1,2 @@
+d6e1a9b3c90fe1941842be15d2d3f882976253359daae5913b296c4d5e1da958  PROTOCOLE.json
+93fc69fae0cf04218fc3bd27c3f8348b4066b302958180e35f790c44f207c93d  ../source/B4-predictibilite-information/b4.mjs

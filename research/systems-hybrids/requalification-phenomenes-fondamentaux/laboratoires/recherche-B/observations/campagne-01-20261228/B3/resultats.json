@@ -1,0 +1,224 @@
+{
+  "schema": "B3-observations-v1",
+  "source_sha256": "dfa7c208b20d5df14701df8bdc68e1dfcda92ef3a944492415a0a1de7b8ff765",
+  "node": "v24.24.0",
+  "totals": {
+    "exploratory": 4503,
+    "holdout": 320,
+    "dfs_pairs": 147,
+    "continuous_dfs_pairs": 38,
+    "witnesses": 47813,
+    "conservation_checks": 30815,
+    "flow_checks": 4823
+  },
+  "failure": [],
+  "exploratory": {
+    "rows": 4503,
+    "targets_by_status": {
+      "service": {
+        "FEASIBLE": 3453,
+        "OUTSIDE_CONTRACT": 12,
+        "UNREACHABLE_IN_MODEL": 1038
+      },
+      "portA": {
+        "FEASIBLE": 3797,
+        "OUTSIDE_CONTRACT": 7,
+        "UNREACHABLE_IN_MODEL": 699
+      },
+      "portB": {
+        "FEASIBLE": 3797,
+        "OUTSIDE_CONTRACT": 7,
+        "UNREACHABLE_IN_MODEL": 699
+      },
+      "redundant": {
+        "FEASIBLE": 624,
+        "OUTSIDE_CONTRACT": 86,
+        "UNREACHABLE_IN_MODEL": 3793
+      },
+      "role_configuration": {
+        "FEASIBLE": 2813,
+        "OUTSIDE_CONTRACT": 32,
+        "UNREACHABLE_IN_MODEL": 1658
+      },
+      "serial_configuration": {
+        "FEASIBLE": 2407,
+        "OUTSIDE_CONTRACT": 0,
+        "UNREACHABLE_IN_MODEL": 2096
+      },
+      "full_state": {
+        "FEASIBLE": 475,
+        "OUTSIDE_CONTRACT": 0,
+        "UNREACHABLE_IN_MODEL": 4028
+      }
+    },
+    "service_initial": 2226,
+    "service_preserved_immediately": 1290,
+    "service_lost_initially": 936,
+    "service_recovered_after_loss": 770,
+    "service_recovered_role_config_no": 410,
+    "service_recovered_serial_no": 470,
+    "service_recovered_full_no": 650,
+    "role_recovered_serial_no": 406,
+    "serial_recovered_full_no": 1932,
+    "joint_original_impossible_all_separately_feasible": 106,
+    "initial_nonempty_function_set": 3276,
+    "original_joint_feasible": 2628,
+    "original_joint_infeasible": 648,
+    "empty_before_function_set": 1227,
+    "available_options_before": 11783,
+    "available_options_after": 11671,
+    "lost_options": 1422,
+    "opened_options": 1310,
+    "nonempty_lost_rows": 1174,
+    "nonempty_opened_rows": 870,
+    "continuous_rows": 1290,
+    "continuous_start_absent": 936,
+    "continuous_loses_target": 26,
+    "continuous_cost_increases": 0,
+    "service_recovery_cost_hist": {
+      "1": 640,
+      "2": 88,
+      "3": 12,
+      "4": 30
+    },
+    "dp_visits": 83425,
+    "dp_generated": 225203,
+    "dijkstra_visits": 55470,
+    "dfs_visits": 25762,
+    "same_function_cost_diff_config": 580
+  },
+  "holdout": {
+    "rows": 320,
+    "targets_by_status": {
+      "service": {
+        "FEASIBLE": 77,
+        "OUTSIDE_CONTRACT": 22,
+        "UNREACHABLE_IN_MODEL": 221
+      },
+      "portA": {
+        "FEASIBLE": 97,
+        "OUTSIDE_CONTRACT": 8,
+        "UNREACHABLE_IN_MODEL": 215
+      },
+      "portB": {
+        "FEASIBLE": 107,
+        "OUTSIDE_CONTRACT": 4,
+        "UNREACHABLE_IN_MODEL": 209
+      },
+      "redundant": {
+        "FEASIBLE": 1,
+        "OUTSIDE_CONTRACT": 1,
+        "UNREACHABLE_IN_MODEL": 318
+      },
+      "role_configuration": {
+        "FEASIBLE": 169,
+        "OUTSIDE_CONTRACT": 6,
+        "UNREACHABLE_IN_MODEL": 145
+      },
+      "serial_configuration": {
+        "FEASIBLE": 127,
+        "OUTSIDE_CONTRACT": 3,
+        "UNREACHABLE_IN_MODEL": 190
+      },
+      "full_state": {
+        "FEASIBLE": 24,
+        "OUTSIDE_CONTRACT": 0,
+        "UNREACHABLE_IN_MODEL": 296
+      }
+    },
+    "service_initial": 75,
+    "service_preserved_immediately": 7,
+    "service_lost_initially": 68,
+    "service_recovered_after_loss": 29,
+    "service_recovered_role_config_no": 17,
+    "service_recovered_serial_no": 23,
+    "service_recovered_full_no": 29,
+    "role_recovered_serial_no": 42,
+    "serial_recovered_full_no": 103,
+    "joint_original_impossible_all_separately_feasible": 3,
+    "initial_nonempty_function_set": 134,
+    "original_joint_feasible": 48,
+    "original_joint_infeasible": 86,
+    "empty_before_function_set": 186,
+    "available_options_before": 560,
+    "available_options_after": 282,
+    "lost_options": 278,
+    "opened_options": 0,
+    "nonempty_lost_rows": 156,
+    "nonempty_opened_rows": 0,
+    "continuous_rows": 7,
+    "continuous_start_absent": 68,
+    "continuous_loses_target": 0,
+    "continuous_cost_increases": 0,
+    "service_recovery_cost_hist": {
+      "1": 9,
+      "2": 2,
+      "4": 18
+    },
+    "dp_visits": 2220,
+    "dp_generated": 4086,
+    "dijkstra_visits": 1535,
+    "dfs_visits": 364,
+    "same_function_cost_diff_config": 9
+  },
+  "comparisons": {
+    "salvage_pairs": 2190,
+    "extra_pairs": 2190,
+    "salvage_improves_service": 410,
+    "extra_improves_service": 686,
+    "salvage_enables_service": 330,
+    "extra_enables_service": 534,
+    "salvage_worsens_service": 0,
+    "extra_worsens_service": 0,
+    "full_state_salvage_improves": 176,
+    "full_state_extra_worsens": 176,
+    "salvage_removed_material_hist": {
+      "0": 762,
+      "1": 1224,
+      "2": 156,
+      "3": 48
+    }
+  },
+  "witnesses": {
+    "intact": {
+      "exploratory": "exploratory:0",
+      "holdout": null
+    },
+    "recovered_function_without_role": {
+      "exploratory": "exploratory:359",
+      "holdout": "holdout:35"
+    },
+    "role_without_serial": {
+      "exploratory": "exploratory:89",
+      "holdout": "holdout:6"
+    },
+    "serial_without_full": {
+      "exploratory": "exploratory:1",
+      "holdout": "holdout:0"
+    },
+    "outside_horizon_budget": {
+      "exploratory": "exploratory:358",
+      "holdout": "holdout:31"
+    },
+    "unreachable_service": {
+      "exploratory": "exploratory:313",
+      "holdout": "holdout:13"
+    },
+    "continuous_stricter": {
+      "exploratory": "exploratory:1044",
+      "holdout": null
+    },
+    "continuity_expensive": {
+      "exploratory": null,
+      "holdout": null
+    },
+    "opened_functions": {
+      "exploratory": "exploratory:23",
+      "holdout": null
+    },
+    "joint_vs_separate": {
+      "exploratory": "exploratory:1062",
+      "holdout": "holdout:54"
+    }
+  }
+}

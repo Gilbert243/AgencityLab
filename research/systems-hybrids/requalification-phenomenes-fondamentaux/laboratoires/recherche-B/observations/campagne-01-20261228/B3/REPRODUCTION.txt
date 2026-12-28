@@ -1,0 +1,5 @@
+observations-B3.jsonl.gz: OK
+resultats.json: OK
+verification-independante.json: OK
+analyses-complementaires.json: OK
+comparaisons-appariees.jsonl.gz: OK

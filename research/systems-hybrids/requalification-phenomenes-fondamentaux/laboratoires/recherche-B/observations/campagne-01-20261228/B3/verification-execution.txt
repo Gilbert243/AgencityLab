@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "rows": 4823,
+    "bounded_oracle_pairs": 9646,
+    "unbounded_oracle_pairs": 4823,
+    "joint_checks": 9646,
+    "independent_dfs_pairs": 147,
+    "continuous_oracle_pairs": 1297,
+    "independent_continuous_dfs_pairs": 38
+  },
+  "errors": [],
+  "raw_gzip_sha256": "6c74cf35fb00fed8842d810a8bb0c4500c72a4792a7b1b157428246fad5e0a79"
+}

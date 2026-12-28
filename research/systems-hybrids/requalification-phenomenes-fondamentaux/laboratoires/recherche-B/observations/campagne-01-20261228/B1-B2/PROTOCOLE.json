@@ -1,0 +1,27 @@
+{
+  "seed_exploration": 28261201,
+  "seed_confirmation": 28261202,
+  "sizes": [
+    100,
+    60
+  ],
+  "horizons": [
+    1,
+    2,
+    4
+  ],
+  "budgets": [
+    1,
+    3,
+    6
+  ],
+  "prefix_length": 3,
+  "cap_cycles": 4,
+  "jam_probs": [
+    "0",
+    "1/5",
+    "1/2",
+    "1"
+  ],
+  "B2_strata": "first 25 exploration and first 15 confirmation, not filtered by outcomes"
+}

@@ -1,0 +1,42 @@
+{
+  "exploratory": {
+    "stock_only_pairs": 509,
+    "stock_only_service_improves": 16,
+    "stock_only_service_enables": 16,
+    "stock_only_service_worsens": 0,
+    "opened_function_extra": 1114,
+    "unlock_only_pairs": 1249,
+    "unlock_only_service_improves": 162,
+    "unlock_only_service_enables": 162,
+    "unlock_only_service_worsens": 0,
+    "opened_function_no_extra": 196,
+    "lost_service_UNREACHABLE_IN_MODEL": 162,
+    "lost_service_FEASIBLE": 770,
+    "lost_service_OUTSIDE_CONTRACT": 4,
+    "separate_vs_joint_global": 98,
+    "continuous_target_loss_after_change": 24,
+    "separate_vs_joint_outside_contract": 8
+  },
+  "holdout": {
+    "stock_only_pairs": 225,
+    "stock_only_service_improves": 48,
+    "stock_only_service_enables": 48,
+    "stock_only_service_worsens": 0,
+    "lost_service_UNREACHABLE_IN_MODEL": 31,
+    "lost_service_OUTSIDE_CONTRACT": 8,
+    "unlock_only_pairs": 20,
+    "unlock_only_service_improves": 0,
+    "unlock_only_service_enables": 0,
+    "unlock_only_service_worsens": 0,
+    "lost_service_FEASIBLE": 29,
+    "separate_vs_joint_outside_contract": 2,
+    "separate_vs_joint_global": 1
+  },
+  "witnesses": {
+    "stock_only_improves": "exploratory:146",
+    "opened_without_extra": "exploratory:199",
+    "unlock_only_improves": "exploratory:930",
+    "continuous_target_loss_after_change": "exploratory:1069"
+  },
+  "matched_rows": 2003
+}
