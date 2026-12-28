@@ -1,0 +1,228 @@
+{
+  "node": "v24.24.0",
+  "replicates": 3,
+  "mode": "terminal, no local cap, archive access as declared",
+  "units": "milliseconds policy loop, external archive simulated in RAM; no I/O latency",
+  "results": [
+    {
+      "family": "calibration",
+      "policy": "params",
+      "samples": [
+        4.283755000000028,
+        4.500158000000226,
+        4.583978999999999
+      ],
+      "median": 4.500158000000226,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "summary",
+      "samples": [
+        5.301258999999959,
+        5.143001999999967,
+        4.724341000000095
+      ],
+      "median": 5.143001999999967,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "region",
+      "samples": [
+        4.638068999999945,
+        5.746932999999956,
+        5.794365999999997
+      ],
+      "median": 5.746932999999956,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "redundant",
+      "samples": [
+        6.177260999999987,
+        6.496141999999907,
+        6.775564999999972
+      ],
+      "median": 6.496141999999907,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "limited",
+      "samples": [
+        5.3855159999999955,
+        5.868145999999854,
+        4.685551999999575
+      ],
+      "median": 5.3855159999999955,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "approx",
+      "samples": [
+        4.701280999999824,
+        5.57847200000009,
+        5.539148999999782
+      ],
+      "median": 5.539148999999782,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "full",
+      "samples": [
+        4.668118000000277,
+        4.458476000000417,
+        5.29305700000009
+      ],
+      "median": 4.668118000000277,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "archive",
+      "samples": [
+        4.653298000000063,
+        4.55790600000023,
+        4.623304999999846
+      ],
+      "median": 4.623304999999846,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "archive-limited",
+      "samples": [
+        4.652929000000199,
+        4.197253999999589,
+        4.874993999999674
+      ],
+      "median": 4.652929000000199,
+      "rounds": 60
+    },
+    {
+      "family": "calibration",
+      "policy": "adaptive",
+      "samples": [
+        4.4703290000003335,
+        4.269603999999731,
+        4.230057999999644
+      ],
+      "median": 4.269603999999731,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "params",
+      "samples": [
+        3.0377610000008417,
+        3.723544000000402,
+        3.5521690000002764
+      ],
+      "median": 3.5521690000002764,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "summary",
+      "samples": [
+        3.731687999999849,
+        3.362264000000323,
+        3.926102999999898
+      ],
+      "median": 3.731687999999849,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "region",
+      "samples": [
+        3.3687969999996312,
+        3.623352999999611,
+        4.042266999999697
+      ],
+      "median": 3.623352999999611,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "redundant",
+      "samples": [
+        5.702284999999847,
+        5.391752999999653,
+        4.9804840000001604
+      ],
+      "median": 5.391752999999653,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "limited",
+      "samples": [
+        4.524563999999941,
+        4.1152809999993,
+        4.680703000000108
+      ],
+      "median": 4.524563999999941,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "approx",
+      "samples": [
+        4.96568700000023,
+        5.559198000000151,
+        4.532853999999702
+      ],
+      "median": 4.96568700000023,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "full",
+      "samples": [
+        3.8017199999994773,
+        3.807689000000323,
+        4.168220000000019
+      ],
+      "median": 3.807689000000323,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "archive",
+      "samples": [
+        3.9907130000004827,
+        3.687077999999815,
+        3.565240999999787
+      ],
+      "median": 3.687077999999815,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "archive-limited",
+      "samples": [
+        3.2664389999994228,
+        4.414383999999927,
+        3.6902070000001004
+      ],
+      "median": 3.6902070000001004,
+      "rounds": 60
+    },
+    {
+      "family": "allocation",
+      "policy": "adaptive",
+      "samples": [
+        3.3910710000009203,
+        4.254100999999537,
+        3.248189999999795
+      ],
+      "median": 3.3910710000009203,
+      "rounds": 60
+    }
+  ]
+}

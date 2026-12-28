@@ -1,0 +1,2730 @@
+[
+  {
+    "id": "C-stable",
+    "family": "calibration",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      3,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 7,
+          "hi": 7
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "C-conflict",
+    "family": "calibration",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      3,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 6
+        },
+        "cap": 14,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "C-terminal-only",
+    "family": "calibration",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      2,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 0,
+          "hi": 0
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 3
+        },
+        "cap": 14,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "C-horizon",
+    "family": "calibration",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      1,
+      1
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 1,
+          "hi": 1
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 7,
+          "hi": 7
+        },
+        "cap": 14,
+        "H": 1
+      }
+    ]
+  },
+  {
+    "id": "C-tolerance",
+    "family": "calibration",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      3,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 8,
+          "hi": 9
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 8,
+          "hi": 8
+        },
+        "cap": 14,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "A-stable",
+    "family": "allocation",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      2,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 2,
+          "hi": 7
+        },
+        "cap": 8,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 2,
+          "hi": 7
+        },
+        "cap": 8,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 8
+        },
+        "cap": 8,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "A-material",
+    "family": "allocation",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      1,
+      1
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 7
+        },
+        "cap": 8,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 7
+        },
+        "cap": 5,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "A-invalid-start",
+    "family": "allocation",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      5,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 5,
+          "hi": 5
+        },
+        "cap": 9,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 1,
+          "hi": 7
+        },
+        "cap": 5,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "A-transfer",
+    "family": "allocation",
+    "regime": "control",
+    "K": 7,
+    "start": [
+      2,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 8,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 3
+        },
+        "cap": 8,
+        "H": 6
+      }
+    ]
+  },
+  {
+    "id": "calibration-qualification-0",
+    "family": "calibration",
+    "regime": "stable",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      6,
+      6
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 6
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 12,
+          "hi": 12
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 6
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 6
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 18,
+          "hi": 18
+        },
+        "cap": 14,
+        "H": 2
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-1",
+    "family": "calibration",
+    "regime": "drift",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      1,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 5,
+          "hi": 5
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -11,
+          "hi": -11
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 11,
+          "hi": 11
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 15,
+          "hi": 15
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 10,
+          "hi": 10
+        },
+        "cap": 10,
+        "H": 6
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-2",
+    "family": "calibration",
+    "regime": "noise",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      7,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 23,
+          "hi": 25
+        },
+        "cap": 14,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 21,
+          "hi": 23
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 15,
+          "hi": 17
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": -6,
+          "hi": -4
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": -6,
+          "hi": -4
+        },
+        "cap": 14,
+        "H": 6
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-3",
+    "family": "calibration",
+    "regime": "precision",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      2,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 7,
+          "hi": 15
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 10
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -2,
+            1
+          ],
+          "lo": -1,
+          "hi": 3
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 3,
+          "hi": 3
+        },
+        "cap": 14,
+        "H": 2
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-4",
+    "family": "calibration",
+    "regime": "stable",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      2,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 11,
+          "hi": 11
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 11,
+          "hi": 11
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 9,
+          "hi": 9
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 3,
+          "hi": 3
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 9,
+          "hi": 9
+        },
+        "cap": 10,
+        "H": 4
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-5",
+    "family": "calibration",
+    "regime": "drift",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      2,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 5,
+          "hi": 5
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -2,
+          "hi": -2
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 10,
+          "hi": 10
+        },
+        "cap": 14,
+        "H": 2
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-6",
+    "family": "calibration",
+    "regime": "noise",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      4,
+      3
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -11,
+          "hi": -9
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": -2,
+          "hi": 0
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 13,
+          "hi": 15
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": -1,
+          "hi": 1
+        },
+        "cap": 14,
+        "H": 2
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-7",
+    "family": "calibration",
+    "regime": "precision",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      2,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -8,
+          "hi": 0
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 1,
+          "hi": 7
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -6,
+          "hi": -2
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 10,
+        "H": 6
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-8",
+    "family": "calibration",
+    "regime": "stable",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      3,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 11,
+          "hi": 11
+        },
+        "cap": 14,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 2,
+          "hi": 2
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": -1,
+          "hi": -1
+        },
+        "cap": 14,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -7,
+          "hi": -7
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 5,
+          "hi": 5
+        },
+        "cap": 14,
+        "H": 6
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-9",
+    "family": "calibration",
+    "regime": "drift",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      3,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 1,
+          "hi": 1
+        },
+        "cap": 14,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -15,
+          "hi": -15
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": -3,
+          "hi": -3
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 1,
+          "hi": 1
+        },
+        "cap": 14,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 6
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-10",
+    "family": "calibration",
+    "regime": "noise",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      2,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 2,
+          "hi": 4
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 2,
+          "hi": 4
+        },
+        "cap": 10,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 2,
+          "hi": 4
+        },
+        "cap": 10,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -6,
+          "hi": -4
+        },
+        "cap": 10,
+        "H": 4
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "calibration-qualification-11",
+    "family": "calibration",
+    "regime": "precision",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      1,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 0,
+          "hi": 8
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 1,
+          "hi": 7
+        },
+        "cap": 10,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 4,
+          "hi": 8
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 2,
+          "hi": 4
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 7,
+          "hi": 7
+        },
+        "cap": 10,
+        "H": 2
+      }
+    ],
+    "seed": 101
+  },
+  {
+    "id": "allocation-qualification-0",
+    "family": "allocation",
+    "regime": "stable",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      4,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 8,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 8,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -1,
+          "hi": 1
+        },
+        "cap": 8,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -1,
+          "hi": 1
+        },
+        "cap": 8,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 8,
+        "H": 2
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-1",
+    "family": "allocation",
+    "regime": "drift",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      7,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 11,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 12,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 13,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -4,
+          "hi": -2
+        },
+        "cap": 6,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -1,
+          "hi": 1
+        },
+        "cap": 10,
+        "H": 4
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-2",
+    "family": "allocation",
+    "regime": "noise",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      5,
+      6
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 11,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 12,
+          "hi": 14
+        },
+        "cap": 11,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 11,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 9,
+          "hi": 11
+        },
+        "cap": 11,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": 0,
+          "hi": 2
+        },
+        "cap": 11,
+        "H": 10
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-3",
+    "family": "allocation",
+    "regime": "precision",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      6,
+      7
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 11
+        },
+        "cap": 13,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 10
+        },
+        "cap": 13,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -3,
+          "hi": 1
+        },
+        "cap": 13,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -2,
+          "hi": 0
+        },
+        "cap": 13,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 13,
+          "hi": 13
+        },
+        "cap": 13,
+        "H": 10
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-4",
+    "family": "allocation",
+    "regime": "stable",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      1,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 9,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 0,
+          "hi": 2
+        },
+        "cap": 9,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 9,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 9,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 9,
+        "H": 4
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-5",
+    "family": "allocation",
+    "regime": "drift",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      7,
+      6
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 13,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 4,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 1,
+          "hi": 3
+        },
+        "cap": 12,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 0,
+          "hi": 2
+        },
+        "cap": 7,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 13,
+        "H": 10
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-6",
+    "family": "allocation",
+    "regime": "noise",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      5,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 10,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": 0,
+          "hi": 2
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 10,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 9,
+          "hi": 11
+        },
+        "cap": 10,
+        "H": 4
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-7",
+    "family": "allocation",
+    "regime": "precision",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      6,
+      3
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 5,
+          "hi": 13
+        },
+        "cap": 9,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 9
+        },
+        "cap": 9,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 1,
+          "hi": 5
+        },
+        "cap": 9,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 9,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 3
+        },
+        "cap": 9,
+        "H": 6
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-8",
+    "family": "allocation",
+    "regime": "stable",
+    "split": "qualification",
+    "K": 7,
+    "start": [
+      4,
+      7
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 11,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 10,
+          "hi": 12
+        },
+        "cap": 11,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 11,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -4,
+          "hi": -2
+        },
+        "cap": 11,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 11,
+        "H": 4
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-9",
+    "family": "allocation",
+    "regime": "drift",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      3,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 2,
+          "hi": 4
+        },
+        "cap": 9,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 1,
+          "hi": 3
+        },
+        "cap": 4,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 6,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 3,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 2,
+        "H": 4
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-10",
+    "family": "allocation",
+    "regime": "noise",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      2,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -6,
+          "hi": -4
+        },
+        "cap": 7,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 2,
+          "hi": 4
+        },
+        "cap": 7,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 7,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 7,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 5,
+          "hi": 7
+        },
+        "cap": 7,
+        "H": 6
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "allocation-qualification-11",
+    "family": "allocation",
+    "regime": "precision",
+    "split": "qualification",
+    "K": 5,
+    "start": [
+      1,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": -3,
+          "hi": 5
+        },
+        "cap": 7,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 2,
+          "hi": 8
+        },
+        "cap": 7,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 7
+        },
+        "cap": 7,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -5,
+          "hi": -3
+        },
+        "cap": 7,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 5,
+          "hi": 5
+        },
+        "cap": 7,
+        "H": 10
+      }
+    ],
+    "seed": 202
+  },
+  {
+    "id": "calibration-validation-0",
+    "family": "calibration",
+    "regime": "stable",
+    "split": "validation",
+    "K": 7,
+    "start": [
+      2,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 10,
+          "hi": 10
+        },
+        "cap": 14,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -2,
+          "hi": -2
+        },
+        "cap": 14,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 14,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 6,
+          "hi": 6
+        },
+        "cap": 14,
+        "H": 4
+      }
+    ],
+    "seed": 9031
+  },
+  {
+    "id": "calibration-validation-1",
+    "family": "calibration",
+    "regime": "drift",
+    "split": "validation",
+    "K": 5,
+    "start": [
+      3,
+      4
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 1,
+          "hi": 1
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 0,
+          "hi": 0
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 7,
+          "hi": 7
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            3,
+            1
+          ],
+          "lo": 4,
+          "hi": 4
+        },
+        "cap": 10,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 3,
+          "hi": 3
+        },
+        "cap": 10,
+        "H": 2
+      }
+    ],
+    "seed": 9031
+  },
+  {
+    "id": "calibration-validation-2",
+    "family": "calibration",
+    "regime": "noise",
+    "split": "validation",
+    "K": 5,
+    "start": [
+      5,
+      1
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": -5,
+          "hi": -3
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            2,
+            1
+          ],
+          "lo": 10,
+          "hi": 12
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -2,
+            1
+          ],
+          "lo": -9,
+          "hi": -7
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -15,
+          "hi": -13
+        },
+        "cap": 10,
+        "H": 4
+      }
+    ],
+    "seed": 9031
+  },
+  {
+    "id": "calibration-validation-3",
+    "family": "calibration",
+    "regime": "precision",
+    "split": "validation",
+    "K": 5,
+    "start": [
+      1,
+      2
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -5,
+          "hi": 3
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -2,
+            1
+          ],
+          "lo": -3,
+          "hi": 3
+        },
+        "cap": 10,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 1,
+          "hi": 5
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            -3,
+            1
+          ],
+          "lo": -2,
+          "hi": 0
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            -1,
+            1
+          ],
+          "lo": 1,
+          "hi": 1
+        },
+        "cap": 10,
+        "H": 10
+      }
+    ],
+    "seed": 9031
+  },
+  {
+    "id": "allocation-validation-0",
+    "family": "allocation",
+    "regime": "stable",
+    "split": "validation",
+    "K": 5,
+    "start": [
+      2,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 7,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 7,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -4,
+          "hi": -2
+        },
+        "cap": 7,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 6,
+          "hi": 8
+        },
+        "cap": 7,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 1,
+          "hi": 3
+        },
+        "cap": 7,
+        "H": 6
+      }
+    ],
+    "seed": 9032
+  },
+  {
+    "id": "allocation-validation-1",
+    "family": "allocation",
+    "regime": "drift",
+    "split": "validation",
+    "K": 5,
+    "start": [
+      5,
+      3
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": 1,
+          "hi": 3
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": 1,
+          "hi": 3
+        },
+        "cap": 9,
+        "H": 4
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -1,
+          "hi": 1
+        },
+        "cap": 2,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 0,
+          "hi": 2
+        },
+        "cap": 10,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 3,
+        "H": 4
+      }
+    ],
+    "seed": 9032
+  },
+  {
+    "id": "allocation-validation-2",
+    "family": "allocation",
+    "regime": "noise",
+    "split": "validation",
+    "K": 5,
+    "start": [
+      5,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": 0,
+          "hi": 2
+        },
+        "cap": 10,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 5
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 7,
+          "hi": 9
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 4,
+          "hi": 6
+        },
+        "cap": 10,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -1,
+          "hi": 1
+        },
+        "cap": 10,
+        "H": 4
+      }
+    ],
+    "seed": 9032
+  },
+  {
+    "id": "allocation-validation-3",
+    "family": "allocation",
+    "regime": "precision",
+    "split": "validation",
+    "K": 7,
+    "start": [
+      3,
+      5
+    ],
+    "rounds": [
+      {
+        "task": {
+          "a": [
+            1,
+            1
+          ],
+          "lo": 4,
+          "hi": 12
+        },
+        "cap": 9,
+        "H": 2
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 2,
+          "hi": 8
+        },
+        "cap": 9,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            0,
+            1
+          ],
+          "lo": 3,
+          "hi": 7
+        },
+        "cap": 9,
+        "H": 6
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            -1
+          ],
+          "lo": -3,
+          "hi": -1
+        },
+        "cap": 9,
+        "H": 10
+      },
+      {
+        "task": {
+          "a": [
+            1,
+            0
+          ],
+          "lo": 3,
+          "hi": 3
+        },
+        "cap": 9,
+        "H": 10
+      }
+    ],
+    "seed": 9032
+  }
+]

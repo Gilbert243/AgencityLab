@@ -1,0 +1,25 @@
+# M-SLAB : instruments d'information, de conservation et d'adaptation
+Direction scientifique : Ir Gilbert BEMWIZ, 28 décembre 2026.
+Références : conception 0ede7ee, qualification M-SLAB 33847a6, qualification A 7e9befa. A et B restent des recherches distinctes. Le présent dossier est uniquement une réalisation/qualification d'instruments, sans campagne originale et sans article.
+
+## Réutilisation et architecture
+A1 et A4 sont importés dans L1 depuis leurs fichiers épinglés (SHA Git vérifiés). Aucun duplicata d'A dans le dépôt; l'option --a-ref permet un environnement isolé. A2 et A3 apportent modèle de transition, conservation terminale/continue. L2 adapte transitions atomiques A3 aux tâches affines et ressources; vérification de la fonction historique par 3 894 comparaisons indépendantes, aucune divergence. Inventaire et raisons de non-transposition : audit/INVENTAIRE-REUTILISATION.md. Les oracles independentement implémentés ne réutilisent pas les prédicats testés.
+
+## Résultats de qualification
+- L1 : ensemble fini, régions compactes rationnelles, intervalles, contraintes affines et grilles/nonconvexes finies. 4 096 cas finis exhaustifs, 240 aléatoires préfixés, 360 contrôles rationnels, 120 contrôles de classes rationnelles, 81 appels comparatifs A4, 512 contrats causaux; 8 mutations détectées, 2 entrées invalides rejetées, cap UNKNOWN. Cas M-SLAB T1–3 témoins : classes 2/4/8, suffixe connu 2, tolérance d'une violation 1 (contrats différents). Classes collectives, coût d'encodage et adaptation causale ne sont pas identifiés artificiellement.
+- L2 : calibration gain/décalage et allocation de ressources avec 10 politiques. 41 scénarios, 7 240 traces, 432 oracles indépendants distincts, 167 116 assertions; dix mutations détectées. Coûts persistants, transitoires/estimés, préparation, accès externes, opérations, temps wall-clock Node distincts. Réussite nouvelle/ancienne/conjointe, violations, changement de précision, budget et restauration; conservation terminale distincte de continue. L'archive n'est pas un accès gratuit et une politique échouée ne prouve pas impossibilité.
+- L3 : protocole matériel de calibration, préconditions, étalonnage, critères de réception. Non réalisé : pas d'équipement ni de mesure. Ne bloque pas L1/L2.
+
+## Contre-expertise indépendante
+L1 version finale SHA256 ef7b93ceeb4434d17d3c89066f21107c2f386e2ffd0683f848fce478f0424d8b : 72 scénarios finis réservés et 72 conditionnels, six faisabilités rationnelles et quatre partitions rationnelles, trois causaux, cinq mutations réelles détectées. L2 version finale SHA256 95bedb8a09ad5c66501bce086eb86c9fc39dc39b76000be73313138ecfd6a565 : 33 scénarios indépendants (9 structurés + 24 aléatoires sans filtre), 4 680 traces, 9 360 comparaisons de chemins, 161 484 assertions, quatre paires d'histoire cachée, six mutations détectées. Audit directement sur code final. Aucune divergence. Les corrections de garde départ, coût global/auxiliaire, lecture/écriture archive, métadonnées, UNKNOWN et distinction restauration/échec historique sont conservées dans les rapports.
+
+## Reproduction
+Depuis laboratoires :
+1. python3 -B L1/l1.py > /tmp/l1-qualification.json (l'arbre dépôt complet contient A, sinon --a-ref avec les 2 sources exactes). Comparer à L1/qualification.json.
+2. node L2/l2.mjs /tmp/l2-qualification (Node 24, aucune dépendance externe). Comparer scénarios et traces décompressées avec L2/out, ignorer temps dans rapport. node L2/verify_a3_edges.mjs avec chemin exact de A3 documenté dans L2/README.md.
+3. cd audit ; python3 -B heldout_oracle.py ; python3 -B audit_l1.py ; python3 -B audit_l2.py.
+Les moteurs L1/L2 ont été réexécutés par le coordinateur : L1 exact byte-à-byte; scénarios et traces L2 exacts; synthèse identique hors chronométrage. Gzip compressé sans perte; vérifier les SHA bruts indiqués dans les rapports. Les tests de qualification ne sont pas une observation physique. Les fichiers timings changent légitimement avec l'environnement.
+
+## Verdict et prochaine campagne
+L1 et L2 **qualifiés sous conditions** : exactitude mathématique sur leurs domaines déclarés, oracles confrontés, cas neutres, positifs, négatifs et UNKNOWN, défauts critiques corrigés. Ils peuvent étudier état suffisant, résumé compact, mémoire nécessaire, conflit physique modélisé, échec stratégie, accès extérieur et précision. L1 ne prétend pas calculer toutes les difficultés de streaming ou un optimum de mémoire transitoire; L2 n'établit pas optimalité générale, coût matériel ou continuité physique. L3 **non réalisé**, protocole prêt.
+La prochaine phase devra fixer distribution et critères avant observation, disjoindre contrats, préenregistrer un nouveau corpus/graines non utilisés dans qualification, comparer régimes mémoire/accès/ressources identiques et conserver tous les échecs. Les réserves indépendantes déjà utilisées ici font partie de la qualification, pas d'une future campagne. Aucune prétention d'originalité internationale et aucune modification de main. Les antériorités M-SLAB restent telles que qualifiées.

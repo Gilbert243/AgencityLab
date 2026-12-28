@@ -1,0 +1,4749 @@
+{
+  "source_sha256": "ef7b93ceeb4434d17d3c89066f21107c2f386e2ffd0683f848fce478f0424d8b",
+  "finite": [
+    {
+      "id": "heldout-pairwise-triangle",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-identical-history",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2
+          ],
+          "witness_indices": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-no-common-but-promised-branches",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-singletons",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-nested",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2
+          ],
+          "witness_indices": [
+            1,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-unobservable-old-impossible",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            1,
+            2
+          ],
+          "witness_indices": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-query-common-only-for-two",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-common-with-redundancy",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "witness_indices": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-00",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "witness_indices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-01",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-02",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witness_indices": [
+            4
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "witness_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-03",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            2,
+            3,
+            5
+          ],
+          "witness_indices": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-04",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            3
+          ],
+          "witness_indices": [
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-05",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2,
+            3
+          ],
+          "witness_indices": [
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-06",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            3
+          ],
+          "witness_indices": [
+            1,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            4
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-07",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-08",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "witness_indices": [
+            3,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            3
+          ],
+          "witness_indices": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-09",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "witness_indices": [
+            4,
+            4
+          ]
+        },
+        {
+          "history_indices": [
+            3,
+            4
+          ],
+          "witness_indices": [
+            3,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-10",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0,
+            1,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-11",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "witness_indices": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-12",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-13",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2
+          ],
+          "witness_indices": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-14",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            3
+          ],
+          "witness_indices": [
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            0,
+            4,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-15",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            2,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-16",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-17",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2,
+            5
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            3,
+            4
+          ],
+          "witness_indices": [
+            2,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-18",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "witness_indices": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-19",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2
+          ],
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            3,
+            4
+          ],
+          "witness_indices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-20",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witness_indices": [
+            1,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-21",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            2
+          ],
+          "witness_indices": [
+            4,
+            1,
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-22",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-23",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-24",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-25",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-26",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-27",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            3
+          ],
+          "witness_indices": [
+            4,
+            3,
+            3,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            4,
+            5
+          ],
+          "witness_indices": [
+            1,
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            2,
+            2,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-28",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            2,
+            2
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            3
+          ],
+          "witness_indices": [
+            4,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-29",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            2
+          ],
+          "witness_indices": [
+            1,
+            3,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-30",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-31",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2,
+            4
+          ],
+          "witness_indices": [
+            4
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            3,
+            5
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-32",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-33",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            3,
+            2,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-34",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witness_indices": [
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            1,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-35",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "witness_indices": [
+            0,
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            3
+          ],
+          "witness_indices": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-36",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2
+          ],
+          "witness_indices": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-37",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-38",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-39",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-40",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            3,
+            5
+          ],
+          "witness_indices": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-41",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-42",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "witness_indices": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-43",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "witness_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-44",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-45",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            4
+          ],
+          "witness_indices": [
+            5,
+            5,
+            3,
+            5
+          ]
+        },
+        {
+          "history_indices": [
+            2,
+            3
+          ],
+          "witness_indices": [
+            2,
+            2,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-46",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            1,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-47",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            1,
+            3
+          ],
+          "witness_indices": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            1,
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-48",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witness_indices": [
+            1,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-49",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "witness_indices": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-50",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "witness_indices": [
+            3,
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "history_indices": [
+            3
+          ],
+          "witness_indices": [
+            1,
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            5
+          ],
+          "witness_indices": [
+            3,
+            3,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-51",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "witness_indices": [
+            1,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            3
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-52",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "witness_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-53",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            4
+          ],
+          "witness_indices": [
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "history_indices": [
+            3
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-54",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "witness_indices": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-55",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            1,
+            5
+          ],
+          "witness_indices": [
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "history_indices": [
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-56",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2,
+            3
+          ],
+          "witness_indices": [
+            3,
+            0,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-57",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            4
+          ],
+          "witness_indices": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            3
+          ],
+          "witness_indices": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            3,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-58",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            1,
+            2
+          ],
+          "witness_indices": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-59",
+      "status": "YES_EXACT",
+      "expected": 3,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            4
+          ],
+          "witness_indices": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            2
+          ],
+          "witness_indices": [
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "history_indices": [
+            3
+          ],
+          "witness_indices": [
+            0,
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-60",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "witness_indices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-61",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witness_indices": [
+            0,
+            2
+          ]
+        },
+        {
+          "history_indices": [
+            1,
+            3
+          ],
+          "witness_indices": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-62",
+      "status": "YES_EXACT",
+      "expected": 1,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heldout-random-63",
+      "status": "YES_EXACT",
+      "expected": 2,
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "witness_indices": [
+            2,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            3,
+            3,
+            4,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "rational": [
+    {
+      "id": "rational-singleton",
+      "status": "YES",
+      "witness": [
+        "1/7"
+      ],
+      "tested": 3
+    },
+    {
+      "id": "rational-contradiction",
+      "status": "NO_CERTIFIED",
+      "witness": null,
+      "tested": 4
+    },
+    {
+      "id": "degenerate-box",
+      "status": "YES",
+      "witness": [
+        "1/7",
+        "2/7"
+      ],
+      "tested": 4
+    },
+    {
+      "id": "lower-dimensional-oblique-segment",
+      "status": "YES",
+      "witness": [
+        "1",
+        "0"
+      ],
+      "tested": 3
+    },
+    {
+      "id": "three-dimensional-point",
+      "status": "YES",
+      "witness": [
+        "1/7",
+        "-2/5",
+        "11/13"
+      ],
+      "tested": 206
+    },
+    {
+      "id": "zero-normal-contradiction",
+      "status": "NO_CERTIFIED",
+      "witness": null,
+      "tested": 10
+    }
+  ],
+  "cutoff": {
+    "status": "UNKNOWN",
+    "eligible": [
+      0,
+      1,
+      2
+    ],
+    "old_masks": [
+      3,
+      5,
+      6
+    ],
+    "distinct_old_masks": 3,
+    "suffix_cells": [
+      [
+        true
+      ],
+      [
+        true
+      ],
+      [
+        true
+      ]
+    ],
+    "lower": 1,
+    "upper": 3,
+    "classes": [
+      {
+        "history_indices": [
+          0
+        ],
+        "witness_indices": [
+          0
+        ]
+      },
+      {
+        "history_indices": [
+          1
+        ],
+        "witness_indices": [
+          0
+        ]
+      },
+      {
+        "history_indices": [
+          2
+        ],
+        "witness_indices": [
+          1
+        ]
+      }
+    ],
+    "additional_fixed_message_bits": [
+      0,
+      2
+    ],
+    "current_summary_sufficient": null,
+    "configuration_fixed_bits": 2,
+    "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+    "clique_history_indices": [
+      0
+    ],
+    "oracle_work": {
+      "unique_block_tests": 5,
+      "dp_states": 1
+    },
+    "decoder_table_cells": 3,
+    "decoder_witness_index_bits": 6
+  },
+  "causal": {
+    "invalid_start": "rejected_or_FALSE",
+    "valid_cases": 3
+  },
+  "conditional": [
+    {
+      "id": "heldout-pairwise-triangle",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-identical-history",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-no-common-but-promised-branches",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-singletons",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-nested",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-unobservable-old-impossible",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-query-common-only-for-two",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-common-with-redundancy",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-00",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-01",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-02",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-03",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-04",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-05",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-06",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-07",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-08",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-09",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-10",
+      "expected_per_group": [
+        1,
+        0
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            0,
+            0
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-11",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-12",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-13",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-14",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-15",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-16",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-17",
+      "expected_per_group": [
+        2,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-18",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-19",
+      "expected_per_group": [
+        2,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-20",
+      "expected_per_group": [
+        1,
+        0
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            0,
+            0
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-21",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-22",
+      "expected_per_group": [
+        1,
+        0
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            0,
+            0
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-23",
+      "expected_per_group": [
+        0,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            0,
+            0
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-24",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-25",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-26",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-27",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-28",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-29",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-30",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-31",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-32",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-33",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-34",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-35",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-36",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-37",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-38",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-39",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-40",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-41",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-42",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-43",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-44",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-45",
+      "expected_per_group": [
+        2,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-46",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-47",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-48",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-49",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-50",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-51",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-52",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-53",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-54",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-55",
+      "expected_per_group": [
+        1,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-56",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-57",
+      "expected_per_group": [
+        2,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-58",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-59",
+      "expected_per_group": [
+        2,
+        2
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            2,
+            2
+          ]
+        ],
+        "message_classes_interval": [
+          2,
+          2
+        ],
+        "fixed_extra_bits_interval": [
+          1,
+          1
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-60",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-61",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-62",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "heldout-random-63",
+      "expected_per_group": [
+        1,
+        1
+      ],
+      "observed": {
+        "classes_per_observed_group": [
+          [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            1
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            1,
+            1
+          ]
+        ],
+        "message_classes_interval": [
+          1,
+          1
+        ],
+        "fixed_extra_bits_interval": [
+          0,
+          0
+        ],
+        "observation_is_declared_free_not_memoryless": true,
+        "exact": true
+      }
+    }
+  ],
+  "rational_partitions": [
+    {
+      "id": "rational-pairwise-triangle",
+      "expected": 2,
+      "result": {
+        "status": "YES_EXACT",
+        "lower": 2,
+        "upper": 2,
+        "matrix": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "classes": [
+          {
+            "history_indices": [
+              0,
+              2
+            ],
+            "witnesses": [
+              [
+                "1",
+                "0"
+              ]
+            ]
+          },
+          {
+            "history_indices": [
+              1
+            ],
+            "witnesses": [
+              [
+                "2",
+                "2"
+              ]
+            ]
+          }
+        ],
+        "oracle_partition_states": 4,
+        "message_bits_interval": [
+          1,
+          1
+        ],
+        "domain": "bounded rational closed affine; witnesses rational; continuous memory representation not bounded"
+      }
+    },
+    {
+      "id": "rational-disjoint-future-discloses",
+      "expected": 1,
+      "result": {
+        "status": "YES_EXACT",
+        "lower": 1,
+        "upper": 1,
+        "matrix": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "classes": [
+          {
+            "history_indices": [
+              0,
+              1
+            ],
+            "witnesses": [
+              [
+                "0"
+              ],
+              [
+                "4"
+              ]
+            ]
+          }
+        ],
+        "oracle_partition_states": 1,
+        "message_bits_interval": [
+          0,
+          0
+        ],
+        "domain": "bounded rational closed affine; witnesses rational; continuous memory representation not bounded"
+      }
+    },
+    {
+      "id": "rational-disjoint-common-query",
+      "expected": 2,
+      "result": {
+        "status": "YES_EXACT",
+        "lower": 2,
+        "upper": 2,
+        "matrix": [
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "classes": [
+          {
+            "history_indices": [
+              0
+            ],
+            "witnesses": [
+              [
+                "0"
+              ]
+            ]
+          },
+          {
+            "history_indices": [
+              1
+            ],
+            "witnesses": [
+              [
+                "4"
+              ]
+            ]
+          }
+        ],
+        "oracle_partition_states": 2,
+        "message_bits_interval": [
+          1,
+          1
+        ],
+        "domain": "bounded rational closed affine; witnesses rational; continuous memory representation not bounded"
+      }
+    },
+    {
+      "id": "rational-fully-incompatible",
+      "expected": 0,
+      "result": {
+        "status": "NO_ELIGIBLE_HISTORIES",
+        "lower": 0,
+        "upper": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "mutation": "collective_truncated",
+      "detected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "impossible_branches_not_ignored",
+      "detected": true,
+      "reason": "'NoneType' object is not subscriptable"
+    },
+    {
+      "mutation": "classes_counted_as_bits",
+      "detected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "DP_cutoff_as_exact",
+      "detected": true,
+      "reason": ""
+    },
+    {
+      "mutation": "vertex_cutoff_as_certified",
+      "detected": true,
+      "reason": ""
+    }
+  ]
+}

@@ -1,0 +1,6821 @@
+{
+  "cases": [
+    {
+      "case": {
+        "expected": 2,
+        "id": "heldout-pairwise-triangle",
+        "notes": "Every pair has a witness; collective class fails.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 1,
+          "1:0": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": 1,
+        "id": "heldout-identical-history",
+        "notes": "Identical feasible region; empty query excluded by feasible-branch promise.",
+        "old": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2
+          ],
+          []
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": 1,
+        "id": "heldout-no-common-but-promised-branches",
+        "notes": "Future query identifies relevant history; no artificial conflict.",
+        "old": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": 3,
+        "id": "heldout-singletons",
+        "notes": "Every branch feasible; shared suffix requires distinct outputs.",
+        "old": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          2
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 0,
+          "1:0": 1,
+          "2:0": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": 1,
+        "id": "heldout-nested",
+        "notes": "Nested histories under conditional promise: one compromise suffices.",
+        "old": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 0,
+          "0:2": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": 1,
+        "id": "heldout-unobservable-old-impossible",
+        "notes": "Impossible old history never contributes under explicit promise.",
+        "old": [
+          [],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          false,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 2,
+          "0:1": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": 3,
+        "id": "heldout-query-common-only-for-two",
+        "notes": "Different queries induce different conflicts.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          2
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 1,
+          "1:0": 2,
+          "1:1": 3,
+          "2:0": 2,
+          "2:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": 1,
+        "id": "heldout-common-with-redundancy",
+        "notes": "Redundant histories do not force extra distinctions.",
+        "old": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-00",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "query": [
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false
+          ],
+          [
+            true
+          ],
+          [
+            false
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-01",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "query": [
+          []
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false
+          ],
+          [
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-02",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "query": [
+          [
+            0,
+            3,
+            4,
+            5
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 4,
+          "1:0": 5
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-03",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [],
+          [],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-04",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "query": [
+          [
+            0,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 0,
+          "0:2": 0,
+          "1:0": 3,
+          "1:1": null,
+          "1:2": 3
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-05",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [],
+          [],
+          [
+            1
+          ],
+          []
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": null,
+          "0:1": null,
+          "0:2": 1,
+          "0:3": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-06",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 1,
+          "1:0": 0,
+          "1:1": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-07",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "query": [
+          [
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 1,
+          "1:0": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-08",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": null,
+          "1:0": 1,
+          "1:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-09",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            2,
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 4,
+          "0:1": 4,
+          "1:0": 3,
+          "1:1": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-10",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "query": [
+          [],
+          [
+            1
+          ],
+          [],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          false
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": null,
+          "0:1": 1,
+          "0:2": null,
+          "0:3": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-11",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": null,
+          "0:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-12",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "query": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 0,
+          "1:0": 0,
+          "1:1": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-13",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "query": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 2,
+          "0:1": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-14",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "query": [
+          [],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "joint_feasible": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": null,
+          "0:1": 0,
+          "0:2": 0,
+          "1:0": null,
+          "1:1": 4,
+          "1:2": 3,
+          "2:0": null,
+          "2:1": 4,
+          "2:2": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-15",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "query": [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": 0,
+          "0:2": null,
+          "0:3": 0,
+          "1:0": 2,
+          "1:1": 0,
+          "1:2": null,
+          "1:3": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-16",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            0
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false
+          ],
+          [
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-17",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "query": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 0,
+          "0:2": 0,
+          "1:0": 2,
+          "1:1": 1,
+          "1:2": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-18",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-19",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            false
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 0,
+          "1:0": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-20",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          false,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 0,
+          "0:2": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-21",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "query": [
+          [
+            0,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": null,
+          "0:2": 0,
+          "0:3": null,
+          "1:0": 4,
+          "1:1": 1,
+          "1:2": 3,
+          "1:3": 3
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-22",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0
+          ],
+          []
+        ],
+        "query": [
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          false
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-23",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [],
+          [
+            0
+          ]
+        ],
+        "query": [
+          [
+            0
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          false,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-24",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "query": [
+          [
+            3,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 4
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-25",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "query": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          []
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 0,
+          "0:2": null,
+          "1:0": 2,
+          "1:1": 2,
+          "1:2": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-26",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "query": [
+          [
+            2,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            false
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 4
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-27",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 4,
+          "0:1": 3,
+          "0:2": 3,
+          "0:3": 1,
+          "1:0": 2,
+          "1:1": 2,
+          "1:2": 2,
+          "1:3": 1,
+          "2:0": 1,
+          "2:1": 4,
+          "2:2": 1,
+          "2:3": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-28",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "query": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 2,
+          "0:1": 2,
+          "1:0": 0,
+          "1:1": 0,
+          "2:0": 4,
+          "2:1": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-29",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 0,
+          "0:2": 0,
+          "0:3": 1,
+          "1:0": 1,
+          "1:1": 3,
+          "1:2": 1,
+          "1:3": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-30",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [],
+          [
+            0
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": null,
+          "0:1": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-31",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ]
+        ],
+        "query": [
+          [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 4,
+          "1:0": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-32",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [],
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 0,
+          "0:2": null,
+          "0:3": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-33",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4,
+            5
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 1,
+          "0:2": 0,
+          "0:3": 0,
+          "1:0": 3,
+          "1:1": 2,
+          "1:2": 2,
+          "1:3": 3
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-34",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 0,
+          "0:2": 2,
+          "0:3": null,
+          "1:0": 1,
+          "1:1": null,
+          "1:2": 1,
+          "1:3": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-35",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "query": [
+          [],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          []
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            true,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": null,
+          "0:1": 2,
+          "0:2": 2,
+          "0:3": null,
+          "1:0": null,
+          "1:1": 1,
+          "1:2": null,
+          "1:3": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-36",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "query": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 2,
+          "0:1": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-37",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "query": [
+          []
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false
+          ],
+          [
+            false
+          ],
+          [
+            false
+          ],
+          [
+            false
+          ],
+          [
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-38",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "query": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-39",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 1,
+          "0:2": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-40",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [],
+          [],
+          [
+            0,
+            1
+          ],
+          [],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 1,
+          "0:2": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-41",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "query": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-42",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ]
+        ],
+        "query": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": 3
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-43",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            false
+          ],
+          [
+            false
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 3
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-44",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [],
+          [],
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          false,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": null,
+          "0:1": null,
+          "0:2": 0,
+          "1:0": null,
+          "1:1": null,
+          "1:2": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-45",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "query": [
+          [
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            5
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 5,
+          "0:1": 5,
+          "0:2": 3,
+          "0:3": 5,
+          "1:0": 2,
+          "1:1": 2,
+          "1:2": 2,
+          "1:3": 5
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-46",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "query": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": 1,
+          "0:2": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-47",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          []
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 1,
+          "0:2": 0,
+          "0:3": null,
+          "1:0": 1,
+          "1:1": 1,
+          "1:2": 2,
+          "1:3": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-48",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 0,
+          "1:0": 1,
+          "1:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-49",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 2,
+          "0:1": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-50",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            3,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "query": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": 3,
+          "0:2": 3,
+          "0:3": 4,
+          "1:0": 1,
+          "1:1": 4,
+          "1:2": 1,
+          "1:3": 1,
+          "2:0": 3,
+          "2:1": 3,
+          "2:2": 0,
+          "2:3": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-51",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 1,
+          "0:1": null,
+          "1:0": 0,
+          "1:1": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-52",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "query": [
+          [
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-53",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 2,
+          "0:2": 0,
+          "0:3": 1,
+          "1:0": 0,
+          "1:1": 2,
+          "1:2": 0,
+          "1:3": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-54",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "query": [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 2,
+          "0:1": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-55",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "query": [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 203,
+        "witnesses": {
+          "0:0": null,
+          "0:1": 2,
+          "0:2": null,
+          "0:3": 2,
+          "1:0": 0,
+          "1:1": 0,
+          "1:2": 0,
+          "1:3": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-56",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            3
+          ],
+          [],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "query": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": 0,
+          "0:2": 2,
+          "0:3": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-57",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "query": [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": 1,
+          "0:2": 1,
+          "1:0": 3,
+          "1:1": 0,
+          "1:2": 3,
+          "2:0": 2,
+          "2:1": 0,
+          "2:2": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-58",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "query": [
+          [],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "universe": [
+          0,
+          1
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          false,
+          true,
+          true
+        ],
+        "partitions_searched": 5,
+        "witnesses": {
+          "0:0": null,
+          "0:1": 1,
+          "0:2": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-59",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "minimum_classes": 3,
+        "minimum_fixed_bits": 2,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": 1,
+          "0:2": 3,
+          "1:0": 0,
+          "1:1": 4,
+          "1:2": 4,
+          "2:0": 0,
+          "2:1": 1,
+          "2:2": null
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-60",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "query": [
+          [
+            0,
+            1,
+            2,
+            5
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-61",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "query": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 15,
+        "witnesses": {
+          "0:0": 0,
+          "0:1": 2,
+          "1:0": null,
+          "1:1": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-62",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ]
+        ],
+        "query": [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "minimum_classes": 1,
+        "minimum_fixed_bits": 0,
+        "old_feasible": [
+          true,
+          true
+        ],
+        "partitions_searched": 2,
+        "witnesses": {
+          "0:0": 2,
+          "0:1": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "expected": null,
+        "id": "heldout-random-63",
+        "notes": "Uniform independent inclusion, no postfilter; empty branches retained.",
+        "old": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "query": [
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ]
+        ],
+        "universe": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": {
+        "encoding": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "joint_feasible": [
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ]
+        ],
+        "minimum_classes": 2,
+        "minimum_fixed_bits": 1,
+        "old_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "partitions_searched": 52,
+        "witnesses": {
+          "0:0": 3,
+          "0:1": 3,
+          "0:2": 4,
+          "0:3": 3,
+          "1:0": 2,
+          "1:1": 2,
+          "1:2": null,
+          "1:3": 1
+        }
+      }
+    }
+  ],
+  "finite_contract": "fixed code, terminal, no archive, q revealed after encoding, feasible histories conditional on q, constructive unrestricted output",
+  "l2_controls": [
+    {
+      "axes": [
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "id": "cal-preserve-no-write",
+      "initial": [
+        1,
+        1
+      ],
+      "joint": [
+        [
+          1,
+          1
+        ]
+      ],
+      "new": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "old": [
+        [
+          1,
+          1
+        ]
+      ],
+      "requirements": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          2,
+          2
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "axes": [
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "id": "cal-compatible-adjust",
+      "initial": [
+        0,
+        1
+      ],
+      "joint": [
+        [
+          2,
+          1
+        ]
+      ],
+      "new": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "old": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "requirements": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          2,
+          3
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "axes": [
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "id": "cal-new-alone-incompatible",
+      "initial": [
+        1,
+        1
+      ],
+      "joint": [],
+      "new": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "old": [
+        [
+          1,
+          1
+        ]
+      ],
+      "requirements": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          2,
+          2
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "axes": [
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "id": "cal-finite-vs-rational",
+      "initial": [
+        0,
+        0
+      ],
+      "joint": [],
+      "new": [
+        [
+          -1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "old": [
+        [
+          -2,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "requirements": [
+        [
+          [
+            0,
+            1
+          ],
+          0,
+          0
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "axes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "id": "allocation-reserve-compatible",
+      "initial": [
+        1,
+        1
+      ],
+      "joint": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "new": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "old": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "requirements": [
+        [
+          [
+            1,
+            1
+          ],
+          0,
+          4
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1,
+          4
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "axes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "id": "allocation-physical-incompatible",
+      "initial": [
+        1,
+        1
+      ],
+      "joint": [],
+      "new": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "old": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "requirements": [
+        [
+          [
+            1,
+            1
+          ],
+          0,
+          4
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          3,
+          4
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          3,
+          4
+        ]
+      ]
+    }
+  ],
+  "mutations_detected": {
+    "classes_as_bits": 72,
+    "incompatible_branch_included": 56,
+    "pairwise_instead_of_collective": 1
+  },
+  "seed": 2026122809
+}

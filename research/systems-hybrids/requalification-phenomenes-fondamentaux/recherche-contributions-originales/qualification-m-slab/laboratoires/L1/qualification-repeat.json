@@ -1,0 +1,1440 @@
+{
+  "controls": {
+    "causal_certificates": {
+      "cap": {
+        "explored_nodes": 1,
+        "policy": null,
+        "status": "UNKNOWN"
+      },
+      "negative": {
+        "explored_nodes": 4,
+        "policy": null,
+        "status": "NO_CERTIFIED"
+      },
+      "positive": {
+        "explored_nodes": 4,
+        "policy": [
+          {
+            "children": [
+              {
+                "children": [],
+                "next": 1,
+                "request": [
+                  1
+                ]
+              },
+              {
+                "children": [],
+                "next": 2,
+                "request": [
+                  2
+                ]
+              }
+            ],
+            "next": 1,
+            "request": [
+              1,
+              2
+            ]
+          }
+        ],
+        "status": "YES"
+      }
+    },
+    "causal_known_vs_unknown": {
+      "causal": false,
+      "each_offline": true,
+      "model": "one irreversible move then self-loop"
+    },
+    "common": {
+      "additional_fixed_message_bits": [
+        0,
+        0
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": true,
+      "decoder_table_cells": 1,
+      "decoder_witness_index_bits": 2,
+      "distinct_old_masks": 3,
+      "eligible": [
+        0,
+        1,
+        2
+      ],
+      "lower": 1,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        3,
+        5,
+        7
+      ],
+      "oracle_work": {
+        "dp_states": 1,
+        "unique_block_tests": 3
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "upper": 1
+    },
+    "conditioned_known_state": {
+      "classes_per_observed_group": [
+        [
+          [
+            0
+          ],
+          1,
+          1
+        ],
+        [
+          [
+            1
+          ],
+          1,
+          1
+        ],
+        [
+          [
+            2
+          ],
+          1,
+          1
+        ]
+      ],
+      "exact": true,
+      "fixed_extra_bits_interval": [
+        0,
+        0
+      ],
+      "message_classes_interval": [
+        1,
+        1
+      ],
+      "observation_is_declared_free_not_memoryless": true
+    },
+    "current_summary": {
+      "additional_fixed_message_bits": [
+        0,
+        0
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": true,
+      "decoder_table_cells": 1,
+      "decoder_witness_index_bits": 2,
+      "distinct_old_masks": 2,
+      "eligible": [
+        0,
+        1
+      ],
+      "lower": 1,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        3,
+        5
+      ],
+      "oracle_work": {
+        "dp_states": 1,
+        "unique_block_tests": 1
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "upper": 1
+    },
+    "different_futures": {
+      "additional_fixed_message_bits": [
+        1,
+        1
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            1,
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            2,
+            0
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0,
+        1
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": false,
+      "decoder_table_cells": 4,
+      "decoder_witness_index_bits": 8,
+      "distinct_old_masks": 2,
+      "eligible": [
+        0,
+        1
+      ],
+      "lower": 2,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        3,
+        5
+      ],
+      "oracle_work": {
+        "dp_states": 2,
+        "unique_block_tests": 3
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "upper": 2
+    },
+    "grid_versus_rational": {
+      "grid_mask": 0,
+      "rational": {
+        "status": "YES",
+        "tested": 3,
+        "witness": [
+          "1/2"
+        ]
+      }
+    },
+    "incompatible_old": {
+      "additional_fixed_message_bits": [
+        0,
+        0
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        1
+      ],
+      "configuration_fixed_bits": 1,
+      "current_summary_sufficient": true,
+      "decoder_table_cells": 1,
+      "decoder_witness_index_bits": 1,
+      "distinct_old_masks": 2,
+      "eligible": [
+        1
+      ],
+      "lower": 1,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        0,
+        3
+      ],
+      "oracle_work": {
+        "dp_states": 1,
+        "unique_block_tests": 1
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true
+        ]
+      ],
+      "upper": 1
+    },
+    "known_query_vs_unknown": {
+      "known_query_counts": [
+        2,
+        1
+      ],
+      "unknown": 2
+    },
+    "mslab": [
+      {
+        "T": 1,
+        "changed_contract_one_historical_violation_allowed": {
+          "additional_fixed_message_bits": [
+            0,
+            0
+          ],
+          "classes": [
+            {
+              "history_indices": [
+                0,
+                1
+              ],
+              "witness_indices": [
+                0
+              ]
+            }
+          ],
+          "clique_history_indices": [
+            0
+          ],
+          "configuration_fixed_bits": 1,
+          "current_summary_sufficient": null,
+          "decoder_table_cells": 1,
+          "decoder_witness_index_bits": 1,
+          "distinct_old_masks": 1,
+          "eligible": [
+            0,
+            1
+          ],
+          "lower": 1,
+          "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+          "old_masks": [
+            3,
+            3
+          ],
+          "oracle_work": {
+            "dp_states": 1,
+            "unique_block_tests": 1
+          },
+          "status": "YES_EXACT",
+          "suffix_cells": [
+            [
+              true
+            ],
+            [
+              true
+            ]
+          ],
+          "upper": 1
+        },
+        "known_single_suffix_class_counts": [
+          2
+        ],
+        "label": "adversarial_control_M_SLAB_witness_alphabet_not_whole_real_domain",
+        "result": {
+          "additional_fixed_message_bits": [
+            1,
+            1
+          ],
+          "classes": [
+            {
+              "history_indices": [
+                0
+              ],
+              "witness_indices": [
+                0
+              ]
+            },
+            {
+              "history_indices": [
+                1
+              ],
+              "witness_indices": [
+                1
+              ]
+            }
+          ],
+          "clique_history_indices": [
+            0,
+            1
+          ],
+          "configuration_fixed_bits": 1,
+          "current_summary_sufficient": null,
+          "decoder_table_cells": 2,
+          "decoder_witness_index_bits": 2,
+          "distinct_old_masks": 2,
+          "eligible": [
+            0,
+            1
+          ],
+          "lower": 2,
+          "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+          "old_masks": [
+            1,
+            2
+          ],
+          "oracle_work": {
+            "dp_states": 2,
+            "unique_block_tests": 3
+          },
+          "status": "YES_EXACT",
+          "suffix_cells": [
+            [
+              true
+            ],
+            [
+              true
+            ]
+          ],
+          "upper": 2
+        }
+      },
+      {
+        "T": 2,
+        "changed_contract_one_historical_violation_allowed": {
+          "additional_fixed_message_bits": [
+            0,
+            0
+          ],
+          "classes": [
+            {
+              "history_indices": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "witness_indices": [
+                0,
+                2
+              ]
+            }
+          ],
+          "clique_history_indices": [
+            0
+          ],
+          "configuration_fixed_bits": 2,
+          "current_summary_sufficient": null,
+          "decoder_table_cells": 2,
+          "decoder_witness_index_bits": 4,
+          "distinct_old_masks": 1,
+          "eligible": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "lower": 1,
+          "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+          "old_masks": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "oracle_work": {
+            "dp_states": 1,
+            "unique_block_tests": 4
+          },
+          "status": "YES_EXACT",
+          "suffix_cells": [
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ]
+          ],
+          "upper": 1
+        },
+        "known_single_suffix_class_counts": [
+          2,
+          2
+        ],
+        "label": "adversarial_control_M_SLAB_witness_alphabet_not_whole_real_domain",
+        "result": {
+          "additional_fixed_message_bits": [
+            2,
+            2
+          ],
+          "classes": [
+            {
+              "history_indices": [
+                0
+              ],
+              "witness_indices": [
+                0,
+                2
+              ]
+            },
+            {
+              "history_indices": [
+                1
+              ],
+              "witness_indices": [
+                0,
+                3
+              ]
+            },
+            {
+              "history_indices": [
+                2
+              ],
+              "witness_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "history_indices": [
+                3
+              ],
+              "witness_indices": [
+                1,
+                3
+              ]
+            }
+          ],
+          "clique_history_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "configuration_fixed_bits": 2,
+          "current_summary_sufficient": null,
+          "decoder_table_cells": 8,
+          "decoder_witness_index_bits": 16,
+          "distinct_old_masks": 4,
+          "eligible": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "lower": 4,
+          "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+          "old_masks": [
+            5,
+            9,
+            6,
+            10
+          ],
+          "oracle_work": {
+            "dp_states": 4,
+            "unique_block_tests": 15
+          },
+          "status": "YES_EXACT",
+          "suffix_cells": [
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ]
+          ],
+          "upper": 4
+        }
+      },
+      {
+        "T": 3,
+        "changed_contract_one_historical_violation_allowed": {
+          "additional_fixed_message_bits": [
+            0,
+            0
+          ],
+          "classes": [
+            {
+              "history_indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "witness_indices": [
+                0,
+                2,
+                4
+              ]
+            }
+          ],
+          "clique_history_indices": [
+            0
+          ],
+          "configuration_fixed_bits": 3,
+          "current_summary_sufficient": null,
+          "decoder_table_cells": 3,
+          "decoder_witness_index_bits": 9,
+          "distinct_old_masks": 1,
+          "eligible": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lower": 1,
+          "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+          "old_masks": [
+            63,
+            63,
+            63,
+            63,
+            63,
+            63,
+            63,
+            63
+          ],
+          "oracle_work": {
+            "dp_states": 1,
+            "unique_block_tests": 8
+          },
+          "status": "YES_EXACT",
+          "suffix_cells": [
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ]
+          ],
+          "upper": 1
+        },
+        "known_single_suffix_class_counts": [
+          2,
+          2,
+          2
+        ],
+        "label": "adversarial_control_M_SLAB_witness_alphabet_not_whole_real_domain",
+        "result": {
+          "additional_fixed_message_bits": [
+            3,
+            3
+          ],
+          "classes": [
+            {
+              "history_indices": [
+                0
+              ],
+              "witness_indices": [
+                0,
+                2,
+                4
+              ]
+            },
+            {
+              "history_indices": [
+                1
+              ],
+              "witness_indices": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "history_indices": [
+                2
+              ],
+              "witness_indices": [
+                0,
+                3,
+                4
+              ]
+            },
+            {
+              "history_indices": [
+                3
+              ],
+              "witness_indices": [
+                0,
+                3,
+                5
+              ]
+            },
+            {
+              "history_indices": [
+                4
+              ],
+              "witness_indices": [
+                1,
+                2,
+                4
+              ]
+            },
+            {
+              "history_indices": [
+                5
+              ],
+              "witness_indices": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "history_indices": [
+                6
+              ],
+              "witness_indices": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "history_indices": [
+                7
+              ],
+              "witness_indices": [
+                1,
+                3,
+                5
+              ]
+            }
+          ],
+          "clique_history_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "configuration_fixed_bits": 3,
+          "current_summary_sufficient": null,
+          "decoder_table_cells": 24,
+          "decoder_witness_index_bits": 72,
+          "distinct_old_masks": 8,
+          "eligible": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lower": 8,
+          "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+          "old_masks": [
+            21,
+            37,
+            25,
+            41,
+            22,
+            38,
+            26,
+            42
+          ],
+          "oracle_work": {
+            "dp_states": 8,
+            "unique_block_tests": 255
+          },
+          "status": "YES_EXACT",
+          "suffix_cells": [
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true
+            ]
+          ],
+          "upper": 8
+        }
+      }
+    ],
+    "mutations": [
+      {
+        "correct": 2,
+        "detected": true,
+        "name": "pairwise_as_collective",
+        "wrong": 1
+      },
+      {
+        "correct": 1,
+        "detected": true,
+        "name": "union_as_intersection",
+        "wrong": 7
+      },
+      {
+        "correct": false,
+        "detected": true,
+        "name": "float_boundary",
+        "wrong": true
+      },
+      {
+        "correct": "UNKNOWN",
+        "detected": true,
+        "name": "budget_exhaustion_as_NO",
+        "wrong": "NO"
+      },
+      {
+        "correct": false,
+        "detected": true,
+        "name": "clairvoyant_as_causal",
+        "wrong": true
+      },
+      {
+        "correct": 1,
+        "detected": true,
+        "name": "ignore_incompatible_old",
+        "wrong": 2
+      },
+      {
+        "correct": 2,
+        "detected": true,
+        "name": "ignore_current_message_count",
+        "wrong": 0
+      },
+      {
+        "correct": 0,
+        "detected": true,
+        "name": "free_state_in_global_code",
+        "wrong": 2
+      }
+    ],
+    "nested": {
+      "additional_fixed_message_bits": [
+        0,
+        0
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1,
+            2
+          ],
+          "witness_indices": [
+            0,
+            0
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": true,
+      "decoder_table_cells": 2,
+      "decoder_witness_index_bits": 4,
+      "distinct_old_masks": 3,
+      "eligible": [
+        0,
+        1,
+        2
+      ],
+      "lower": 1,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        15,
+        7,
+        3
+      ],
+      "oracle_work": {
+        "dp_states": 1,
+        "unique_block_tests": 3
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "upper": 1
+    },
+    "nonconvex_finite": {
+      "additional_fixed_message_bits": [
+        1,
+        1
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            1
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0,
+        1
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": false,
+      "decoder_table_cells": 2,
+      "decoder_witness_index_bits": 4,
+      "distinct_old_masks": 2,
+      "eligible": [
+        0,
+        1
+      ],
+      "lower": 2,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        9,
+        6
+      ],
+      "oracle_work": {
+        "dp_states": 2,
+        "unique_block_tests": 3
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "upper": 2
+    },
+    "pairwise_not_collective": {
+      "additional_fixed_message_bits": [
+        1,
+        1
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witness_indices": [
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": false,
+      "decoder_table_cells": 2,
+      "decoder_witness_index_bits": 4,
+      "distinct_old_masks": 3,
+      "eligible": [
+        0,
+        1,
+        2
+      ],
+      "lower": 2,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        3,
+        5,
+        6
+      ],
+      "oracle_work": {
+        "dp_states": 4,
+        "unique_block_tests": 7
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "upper": 2
+    },
+    "partition_cap": {
+      "additional_fixed_message_bits": [
+        0,
+        2
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            1
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": null,
+      "decoder_table_cells": 3,
+      "decoder_witness_index_bits": 6,
+      "distinct_old_masks": 3,
+      "eligible": [
+        0,
+        1,
+        2
+      ],
+      "lower": 1,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        3,
+        5,
+        6
+      ],
+      "oracle_work": {
+        "dp_states": 1,
+        "unique_block_tests": 5
+      },
+      "status": "UNKNOWN",
+      "suffix_cells": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "upper": 3
+    },
+    "rational_cap": {
+      "status": "UNKNOWN",
+      "tested": 0,
+      "witness": null
+    },
+    "rational_collective": {
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            2
+          ],
+          "witnesses": [
+            [
+              "0",
+              "2"
+            ]
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witnesses": [
+            [
+              "2",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "domain": "bounded rational closed affine; witnesses rational; continuous memory representation not bounded",
+      "lower": 2,
+      "matrix": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "message_bits_interval": [
+        1,
+        1
+      ],
+      "oracle_partition_states": 4,
+      "status": "YES_EXACT",
+      "upper": 2
+    },
+    "rational_partition_cap": {
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witnesses": [
+            [
+              "0",
+              "2"
+            ]
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witnesses": [
+            [
+              "2",
+              "0"
+            ]
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witnesses": [
+            [
+              "2",
+              "2"
+            ]
+          ]
+        }
+      ],
+      "domain": "bounded rational closed affine; witnesses rational; continuous memory representation not bounded",
+      "lower": 1,
+      "matrix": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "message_bits_interval": [
+        0,
+        2
+      ],
+      "oracle_partition_states": 1,
+      "status": "UNKNOWN",
+      "upper": 3
+    },
+    "rational_precision_trap": {
+      "float_collapses": true,
+      "result": {
+        "certificate": "exhaust all d-row independent active sets in bounded nonempty polyhedron; none feasible",
+        "status": "NO_CERTIFIED",
+        "tested": 4,
+        "witness": null
+      }
+    },
+    "redundant": {
+      "additional_fixed_message_bits": [
+        0,
+        0
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0,
+            1
+          ],
+          "witness_indices": [
+            0
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": true,
+      "decoder_table_cells": 1,
+      "decoder_witness_index_bits": 2,
+      "distinct_old_masks": 1,
+      "eligible": [
+        0,
+        1
+      ],
+      "lower": 1,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        3,
+        3
+      ],
+      "oracle_work": {
+        "dp_states": 1,
+        "unique_block_tests": 1
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "upper": 1
+    },
+    "singleton": {
+      "additional_fixed_message_bits": [
+        2,
+        2
+      ],
+      "classes": [
+        {
+          "history_indices": [
+            0
+          ],
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "history_indices": [
+            1
+          ],
+          "witness_indices": [
+            1
+          ]
+        },
+        {
+          "history_indices": [
+            2
+          ],
+          "witness_indices": [
+            2
+          ]
+        }
+      ],
+      "clique_history_indices": [
+        0,
+        1,
+        2
+      ],
+      "configuration_fixed_bits": 2,
+      "current_summary_sufficient": false,
+      "decoder_table_cells": 3,
+      "decoder_witness_index_bits": 6,
+      "distinct_old_masks": 3,
+      "eligible": [
+        0,
+        1,
+        2
+      ],
+      "lower": 3,
+      "message_contract": "global code, no free state side information (name additional_fixed_message_bits is relative to zero known bits, not auxiliary memory bound)",
+      "old_masks": [
+        1,
+        2,
+        4
+      ],
+      "oracle_work": {
+        "dp_states": 3,
+        "unique_block_tests": 7
+      },
+      "status": "YES_EXACT",
+      "suffix_cells": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "upper": 3
+    }
+  },
+  "counts": {
+    "A1_clip_reuse": 120,
+    "A4_common_one_step": 81,
+    "causal_False": 392,
+    "causal_True": 120,
+    "causal_two_stage": 512,
+    "finite_NO_ELIGIBLE_HISTORIES": 8,
+    "finite_YES_EXACT": 4088,
+    "finite_exact_partitions": 4096,
+    "random_partitions": 240,
+    "rational_class_landmark_checks": 120,
+    "rational_vertex_FM": 360,
+    "rejected_float_input": 1,
+    "rejected_invalid_start": 1,
+    "verified_causal_policy_or_exhaustive_certificate": 512
+  },
+  "python": "3.12.16",
+  "qualification_seed": 7319,
+  "reserved_future": {
+    "executed": false,
+    "seeds": [
+      99271,
+      99272,
+      99273
+    ]
+  },
+  "status": "qualified_under_declared_finite_and_bounded_rational_contracts"
+}
