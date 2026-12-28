@@ -149,3 +149,7 @@ Le mandat suivant a distingué la sélection des véritables problèmes scientif
 
 ## Phase de production de contributions scientifiques (28 décembre 2026)
 [Arbitrage consolidé](recherche-contributions-originales/00-RAPPORT-CONSOLIDE.md). Un candidat mathématique spécialisé (mémoire sous slabs compatibles, précision finie) démontré, antériorités à approfondir ; deux résultats exacts de réseau physique déclassés après antériorités. Calculs reproductibles, aucune revendication mondiale ni mesure physique, main intacte.
+
+
+## Qualification internationale ciblée (28 décembre 2026)
+[Rapport autonome](qualification-internationale-ciblee/00-RAPPORT-QUALIFICATION-CIBLEE.md), [registre critique](qualification-internationale-ciblee/01-REGISTRE-CRITIQUE.md), [protocole recommandé et arbitrage](qualification-internationale-ciblee/02-PROGRAMME-ET-ARBITRAGE.md). Chen–Wei 2026 resserre I ; II reste la porte d'investigation la mieux documentée ; III sans lancement autonome, IV réserve spécialisée. Pas de nouveau calcul, expérience, publication ni reprise M-SLAB. Les acquis et la branche main restent intacts.
