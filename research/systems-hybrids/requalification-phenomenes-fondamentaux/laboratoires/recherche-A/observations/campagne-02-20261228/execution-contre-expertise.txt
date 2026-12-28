@@ -1,0 +1,7 @@
+{
+  "A2_contracts": 2268,
+  "A2_path_prefixes": 63756,
+  "A3_paths": 791,
+  "A3_edges": 1445,
+  "A3_stress_paths": 1730
+}

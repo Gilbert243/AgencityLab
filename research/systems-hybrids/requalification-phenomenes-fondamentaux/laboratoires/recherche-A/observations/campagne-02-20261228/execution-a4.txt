@@ -1,0 +1,23 @@
+{
+  "baseline_crosschecks": 2400,
+  "new_queries": 40320,
+  "new_belief_states": 237512,
+  "independent_trace_crosschecks": 42,
+  "exploration|3|6|none": 26,
+  "exploration|3|6|material": 45,
+  "exploration|3|6|feedback0": 39,
+  "exploration|3|6|feedback1": 37,
+  "exploration|3|6|feedback2": 37,
+  "exploration|3|6|snapshot1": 37,
+  "exploration|3|6|material_feedback1": 45,
+  "exploration|3|6|material_only": 8,
+  "confirmation|3|6|material": 21,
+  "confirmation|3|6|material_feedback1": 22,
+  "confirmation|3|6|material_only": 5,
+  "confirmation|3|6|none": 12,
+  "confirmation|3|6|feedback0": 18,
+  "confirmation|3|6|feedback1": 17,
+  "confirmation|3|6|feedback2": 16,
+  "confirmation|3|6|snapshot1": 16,
+  "confirmation|3|6|feedback1_only": 1
+}

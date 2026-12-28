@@ -1,0 +1,22 @@
+{
+  "A1": {
+    "old_feasibility_concordance": 500,
+    "old_grid_counts_concordance": 2000,
+    "feasible": 125,
+    "zero_margin": 23,
+    "nearest_grid_guarantees": 672,
+    "positive_margin": 102,
+    "robust_at_1/100": 102,
+    "robust_at_1/1000": 102,
+    "robust_at_1/16": 97,
+    "non_dyadic_rescue_at_12": 2
+  },
+  "A2": {
+    "old_terminal_continuous_checks": 2268,
+    "coupled_terminal_rescue": 6,
+    "temporary_loss_required": 10,
+    "serial_pareto_multiple": 24,
+    "coupled_continuous_rescue": 10,
+    "coupled_peak_reduction": 18
+  }
+}

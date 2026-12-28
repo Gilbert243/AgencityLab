@@ -1,0 +1,16 @@
+{
+  "up_only_need": 1170,
+  "up_only_bfs": 137,
+  "reversible_need": 1177,
+  "reversible_bfs": 297,
+  "reversible_beam1": 291,
+  "reversible_beam2": 297,
+  "reversible_beam4": 297,
+  "up_only_beam1": 137,
+  "up_only_beam2": 137,
+  "up_only_beam4": 137,
+  "already_acquired": 153,
+  "reversible_beam1_extra_writes": 19,
+  "reversible_beam1_false_negative": 6,
+  "reversible_beam2_extra_writes": 5
+}
