@@ -1,0 +1,170 @@
+{
+  "contract": "Finite deterministic worlds; strong causal reachability under explicit observation and resource budgets",
+  "totals": {
+    "trials": 590,
+    "chanceChecks": 946,
+    "chanceVisits": 11177,
+    "bruteGroups": 8626,
+    "traceCount": 35705,
+    "comparisons": 9670,
+    "visits": 43030,
+    "edges": 73032,
+    "verifiedWorlds": 4256,
+    "divergence": 0
+  },
+  "summary": {
+    "analytic": {
+      "1000": 1,
+      "1100": 4,
+      "1110": 3,
+      "1111": 6
+    },
+    "factorial": {
+      "1100": 176,
+      "1110": 7,
+      "1111": 9
+    },
+    "generated": {
+      "1000": 64,
+      "1100": 4,
+      "1110": 2,
+      "1111": 10,
+      "0000": 176
+    },
+    "heldout": {
+      "1000": 40,
+      "1100": 4,
+      "1111": 28,
+      "0000": 56
+    }
+  },
+  "policyRepresentation": {
+    "successfulO3Groups": 107,
+    "totalTreeNodes": 355,
+    "totalTreeEdges": 248,
+    "totalUniqueDagNodes": 355,
+    "totalPolicyJsonBytes": 10653,
+    "maxPolicyJsonBytes": 371
+  },
+  "factorialModel": {
+    "H": 2,
+    "P": 2,
+    "Q": 5,
+    "A": 4,
+    "old": [
+      [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    ],
+    "goal": [
+      [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    ],
+    "trans": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    ],
+    "moveCost": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "historyCost": 1,
+    "sensorCost": 2
+  },
+  "computeCutoffs": {
+    "trials": 1216,
+    "statuses": {
+      "YES": 29,
+      "NO": 521,
+      "UNKNOWN": 666
+    },
+    "divergence": 0
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "A1": {
+    "keys": [
+      "schema",
+      "seed",
+      "summary",
+      "latticeSummary",
+      "counters",
+      "rows",
+      "mismatch"
+    ],
+    "exactRaw": true,
+    "summary": {
+      "analytic": {
+        "n": 12,
+        "joint": 7,
+        "individualOnly": 2,
+        "singleImpossible": 3,
+        "pairwiseOnly": 1,
+        "gridVsContinuous": 1,
+        "relaxedFlip": 0,
+        "restrictedFlip": 0
+      },
+      "exact_edge": {
+        "n": 3,
+        "joint": 1,
+        "individualOnly": 2,
+        "singleImpossible": 0,
+        "pairwiseOnly": 0,
+        "gridVsContinuous": 0,
+        "relaxedFlip": 0,
+        "restrictedFlip": 0
+      },
+      "calibration": {
+        "n": 96,
+        "joint": 23,
+        "individualOnly": 49,
+        "singleImpossible": 24,
+        "pairwiseOnly": 0,
+        "gridVsContinuous": 1,
+        "relaxedFlip": 23,
+        "restrictedFlip": 13
+      },
+      "heldout": {
+        "n": 96,
+        "joint": 18,
+        "individualOnly": 63,
+        "singleImpossible": 15,
+        "pairwiseOnly": 1,
+        "gridVsContinuous": 6,
+        "relaxedFlip": 6,
+        "restrictedFlip": 15
+      },
+      "dividers": {
+        "n": 68,
+        "joint": 3,
+        "individualOnly": 0,
+        "singleImpossible": 65,
+        "pairwiseOnly": 0,
+        "gridVsContinuous": 0,
+        "relaxedFlip": 0,
+        "restrictedFlip": 0
+      },
+      "tap": {
+        "n": 68,
+        "joint": 4,
+        "individualOnly": 2,
+        "singleImpossible": 62,
+        "pairwiseOnly": 0,
+        "gridVsContinuous": 0,
+        "relaxedFlip": 0,
+        "restrictedFlip": 0
+      },
+      "dividers_individual": {
+        "n": 96,
+        "joint": 48,
+        "individualOnly": 48,
+        "singleImpossible": 0,
+        "pairwiseOnly": 0,
+        "gridVsContinuous": 0,
+        "relaxedFlip": 42,
+        "restrictedFlip": 0
+      },
+      "tap_individual": {
+        "n": 96,
+        "joint": 36,
+        "individualOnly": 60,
+        "singleImpossible": 0,
+        "pairwiseOnly": 0,
+        "gridVsContinuous": 0,
+        "relaxedFlip": 24,
+        "restrictedFlip": 0
+      }
+    },
+    "rows": 535
+  },
+  "A2": {
+    "schema": "A2-exact-v1",
+    "engine": "integer finite states, no physical measurements",
+    "seeds": [
+      20261228,
+      29012027
+    ],
+    "cases": 73,
+    "tests": 669,
+    "failures": [],
+    "count": {
+      "staticIncompatible": 34,
+      "materialUnreachable": 17,
+      "temporaryLossRequired": 2,
+      "continuousFeasible": 20
+    },
+    "independentComparisons": 97151,
+    "transitionsConsidered": 362,
+    "statesVisitedAcrossSearches": 376,
+    "exactRaw": true
+  },
+  "A3": {
+    "summary": {
+      "tests": {
+        "oracleChecks": 156,
+        "kclChecks": 6070,
+        "maxKcl": 8.881784197001252e-16,
+        "gradientChecks": 12140,
+        "maxGrad": 1.2351883404981834e-11,
+        "continuityChecks": 4956,
+        "maxNumericErr": 1.1102230246251565e-16
+      },
+      "holdout": {
+        "n": 48,
+        "needB": 47,
+        "feasible": 47,
+        "terminalAccessible": 32,
+        "continuousAccessible": 28,
+        "methods": [
+          {
+            "mode": "gradient",
+            "B": 38,
+            "joint": 20,
+            "continuousJoint": 17,
+            "failedWhileOracleContinuous": 9,
+            "writes": 77,
+            "oldChecks": 0,
+            "newChecks": 383,
+            "gradCalls": 86
+          },
+          {
+            "mode": "threshold",
+            "B": 35,
+            "joint": 18,
+            "continuousJoint": 16,
+            "failedWhileOracleContinuous": 10,
+            "writes": 72,
+            "oldChecks": 0,
+            "newChecks": 369,
+            "gradCalls": 84
+          },
+          {
+            "mode": "anchor",
+            "B": 33,
+            "joint": 18,
+            "continuousJoint": 16,
+            "failedWhileOracleContinuous": 11,
+            "writes": 70,
+            "oldChecks": 0,
+            "newChecks": 371,
+            "gradCalls": 84
+          },
+          {
+            "mode": "projection",
+            "B": 19,
+            "joint": 19,
+            "continuousJoint": 19,
+            "failedWhileOracleContinuous": 9,
+            "writes": 42,
+            "oldChecks": 101,
+            "newChecks": 272,
+            "gradCalls": 70
+          },
+          {
+            "mode": "joint",
+            "B": 23,
+            "joint": 21,
+            "continuousJoint": 19,
+            "failedWhileOracleContinuous": 7,
+            "writes": 56,
+            "oldChecks": 280,
+            "newChecks": 358,
+            "gradCalls": 164
+          },
+          {
+            "mode": "localVoltage",
+            "B": 38,
+            "joint": 20,
+            "continuousJoint": 17,
+            "failedWhileOracleContinuous": 9,
+            "writes": 77,
+            "oldChecks": 0,
+            "newChecks": 383,
+            "gradCalls": 86
+          }
+        ]
+      }
+    },
+    "exactRaw": true,
+    "rows": 78
+  },
+  "A4": {
+    "checks": [
+      {
+        "k": "analytic",
+        "exact": true,
+        "length": 31604,
+        "shape": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "k": "factorial",
+        "exact": true,
+        "length": 527174,
+        "shape": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "k": "generated",
+        "exact": true,
+        "length": 601007,
+        "shape": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "k": "heldout",
+        "exact": true,
+        "length": 355573,
+        "shape": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "k": "computeCutoffs",
+        "exact": true,
+        "length": 143949,
+        "shape": [
+          "trials",
+          "rows",
+          "statuses",
+          "divergence"
+        ]
+      },
+      {
+        "k": "summary",
+        "exact": true,
+        "length": 2512,
+        "shape": [
+          "contract",
+          "totals",
+          "summary",
+          "policyRepresentation",
+          "factorialModel",
+          "computeCutoffs"
+        ]
+      }
+    ],
+    "totals": {
+      "trials": 590,
+      "chanceChecks": 946,
+      "chanceVisits": 11177,
+      "bruteGroups": 8626,
+      "traceCount": 35705,
+      "comparisons": 9670,
+      "visits": 43030,
+      "edges": 73032,
+      "verifiedWorlds": 4256,
+      "divergence": 0
+    },
+    "summary": {
+      "analytic": {
+        "1000": 1,
+        "1100": 4,
+        "1110": 3,
+        "1111": 6
+      },
+      "factorial": {
+        "1100": 176,
+        "1110": 7,
+        "1111": 9
+      },
+      "generated": {
+        "1000": 64,
+        "1100": 4,
+        "1110": 2,
+        "1111": 10,
+        "0000": 176
+      },
+      "heldout": {
+        "1000": 40,
+        "1100": 4,
+        "1111": 28,
+        "0000": 56
+      }
+    },
+    "computeCutoffs": {
+      "trials": 1216,
+      "statuses": {
+        "YES": 29,
+        "NO": 521,
+        "UNKNOWN": 666
+      },
+      "divergence": 0
+    },
+    "policyRepresentation": {
+      "successfulO3Groups": 107,
+      "totalTreeNodes": 355,
+      "totalTreeEdges": 248,
+      "totalUniqueDagNodes": 355,
+      "totalPolicyJsonBytes": 10653,
+      "maxPolicyJsonBytes": 371
+    }
+  },
+  "cross": {
+    "schema": "cross-A1-A2-A3-v1",
+    "configs": 78,
+    "staticCounts": 78,
+    "continuousChecks": 78,
+    "gridPoints": 3035,
+    "pathChecks": 180,
+    "pathsConfigured": 18,
+    "mismatch": 0
+  }
+}

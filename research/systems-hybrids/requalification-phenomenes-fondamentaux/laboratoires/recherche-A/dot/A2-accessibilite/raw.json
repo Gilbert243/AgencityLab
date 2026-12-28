@@ -1,0 +1,9482 @@
+{
+  "schema": "A2-exact-v1",
+  "engine": "integer finite states, no physical measurements",
+  "seeds": [
+    20261228,
+    29012027
+  ],
+  "cases": 73,
+  "tests": 669,
+  "failures": [],
+  "count": {
+    "staticIncompatible": 34,
+    "materialUnreachable": 17,
+    "temporaryLossRequired": 2,
+    "continuousFeasible": 20
+  },
+  "independentComparisons": 97151,
+  "transitionsConsidered": 362,
+  "statesVisitedAcrossSearches": 376,
+  "rows": [
+    {
+      "id": "continuous-path",
+      "configuration": {
+        "id": "continuous-path",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              0
+            ],
+            "min": 0,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 4,
+        "uniqueStates": 16,
+        "examined": 16,
+        "transitionsConsidered": 24,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                1,
+                0
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 2,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                1
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 3,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 4,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 4,
+        "uniqueStates": 16,
+        "examined": 16,
+        "transitionsConsidered": 24,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                1,
+                0
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 2,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                1
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 3,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 4,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 4860,
+        "continuousComparisons": 4860,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "temporary-loss",
+      "configuration": {
+        "id": "temporary-loss",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "temporaryLossRequired",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 4,
+        "uniqueStates": 16,
+        "examined": 16,
+        "transitionsConsidered": 24,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": true,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                1,
+                0
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": false,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 2,
+            "old": false,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                1
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 3,
+            "old": false,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 4,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 4860,
+        "continuousComparisons": 405,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "budget-impossible",
+      "configuration": {
+        "id": "budget-impossible",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 12,
+        "examined": 12,
+        "transitionsConsidered": 16,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 3888,
+        "continuousComparisons": 324,
+        "universe": 324,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "fixed-impossible",
+      "configuration": {
+        "id": "fixed-impossible",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "fixed"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 3,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 1620,
+        "continuousComparisons": 405,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "saturation-impossible",
+      "configuration": {
+        "id": "saturation-impossible",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 8,
+        "examined": 8,
+        "transitionsConsidered": 10,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 2160,
+        "continuousComparisons": 270,
+        "universe": 270,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "latch-impossible",
+      "configuration": {
+        "id": "latch-impossible",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "latch",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 8,
+        "examined": 8,
+        "transitionsConsidered": 10,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 3,
+          "l": [
+            1,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 6480,
+        "continuousComparisons": 810,
+        "universe": 810,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "direction-impossible",
+      "configuration": {
+        "id": "direction-impossible",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "down",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 3,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 1620,
+        "continuousComparisons": 405,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "horizon-impossible",
+      "configuration": {
+        "id": "horizon-impossible",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 12,
+        "examined": 12,
+        "transitionsConsidered": 16,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 3240,
+        "continuousComparisons": 405,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "static-incompatible",
+      "configuration": {
+        "id": "static-incompatible",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              0
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              0
+            ],
+            "min": 1,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 16,
+        "examined": 16,
+        "transitionsConsidered": 24,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 7,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 4860,
+        "continuousComparisons": 1620,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "already-acquired",
+      "configuration": {
+        "id": "already-acquired",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 16,
+        "examined": 16,
+        "transitionsConsidered": 24,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 4860,
+        "continuousComparisons": 405,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "star-temporary-loss",
+      "configuration": {
+        "id": "star-temporary-loss",
+        "lo": [
+          1,
+          1,
+          1
+        ],
+        "hi": [
+          2,
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1,
+            1
+          ],
+          "r": [
+            1,
+            1,
+            1
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free",
+          "free"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "voltage",
+            "excitation": [
+              1,
+              0,
+              0
+            ],
+            "lo": [
+              1,
+              3
+            ],
+            "hi": [
+              1,
+              3
+            ]
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1,
+              1
+            ],
+            "min": 6,
+            "max": 6
+          }
+        ]
+      },
+      "classification": "temporaryLossRequired",
+      "staticResult": {
+        "examined": 8,
+        "witnesses": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 3,
+        "uniqueStates": 8,
+        "examined": 8,
+        "transitionsConsidered": 12,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            2,
+            1,
+            1
+          ],
+          "r": [
+            0,
+            1,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": true,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                1,
+                1
+              ],
+              "r": [
+                1,
+                1,
+                1
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                1,
+                1
+              ],
+              "r": [
+                0,
+                1,
+                1
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": false,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2,
+                1
+              ],
+              "r": [
+                0,
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 2,
+            "old": false,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2,
+                2
+              ],
+              "r": [
+                0,
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 2,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 3,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 3,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 1792,
+        "continuousComparisons": 256,
+        "universe": 256,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "star-continuous",
+      "configuration": {
+        "id": "star-continuous",
+        "lo": [
+          1,
+          1,
+          1
+        ],
+        "hi": [
+          2,
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1,
+            1
+          ],
+          "r": [
+            1,
+            1,
+            1
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "free",
+          "free"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "voltage",
+            "excitation": [
+              1,
+              0,
+              0
+            ],
+            "lo": [
+              1,
+              4
+            ],
+            "hi": [
+              1,
+              2
+            ]
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1,
+              1
+            ],
+            "min": 6,
+            "max": 6
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 8,
+        "witnesses": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 3,
+        "uniqueStates": 8,
+        "examined": 8,
+        "transitionsConsidered": 12,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            2,
+            2
+          ],
+          "r": [
+            1,
+            0,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                1,
+                1
+              ],
+              "r": [
+                1,
+                1,
+                1
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                1,
+                1
+              ],
+              "r": [
+                0,
+                1,
+                1
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2,
+                1
+              ],
+              "r": [
+                0,
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 2,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2,
+                2
+              ],
+              "r": [
+                0,
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 2,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 3,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 3,
+        "uniqueStates": 7,
+        "examined": 7,
+        "transitionsConsidered": 11,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                1,
+                1
+              ],
+              "r": [
+                1,
+                1,
+                1
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                1,
+                1
+              ],
+              "r": [
+                0,
+                1,
+                1
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2,
+                1
+              ],
+              "r": [
+                0,
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 2,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                2,
+                2,
+                2
+              ],
+              "r": [
+                0,
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 2,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 3,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 1792,
+        "continuousComparisons": 1536,
+        "universe": 256,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "star-fixed",
+      "configuration": {
+        "id": "star-fixed",
+        "lo": [
+          1,
+          1,
+          1
+        ],
+        "hi": [
+          2,
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1,
+            1
+          ],
+          "r": [
+            1,
+            1,
+            1
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "free",
+          "free"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "voltage",
+            "excitation": [
+              1,
+              0,
+              0
+            ],
+            "lo": [
+              1,
+              3
+            ],
+            "hi": [
+              1,
+              3
+            ]
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1,
+              1
+            ],
+            "min": 6,
+            "max": 6
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 8,
+        "witnesses": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 4,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            2,
+            1
+          ],
+          "r": [
+            1,
+            0,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 1024,
+        "continuousComparisons": 256,
+        "universe": 256,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-0",
+      "configuration": {
+        "id": "generated-0",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          1
+        ],
+        "policy": [
+          "free",
+          "down"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": -7,
+            "max": -5
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              1
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 27,
+        "continuousComparisons": 27,
+        "universe": 27,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-1",
+      "configuration": {
+        "id": "generated-1",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          0
+        ],
+        "policy": [
+          "fixed",
+          "down"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": 3,
+            "max": 5
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 27,
+        "continuousComparisons": 27,
+        "universe": 27,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-2",
+      "configuration": {
+        "id": "generated-2",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          2
+        ],
+        "policy": [
+          "down",
+          "fixed"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -1
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": -1,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 90,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-3",
+      "configuration": {
+        "id": "generated-3",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          2
+        ],
+        "policy": [
+          "latch",
+          "latch"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              0
+            ],
+            "min": -4,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              0
+            ],
+            "min": -3,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 1,
+        "uniqueStates": 6,
+        "examined": 6,
+        "transitionsConsidered": 7,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 2,
+              "l": [
+                1,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": -1,
+              "cost": 2
+            },
+            "step": 1,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 1,
+        "uniqueStates": 6,
+        "examined": 6,
+        "transitionsConsidered": 7,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 2,
+              "l": [
+                1,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": -1,
+              "cost": 2
+            },
+            "step": 1,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 6480,
+        "continuousComparisons": 6480,
+        "universe": 1620,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-4",
+      "configuration": {
+        "id": "generated-4",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          2
+        ],
+        "policy": [
+          "free",
+          "latch"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              0
+            ],
+            "min": -3,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              0
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 6,
+        "examined": 6,
+        "transitionsConsidered": 6,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 4,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 2916,
+        "continuousComparisons": 1458,
+        "universe": 486,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-5",
+      "configuration": {
+        "id": "generated-5",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          0
+        ],
+        "policy": [
+          "up",
+          "down"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              0
+            ],
+            "min": -1,
+            "max": 1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              0
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 27,
+        "continuousComparisons": 27,
+        "universe": 27,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-6",
+      "configuration": {
+        "id": "generated-6",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          2
+        ],
+        "policy": [
+          "latch",
+          "free"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              2
+            ],
+            "min": 2,
+            "max": 4
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              0
+            ],
+            "min": -5,
+            "max": -1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 162,
+        "continuousComparisons": 162,
+        "universe": 162,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-7",
+      "configuration": {
+        "id": "generated-7",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "up",
+          "fixed"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              2
+            ],
+            "min": 3,
+            "max": 5
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": 0,
+            "max": 2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 54,
+        "continuousComparisons": 54,
+        "universe": 54,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-8",
+      "configuration": {
+        "id": "generated-8",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "fixed",
+          "down"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": -1,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": -3,
+            "max": -3
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            1
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 324,
+        "continuousComparisons": 162,
+        "universe": 162,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-9",
+      "configuration": {
+        "id": "generated-9",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          2
+        ],
+        "policy": [
+          "fixed",
+          "latch"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              -1
+            ],
+            "min": -4,
+            "max": -2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              0
+            ],
+            "min": 0,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 1620,
+        "continuousComparisons": 1620,
+        "universe": 810,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-10",
+      "configuration": {
+        "id": "generated-10",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          1
+        ],
+        "policy": [
+          "up",
+          "fixed"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              0
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              2
+            ],
+            "min": -4,
+            "max": -2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 216,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-11",
+      "configuration": {
+        "id": "generated-11",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "down"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              2
+            ],
+            "min": -3,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              2
+            ],
+            "min": 0,
+            "max": 2
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 216,
+        "continuousComparisons": 216,
+        "universe": 216,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-12",
+      "configuration": {
+        "id": "generated-12",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          2
+        ],
+        "policy": [
+          "fixed",
+          "free"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": -1,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 27,
+        "continuousComparisons": 27,
+        "universe": 27,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-13",
+      "configuration": {
+        "id": "generated-13",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          1
+        ],
+        "policy": [
+          "latch",
+          "up"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -1
+            ],
+            "min": -3,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -2
+            ],
+            "min": -4,
+            "max": 0
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 1,
+          "l": [
+            1,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 432,
+        "continuousComparisons": 216,
+        "universe": 216,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-14",
+      "configuration": {
+        "id": "generated-14",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            1,
+            1
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "up",
+          "down"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -2
+            ],
+            "min": -3,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": 1,
+            "max": 5
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            2,
+            2
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 216,
+        "continuousComparisons": 72,
+        "universe": 72,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-15",
+      "configuration": {
+        "id": "generated-15",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "fixed",
+          "latch"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 972,
+        "continuousComparisons": 972,
+        "universe": 486,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-16",
+      "configuration": {
+        "id": "generated-16",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          1
+        ],
+        "policy": [
+          "free",
+          "free"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              1
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": 2,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            1,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 270,
+        "continuousComparisons": 270,
+        "universe": 270,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-17",
+      "configuration": {
+        "id": "generated-17",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "down",
+          "up"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              -2
+            ],
+            "min": -3,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              2
+            ],
+            "min": 1,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 1,
+        "uniqueStates": 6,
+        "examined": 6,
+        "transitionsConsidered": 7,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            2,
+            1
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                1,
+                0
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": -1,
+              "cost": 0
+            },
+            "step": 1,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 1,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 5,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                1,
+                0
+              ],
+              "r": [
+                1,
+                2
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 0,
+              "d": -1,
+              "cost": 0
+            },
+            "step": 1,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 1620,
+        "continuousComparisons": 972,
+        "universe": 324,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-18",
+      "configuration": {
+        "id": "generated-18",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "latch"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              0
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              2
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            1,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 1620,
+        "continuousComparisons": 1620,
+        "universe": 810,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-19",
+      "configuration": {
+        "id": "generated-19",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          0
+        ],
+        "policy": [
+          "fixed",
+          "latch"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              0
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              2
+            ],
+            "min": 3,
+            "max": 5
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 3,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 288,
+        "continuousComparisons": 288,
+        "universe": 144,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-20",
+      "configuration": {
+        "id": "generated-20",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          0
+        ],
+        "policy": [
+          "down",
+          "fixed"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -1
+            ],
+            "min": -4,
+            "max": -4
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": 1,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 36,
+        "continuousComparisons": 36,
+        "universe": 36,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-21",
+      "configuration": {
+        "id": "generated-21",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "latch",
+          "down"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              2
+            ],
+            "min": -4,
+            "max": -4
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 180,
+        "continuousComparisons": 180,
+        "universe": 180,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-22",
+      "configuration": {
+        "id": "generated-22",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            1
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "up"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -1
+            ],
+            "min": 3,
+            "max": 3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              -2
+            ],
+            "min": -5,
+            "max": -1
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                1
+              ],
+              "r": [
+                1,
+                0
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                1
+              ],
+              "r": [
+                1,
+                0
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 54,
+        "continuousComparisons": 54,
+        "universe": 54,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-23",
+      "configuration": {
+        "id": "generated-23",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "free"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": -5,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              2
+            ],
+            "min": 1,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                2
+              ],
+              "r": [
+                1,
+                0
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                2
+              ],
+              "r": [
+                1,
+                0
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 36,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-24",
+      "configuration": {
+        "id": "generated-24",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          2
+        ],
+        "policy": [
+          "fixed",
+          "fixed"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": -1,
+            "max": 3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              0
+            ],
+            "min": 3,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 54,
+        "continuousComparisons": 54,
+        "universe": 54,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-25",
+      "configuration": {
+        "id": "generated-25",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          0
+        ],
+        "policy": [
+          "down",
+          "down"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              0
+            ],
+            "min": 0,
+            "max": 4
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              1
+            ],
+            "min": -3,
+            "max": -3
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 324,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-26",
+      "configuration": {
+        "id": "generated-26",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            0
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          0
+        ],
+        "policy": [
+          "up",
+          "fixed"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -1
+            ],
+            "min": 1,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 135,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-27",
+      "configuration": {
+        "id": "generated-27",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            1
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          1
+        ],
+        "policy": [
+          "latch",
+          "free"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": -8,
+            "max": -4
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": -4,
+            "max": -4
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 144,
+        "continuousComparisons": 144,
+        "universe": 72,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-28",
+      "configuration": {
+        "id": "generated-28",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          0
+        ],
+        "policy": [
+          "down",
+          "latch"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              2
+            ],
+            "min": 0,
+            "max": 4
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              2
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                2
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                1,
+                2
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 360,
+        "continuousComparisons": 360,
+        "universe": 180,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-29",
+      "configuration": {
+        "id": "generated-29",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          0
+        ],
+        "policy": [
+          "up",
+          "free"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              1
+            ],
+            "min": -1,
+            "max": 3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -2
+            ],
+            "min": -3,
+            "max": -1
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                1
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                1
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 81,
+        "continuousComparisons": 81,
+        "universe": 81,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-30",
+      "configuration": {
+        "id": "generated-30",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          0
+        ],
+        "policy": [
+          "fixed",
+          "free"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              2
+            ],
+            "min": 3,
+            "max": 5
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": -3,
+            "max": -3
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 18,
+        "continuousComparisons": 18,
+        "universe": 18,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-31",
+      "configuration": {
+        "id": "generated-31",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          0
+        ],
+        "policy": [
+          "down",
+          "latch"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -2
+            ],
+            "min": -1,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 216,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-32",
+      "configuration": {
+        "id": "generated-32",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          0
+        ],
+        "policy": [
+          "up",
+          "fixed"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": -6,
+            "max": -2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              2
+            ],
+            "min": -3,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 45,
+        "continuousComparisons": 45,
+        "universe": 45,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-33",
+      "configuration": {
+        "id": "generated-33",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            2,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "free",
+          "latch"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              0
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              0
+            ],
+            "min": 1,
+            "max": 5
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 4,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 324,
+        "continuousComparisons": 108,
+        "universe": 108,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-34",
+      "configuration": {
+        "id": "generated-34",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            1
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          0
+        ],
+        "policy": [
+          "up",
+          "fixed"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": 1,
+            "max": 5
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 36,
+        "continuousComparisons": 36,
+        "universe": 36,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-35",
+      "configuration": {
+        "id": "generated-35",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          2
+        ],
+        "policy": [
+          "free",
+          "up"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -2
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              2
+            ],
+            "min": 0,
+            "max": 2
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 27,
+        "continuousComparisons": 27,
+        "universe": 27,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-36",
+      "configuration": {
+        "id": "generated-36",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            2
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "latch",
+          "free"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -2
+            ],
+            "min": -5,
+            "max": -3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              -1
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 4,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            2,
+            1
+          ],
+          "r": [
+            2,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 3,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 1296,
+        "continuousComparisons": 648,
+        "universe": 324,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-37",
+      "configuration": {
+        "id": "generated-37",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "up",
+          "down"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              0
+            ],
+            "min": -4,
+            "max": 0
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 27,
+        "continuousComparisons": 27,
+        "universe": 27,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-38",
+      "configuration": {
+        "id": "generated-38",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          0
+        ],
+        "policy": [
+          "fixed",
+          "down"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -1
+            ],
+            "min": -3,
+            "max": 1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              0
+            ],
+            "min": -4,
+            "max": -2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 162,
+        "continuousComparisons": 162,
+        "universe": 162,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "generated-39",
+      "configuration": {
+        "id": "generated-39",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            2
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "latch",
+          "down"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              1
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              1
+            ],
+            "min": -4,
+            "max": -4
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            1,
+            2
+          ],
+          "e": 0,
+          "l": [
+            1,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 324,
+        "continuousComparisons": 162,
+        "universe": 162,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-0",
+      "configuration": {
+        "id": "holdout-0",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          0
+        ],
+        "policy": [
+          "fixed",
+          "down"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              1
+            ],
+            "min": -1,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                0,
+                2
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 54,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-1",
+      "configuration": {
+        "id": "holdout-1",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            2
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "free",
+          "down"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": 0,
+            "max": 4
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              0
+            ],
+            "min": -5,
+            "max": -3
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 54,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-2",
+      "configuration": {
+        "id": "holdout-2",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          0
+        ],
+        "policy": [
+          "free",
+          "down"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 90,
+        "continuousComparisons": 90,
+        "universe": 90,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-3",
+      "configuration": {
+        "id": "holdout-3",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "free"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              2
+            ],
+            "min": 0,
+            "max": 4
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -2
+            ],
+            "min": -4,
+            "max": -4
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 1,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                1
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 1,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                1
+              ],
+              "r": [
+                0,
+                1
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": false
+          },
+          {
+            "state": {
+              "q": [
+                0,
+                2
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": {
+              "i": 1,
+              "d": 1,
+              "cost": 1
+            },
+            "step": 1,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 108,
+        "continuousComparisons": 108,
+        "universe": 36,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-4",
+      "configuration": {
+        "id": "holdout-4",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "up"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            0,
+            2
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                1
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                1
+              ],
+              "r": [
+                2,
+                2
+              ],
+              "e": 4,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 810,
+        "continuousComparisons": 405,
+        "universe": 405,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-5",
+      "configuration": {
+        "id": "holdout-5",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            1
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          2
+        ],
+        "policy": [
+          "up",
+          "latch"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": -1,
+            "max": 1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 432,
+        "continuousComparisons": 432,
+        "universe": 216,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-6",
+      "configuration": {
+        "id": "holdout-6",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            1
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          0
+        ],
+        "policy": [
+          "free",
+          "down"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -1
+            ],
+            "min": -1,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              2
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 45,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-7",
+      "configuration": {
+        "id": "holdout-7",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            0
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "up",
+          "down"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": 2,
+            "max": 6
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            2
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 18,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-8",
+      "configuration": {
+        "id": "holdout-8",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            2,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          0
+        ],
+        "policy": [
+          "fixed",
+          "latch"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              0
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": 3,
+            "max": 5
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 162,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-9",
+      "configuration": {
+        "id": "holdout-9",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          2
+        ],
+        "policy": [
+          "free",
+          "fixed"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": -1,
+            "max": 1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              1
+            ],
+            "min": -1,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 4,
+        "examined": 4,
+        "transitionsConsidered": 3,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                2,
+                0
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 3,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                2,
+                0
+              ],
+              "e": 2,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 324,
+        "continuousComparisons": 243,
+        "universe": 81,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-10",
+      "configuration": {
+        "id": "holdout-10",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            0,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          1
+        ],
+        "policy": [
+          "fixed",
+          "latch"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              -2
+            ],
+            "min": -3,
+            "max": -3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              -1
+            ],
+            "min": -1,
+            "max": -1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            1
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 216,
+        "continuousComparisons": 216,
+        "universe": 216,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-11",
+      "configuration": {
+        "id": "holdout-11",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          1
+        ],
+        "policy": [
+          "down",
+          "fixed"
+        ],
+        "horizon": 2,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              -1
+            ],
+            "min": 0,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              1
+            ],
+            "min": -3,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                0,
+                0
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 0,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 9,
+        "continuousComparisons": 9,
+        "universe": 9,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-12",
+      "configuration": {
+        "id": "holdout-12",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            1
+          ],
+          "e": 4,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          1
+        ],
+        "policy": [
+          "down",
+          "latch"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -1,
+              1
+            ],
+            "min": -3,
+            "max": 1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -1
+            ],
+            "min": 1,
+            "max": 5
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 360,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-13",
+      "configuration": {
+        "id": "holdout-13",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          0
+        ],
+        "policy": [
+          "latch",
+          "latch"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": 1,
+            "max": 3
+          }
+        ]
+      },
+      "classification": "continuousFeasible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            2,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "continuous": {
+        "feasible": true,
+        "minSteps": 0,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": [
+          {
+            "state": {
+              "q": [
+                2,
+                0
+              ],
+              "r": [
+                0,
+                0
+              ],
+              "e": 1,
+              "l": [
+                0,
+                0
+              ]
+            },
+            "action": null,
+            "step": 0,
+            "old": true,
+            "new": true
+          }
+        ]
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 72,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-14",
+      "configuration": {
+        "id": "holdout-14",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            1
+          ],
+          "r": [
+            0,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          0
+        ],
+        "policy": [
+          "free",
+          "down"
+        ],
+        "horizon": 3,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -2
+            ],
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              -2
+            ],
+            "min": -1,
+            "max": -1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": true,
+        "firstLossState": {
+          "q": [
+            2,
+            0
+          ],
+          "r": [
+            0,
+            0
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 108,
+        "continuousComparisons": 54,
+        "universe": 54,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-15",
+      "configuration": {
+        "id": "holdout-15",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            0
+          ],
+          "r": [
+            1,
+            1
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          2
+        ],
+        "policy": [
+          "down",
+          "fixed"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -2
+            ],
+            "min": -4,
+            "max": 0
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              1
+            ],
+            "min": -4,
+            "max": -2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 2,
+        "examined": 2,
+        "transitionsConsidered": 1,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 144,
+        "continuousComparisons": 144,
+        "universe": 72,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-16",
+      "configuration": {
+        "id": "holdout-16",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            2,
+            2
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 3,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          2
+        ],
+        "policy": [
+          "up",
+          "up"
+        ],
+        "horizon": 4,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -1
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              -1
+            ],
+            "min": -2,
+            "max": -2
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            1,
+            0
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 324,
+        "continuousComparisons": 324,
+        "universe": 324,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-17",
+      "configuration": {
+        "id": "holdout-17",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            0,
+            0
+          ],
+          "r": [
+            2,
+            2
+          ],
+          "e": 1,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          2,
+          2
+        ],
+        "policy": [
+          "fixed",
+          "free"
+        ],
+        "horizon": 0,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              0,
+              2
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              -2,
+              1
+            ],
+            "min": 1,
+            "max": 1
+          }
+        ]
+      },
+      "classification": "materialUnreachable",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [
+          [
+            0,
+            1
+          ]
+        ],
+        "fixedSupportWitnesses": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 1,
+        "examined": 1,
+        "transitionsConsidered": 0,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 0,
+        "continuousComparisons": 0,
+        "universe": 162,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-18",
+      "configuration": {
+        "id": "holdout-18",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            2
+          ],
+          "r": [
+            1,
+            1
+          ],
+          "e": 2,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          1,
+          2
+        ],
+        "policy": [
+          "free",
+          "up"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              1,
+              -2
+            ],
+            "min": -5,
+            "max": -1
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -2
+            ],
+            "min": 2,
+            "max": 2
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 108,
+        "continuousComparisons": 108,
+        "universe": 108,
+        "allReachableStatesIdentical": true
+      }
+    },
+    {
+      "id": "holdout-19",
+      "configuration": {
+        "id": "holdout-19",
+        "lo": [
+          0,
+          0
+        ],
+        "hi": [
+          2,
+          2
+        ],
+        "start": {
+          "q": [
+            1,
+            1
+          ],
+          "r": [
+            2,
+            0
+          ],
+          "e": 0,
+          "l": [
+            0,
+            0
+          ]
+        },
+        "cost": [
+          0,
+          1
+        ],
+        "policy": [
+          "free",
+          "fixed"
+        ],
+        "horizon": 1,
+        "old": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              -2
+            ],
+            "min": -2,
+            "max": 2
+          }
+        ],
+        "new": [
+          {
+            "type": "linear",
+            "c": [
+              2,
+              1
+            ],
+            "min": -5,
+            "max": -1
+          }
+        ]
+      },
+      "classification": "staticIncompatible",
+      "staticResult": {
+        "examined": 9,
+        "witnesses": [],
+        "fixedSupportWitnesses": []
+      },
+      "terminal": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "continuous": {
+        "feasible": false,
+        "minSteps": null,
+        "uniqueStates": 3,
+        "examined": 3,
+        "transitionsConsidered": 2,
+        "lossReachable": false,
+        "firstLossState": null,
+        "restoredOnTrail": false,
+        "trail": []
+      },
+      "independent": {
+        "terminalComparisons": 27,
+        "continuousComparisons": 27,
+        "universe": 27,
+        "allReachableStatesIdentical": true
+      }
+    }
+  ]
+}

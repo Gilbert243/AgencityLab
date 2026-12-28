@@ -1,0 +1,1836 @@
+{
+  "schema": "cross-A1-A2-A3-v1",
+  "configs": 78,
+  "staticCounts": 78,
+  "continuousChecks": 78,
+  "gridPoints": 3035,
+  "pathChecks": 180,
+  "pathsConfigured": 18,
+  "mismatch": 0,
+  "rows": [
+    {
+      "id": "identity",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 0,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "continuous-block",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "joint-accessible",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "lock-block",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "incompatible",
+      "A1RealFeasible": false,
+      "A1GridWitnesses": 0,
+      "A3O0": 0,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "irreversible",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "calibration-0",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-1",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "calibration-2",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-3",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "calibration-4",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-5",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "calibration-6",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "calibration-7",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-8",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-9",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-10",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "calibration-11",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-12",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-13",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "calibration-14",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-15",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-16",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-17",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-18",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-19",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-20",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "calibration-21",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": []
+    },
+    {
+      "id": "calibration-22",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "calibration-23",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-0",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-1",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "holdout-2",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": []
+    },
+    {
+      "id": "holdout-3",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-4",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": []
+    },
+    {
+      "id": "holdout-5",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 4,
+      "A3O0": 4,
+      "paths": []
+    },
+    {
+      "id": "holdout-6",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-7",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-8",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-9",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-10",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "holdout-11",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 4,
+      "A3O0": 4,
+      "paths": []
+    },
+    {
+      "id": "holdout-12",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": []
+    },
+    {
+      "id": "holdout-13",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "holdout-14",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-15",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 4,
+      "A3O0": 4,
+      "paths": []
+    },
+    {
+      "id": "holdout-16",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-17",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "holdout-18",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-19",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-20",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "holdout-21",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-22",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 5,
+      "A3O0": 5,
+      "paths": []
+    },
+    {
+      "id": "holdout-23",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-24",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "holdout-25",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 4,
+      "A3O0": 4,
+      "paths": []
+    },
+    {
+      "id": "holdout-26",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": []
+    },
+    {
+      "id": "holdout-27",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-28",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-29",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-30",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": []
+    },
+    {
+      "id": "holdout-31",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-32",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 4,
+      "A3O0": 4,
+      "paths": []
+    },
+    {
+      "id": "holdout-33",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": []
+    },
+    {
+      "id": "holdout-34",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": []
+    },
+    {
+      "id": "holdout-35",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 5,
+      "A3O0": 5,
+      "paths": []
+    },
+    {
+      "id": "holdout-36",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 4,
+      "A3O0": 4,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-37",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-38",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 4,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 4,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 4,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 4,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-39",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 3,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 3,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 3,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 3,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-40",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 5,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 5,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-41",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 2,
+      "A3O0": 2,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-42",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-43",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-44",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 1,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-45",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 1,
+      "A3O0": 1,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-46",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": true,
+          "minimum": 2,
+          "a3Expected": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-47",
+      "A1RealFeasible": true,
+      "A1GridWitnesses": 3,
+      "A3O0": 3,
+      "paths": [
+        {
+          "H": 0,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 0,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 1,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 2,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 4,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": false,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        },
+        {
+          "H": 8,
+          "continuous": true,
+          "a2": false,
+          "minimum": null,
+          "a3Expected": false
+        }
+      ]
+    }
+  ]
+}
