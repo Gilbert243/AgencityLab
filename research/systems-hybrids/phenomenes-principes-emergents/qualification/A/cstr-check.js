@@ -1,0 +1,1 @@
+const out=[];for(const mu of [1.1,1.5,1.9,2,3]){const D=a=>mu*a/(mu+a)+Math.expm1(-a);let root=null;if(mu<2){let lo=.00001,hi=100;for(let i=0;i<70;i++){const x=(lo+hi)/2;if(D(x)>0)hi=x;else lo=x;}root=(lo+hi)/2;}out.push({mu,cv2:1,threshold:root,D01:D(.1),D1:D(1),D4:D(4)});}console.log(JSON.stringify(out,null,2));

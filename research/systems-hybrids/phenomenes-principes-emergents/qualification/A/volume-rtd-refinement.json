@@ -1,0 +1,12 @@
+{
+  "resolutions": [
+    8192,
+    32768,
+    65536
+  ],
+  "maxMeanError": 1.58945957506873e-8,
+  "maxMomentDifference": 2.762170163705946e-7,
+  "maxThresholdDifference": 4.761192538005332e-7,
+  "maxCaptureBoundResidual": 1.856736986383112e-12,
+  "maxVarianceBoundResidual": 0
+}
