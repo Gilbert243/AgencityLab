@@ -1,0 +1,74 @@
+{
+  "total": 7,
+  "caught": 7,
+  "results": [
+    {
+      "id": "strict-feasibility",
+      "before": "if(f*X+g*Y>h*D)",
+      "after": "if(f*X+g*Y>=h*D)",
+      "nodeExit": 1,
+      "exit": 1,
+      "detector": "historical Node",
+      "expectedDiagnostic": "oracle disagreement",
+      "caught": true
+    },
+    {
+      "id": "FM-elimination-sign",
+      "before": "(-v)*r+c*w",
+      "after": "(-v)*r-c*w",
+      "nodeExit": 1,
+      "exit": 1,
+      "detector": "historical Node",
+      "expectedDiagnostic": "oracle disagreement",
+      "caught": true
+    },
+    {
+      "id": "shared-lower-relaxation",
+      "before": "-BigInt(l))",
+      "after": "-BigInt(l)+1n)",
+      "nodeExit": 1,
+      "exit": 1,
+      "detector": "historical Node",
+      "expectedDiagnostic": "E02 expected failure",
+      "caught": true
+    },
+    {
+      "id": "tap-KCL-wrong-node",
+      "before": "Ik=mul(R(k),V);",
+      "after": "Ik=mul(R(k),U);",
+      "nodeExit": 1,
+      "exit": 1,
+      "detector": "historical Node",
+      "expectedDiagnostic": "tap KCL",
+      "caught": true
+    },
+    {
+      "id": "ignore-resource-constraint",
+      "before": "const strict=O0(box(1,3,1,3),tasks);",
+      "after": "const strict=O0(base,tasks);",
+      "nodeExit": 0,
+      "exit": 1,
+      "detector": "independent Python",
+      "expectedDiagnostic": "resource restriction mismatch",
+      "caught": true
+    },
+    {
+      "id": "sample-miss-as-NO",
+      "before": "return 'NO' if complete else 'UNKNOWN'",
+      "after": "return 'NO'",
+      "exit": 1,
+      "detector": "independent Python",
+      "expectedDiagnostic": "continuum sample tri-state",
+      "caught": true
+    },
+    {
+      "id": "clip-strict-boundary",
+      "before": "start_ok,end_ok=ds<=0,de<=0",
+      "after": "start_ok,end_ok=ds<0,de<0",
+      "exit": 1,
+      "detector": "independent Python",
+      "expectedDiagnostic": "domain empty/outside declared containing rectangle",
+      "caught": true
+    }
+  ]
+}

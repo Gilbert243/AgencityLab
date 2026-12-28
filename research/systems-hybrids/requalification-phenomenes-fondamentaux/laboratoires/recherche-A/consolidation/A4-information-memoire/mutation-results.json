@@ -1,0 +1,42 @@
+{
+  "baseline": "PASS",
+  "n": 9,
+  "result": [
+    {
+      "name": "AND-to-OR",
+      "caught": "policy replay failed"
+    },
+    {
+      "name": "budget-free",
+      "caught": "chance/robust mismatch"
+    },
+    {
+      "name": "history-code-identity",
+      "caught": "analytic mismatch history-gap 1111"
+    },
+    {
+      "name": "chance-renormalized",
+      "caught": "chance/robust mismatch"
+    },
+    {
+      "name": "cutoff-to-NO",
+      "caught": "cutoff divergence"
+    },
+    {
+      "name": "continuous-ignored",
+      "caught": "oracle divergence"
+    },
+    {
+      "name": "material-precision-ignored",
+      "caught": "oracle divergence"
+    },
+    {
+      "name": "movement-observation-leak",
+      "caught": "oracle divergence"
+    },
+    {
+      "name": "stop-ignores-old",
+      "caught": "oracle divergence"
+    }
+  ]
+}

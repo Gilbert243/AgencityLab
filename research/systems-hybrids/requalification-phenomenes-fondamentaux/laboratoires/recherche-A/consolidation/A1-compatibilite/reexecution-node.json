@@ -1,0 +1,100 @@
+{
+  "node": "24.24.0",
+  "python": "3.12.16",
+  "sha": "7f4a241f56956b8c185a07bd249eae295d2e7b94",
+  "summary": {
+    "analytic": {
+      "n": 12,
+      "joint": 7,
+      "individualOnly": 2,
+      "singleImpossible": 3,
+      "pairwiseOnly": 1,
+      "gridVsContinuous": 1,
+      "relaxedFlip": 0,
+      "restrictedFlip": 0
+    },
+    "exact_edge": {
+      "n": 3,
+      "joint": 1,
+      "individualOnly": 2,
+      "singleImpossible": 0,
+      "pairwiseOnly": 0,
+      "gridVsContinuous": 0,
+      "relaxedFlip": 0,
+      "restrictedFlip": 0
+    },
+    "calibration": {
+      "n": 96,
+      "joint": 23,
+      "individualOnly": 49,
+      "singleImpossible": 24,
+      "pairwiseOnly": 0,
+      "gridVsContinuous": 1,
+      "relaxedFlip": 23,
+      "restrictedFlip": 13
+    },
+    "heldout": {
+      "n": 96,
+      "joint": 18,
+      "individualOnly": 63,
+      "singleImpossible": 15,
+      "pairwiseOnly": 1,
+      "gridVsContinuous": 6,
+      "relaxedFlip": 6,
+      "restrictedFlip": 15
+    },
+    "dividers": {
+      "n": 68,
+      "joint": 3,
+      "individualOnly": 0,
+      "singleImpossible": 65,
+      "pairwiseOnly": 0,
+      "gridVsContinuous": 0,
+      "relaxedFlip": 0,
+      "restrictedFlip": 0
+    },
+    "tap": {
+      "n": 68,
+      "joint": 4,
+      "individualOnly": 2,
+      "singleImpossible": 62,
+      "pairwiseOnly": 0,
+      "gridVsContinuous": 0,
+      "relaxedFlip": 0,
+      "restrictedFlip": 0
+    },
+    "dividers_individual": {
+      "n": 96,
+      "joint": 48,
+      "individualOnly": 48,
+      "singleImpossible": 0,
+      "pairwiseOnly": 0,
+      "gridVsContinuous": 0,
+      "relaxedFlip": 42,
+      "restrictedFlip": 0
+    },
+    "tap_individual": {
+      "n": 96,
+      "joint": 36,
+      "individualOnly": 60,
+      "singleImpossible": 0,
+      "pairwiseOnly": 0,
+      "gridVsContinuous": 0,
+      "relaxedFlip": 24,
+      "restrictedFlip": 0
+    }
+  },
+  "counters": {
+    "vertices": 119718,
+    "vertexInequalities": 483584,
+    "fmPairs": 71711,
+    "fm1D": 80306,
+    "gridPoints": 5100,
+    "gridTaskChecks": 47054,
+    "kclChecks": 4316,
+    "powerBalanceChecks": 3338,
+    "oracles": 8177
+  },
+  "rows": 535,
+  "verifiedAgainstHistoricalBlob": true
+}

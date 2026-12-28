@@ -1,0 +1,96 @@
+{
+  "A1": {
+    "sha1_git": "7f4a241f56956b8c185a07bd249eae295d2e7b94",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A2": {
+    "sha1_git": "3ee4d4488234f06f7708b6abb68fc9ba13b81da6",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A3": {
+    "sha1_git": "a4b9f757068a7fbfe9e2489ead3415fe2a31edf1",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "croise": {
+    "sha1_git": "2b4a04fecd591be717c77be94725b5ec546a6e58",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A4": {
+    "analytic": {
+      "sha1_git": "499e92ac200d3e7964dedc732e58fe8ec19272fe",
+      "byte_identical": true,
+      "json_equal": true
+    },
+    "factorial": {
+      "sha1_git": "b91d664e17cac604344c4e043fb4bff102fb6715",
+      "byte_identical": true,
+      "json_equal": true
+    },
+    "generated": {
+      "sha1_git": "e110f944d9e301e02da5f1464c58d3656c005427",
+      "byte_identical": true,
+      "json_equal": true
+    },
+    "heldout": {
+      "sha1_git": "682eb853f2e4588d562fc9ee235d83acf50bf03f",
+      "byte_identical": true,
+      "json_equal": true
+    },
+    "computeCutoffs": {
+      "sha1_git": "b578b92b6066ca0b5c0bc94ae4c59f32a450391a",
+      "byte_identical": true,
+      "json_equal": true
+    },
+    "summary": {
+      "sha1_git": "b8779bd5f412847683d5d83ff1c847c6b295374f",
+      "byte_identical": true,
+      "json_equal": true
+    }
+  },
+  "temoins": "A1 : 9 états compatibles ; 0 état en cas de contradiction.\nA2 : depuis un état possédant A, 9 états communs accessibles librement ; 0 si y est verrouillé.\nA3 : raccourci = B seul ; immobilité = A seul ; chemin de 3 pas = A et B.\n     Horizon 1 ou 2 : aucun succès conjoint ; horizon 3 : succès conjoint.\nA4 : chaque historique est faisable ; 0 décision commune garantie sans mémoire.\n     Un bit distinguant les deux historiques suffit dans ce contrat déterministe.\nCircuit idéal : 1 état commun sur 27 ; accessible en 2 réglages simples.\n     Aucun chemin préservant A à chaque pas avec un seul réglage à la fois.\n     Réglage simultané R2↑ R3↓ : A constant (preuve par somme constante).\nTous les contrôles témoins ont réussi.\n",
+  "ressorts": {
+    "sha1_git": "10dcf0f61349669e3b11616c93a1959dba769e9a",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A1_independent": {
+    "sha1_git": "a1a0ef7aee9617f63e4ad5450e991114f7ca3a42",
+    "byte_identical": false,
+    "json_equal": true
+  },
+  "A1_mutations": {
+    "sha1_git": "40e5ac8b24b47a426aaa89efc52c2ca43d6f6a14",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A2_independent": {
+    "sha1_git": "e8e34303c1433dd170a4aecdd2bfb8c52c08e6d1",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A3_independent": {
+    "sha1_git": "11eab7823017daf042793b1284ff203661e1dd6d",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A3_traces-holdout.jsonl": {
+    "byte_identical": true
+  },
+  "A3_traces-neutral.jsonl": {
+    "byte_identical": true
+  },
+  "A4_independent": {
+    "sha1_git": "35fc3fac29165919e9d97ddf6cab54da63b68a57",
+    "byte_identical": true,
+    "json_equal": true
+  },
+  "A4_mutations": {
+    "sha1_git": "52428182de65eac4308764948e76219880fbf672",
+    "byte_identical": true,
+    "json_equal": true
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "model": "parallel-springs-static-ideal-v1",
+  "rows": [
+    {
+      "id": "budget_conflict",
+      "stock": 3,
+      "start": [
+        2,
+        1
+      ],
+      "mode": "local",
+      "H": 3,
+      "W": 4,
+      "continuous_vertices": false,
+      "joint_states": [],
+      "expected": "NO",
+      "result": {
+        "status": "NO",
+        "explored": 5
+      },
+      "independent": "NO"
+    },
+    {
+      "id": "budget_slack",
+      "stock": 4,
+      "start": [
+        2,
+        1
+      ],
+      "mode": "local",
+      "H": 1,
+      "W": 1,
+      "continuous_vertices": true,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "YES",
+      "result": {
+        "status": "YES",
+        "events": 1,
+        "writes": 1,
+        "trace": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "retained_vertices": true,
+        "explored": 3
+      },
+      "independent": "YES"
+    },
+    {
+      "id": "no_change_needed",
+      "stock": 4,
+      "start": [
+        2,
+        2
+      ],
+      "mode": "local",
+      "H": 0,
+      "W": 0,
+      "continuous_vertices": true,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "YES",
+      "result": {
+        "status": "YES",
+        "events": 0,
+        "writes": 0,
+        "trace": [
+          [
+            2,
+            2
+          ]
+        ],
+        "retained_vertices": true,
+        "explored": 1
+      },
+      "independent": "YES"
+    },
+    {
+      "id": "budget_nominal_but_transfer_restriction",
+      "stock": 4,
+      "start": [
+        2,
+        1
+      ],
+      "mode": "transfer-only",
+      "H": 3,
+      "W": 6,
+      "continuous_vertices": false,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "NO",
+      "result": {
+        "status": "NO",
+        "explored": 4
+      },
+      "independent": "NO"
+    },
+    {
+      "id": "local_terminal",
+      "stock": 4,
+      "start": [
+        1,
+        1
+      ],
+      "mode": "local",
+      "H": 2,
+      "W": 2,
+      "continuous_vertices": false,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "YES",
+      "result": {
+        "status": "YES",
+        "events": 2,
+        "writes": 2,
+        "trace": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "retained_vertices": false,
+        "explored": 7
+      },
+      "independent": "YES"
+    },
+    {
+      "id": "local_continuous",
+      "stock": 4,
+      "start": [
+        1,
+        1
+      ],
+      "mode": "local",
+      "H": 2,
+      "W": 2,
+      "continuous_vertices": true,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "NO",
+      "result": {
+        "status": "NO",
+        "explored": 1
+      },
+      "independent": "NO"
+    },
+    {
+      "id": "synchronized_equal_stiffness",
+      "stock": 4,
+      "start": [
+        1,
+        1
+      ],
+      "mode": "synchronized",
+      "H": 1,
+      "W": 2,
+      "continuous_vertices": true,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "YES",
+      "result": {
+        "status": "YES",
+        "events": 1,
+        "writes": 2,
+        "trace": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "retained_vertices": true,
+        "explored": 2
+      },
+      "independent": "YES"
+    },
+    {
+      "id": "coordinated_but_insufficient_writes",
+      "stock": 4,
+      "start": [
+        1,
+        1
+      ],
+      "mode": "synchronized",
+      "H": 1,
+      "W": 1,
+      "continuous_vertices": true,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "NO",
+      "result": {
+        "status": "NO",
+        "explored": 1
+      },
+      "independent": "NO"
+    },
+    {
+      "id": "invalid_initial",
+      "stock": 4,
+      "start": [
+        1,
+        1
+      ],
+      "mode": "local",
+      "H": 2,
+      "W": 2,
+      "continuous_vertices": false,
+      "joint_states": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": "INVALID_INITIAL",
+      "result": {
+        "status": "INVALID_INITIAL"
+      },
+      "independent": "INVALID_INITIAL"
+    }
+  ],
+  "exhaustive_cross_checks": 600,
+  "equilibrium_energy_balance_states": 13,
+  "information": {
+    "worlds": 2,
+    "actions": 2,
+    "common_policy_count": 0,
+    "history_conditioned_policies": 1,
+    "note": "One bit distinguishes the histories, not the total controller memory."
+  },
+  "physical_validation": false
+}

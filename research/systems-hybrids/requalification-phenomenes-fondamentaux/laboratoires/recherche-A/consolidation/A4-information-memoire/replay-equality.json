@@ -1,0 +1,37 @@
+[
+  {
+    "key": "analytic",
+    "sha": "499e92ac200d3e7964dedc732e58fe8ec19272fe",
+    "chars": 31604,
+    "equal": true,
+    "error": false
+  },
+  {
+    "key": "factorial",
+    "sha": "b91d664e17cac604344c4e043fb4bff102fb6715",
+    "chars": 527174,
+    "equal": true,
+    "error": false
+  },
+  {
+    "key": "generated",
+    "sha": "e110f944d9e301e02da5f1464c58d3656c005427",
+    "chars": 601007,
+    "equal": true,
+    "error": false
+  },
+  {
+    "key": "heldout",
+    "sha": "682eb853f2e4588d562fc9ee235d83acf50bf03f",
+    "chars": 355573,
+    "equal": true,
+    "error": false
+  },
+  {
+    "key": "computeCutoffs",
+    "sha": "b578b92b6066ca0b5c0bc94ae4c59f32a450391a",
+    "chars": 143949,
+    "equal": true,
+    "error": false
+  }
+]
