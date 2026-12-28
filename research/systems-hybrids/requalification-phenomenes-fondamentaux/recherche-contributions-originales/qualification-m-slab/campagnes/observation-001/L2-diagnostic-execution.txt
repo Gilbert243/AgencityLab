@@ -1,0 +1,95 @@
+{
+  "rows": 2880,
+  "adequate": {
+    "params|unbounded|adequate": {
+      "n": 48,
+      "joint": 24,
+      "continuous": 24,
+      "oracleNo": 0,
+      "localMax": 8,
+      "externalMax": 0,
+      "reads": 0
+    },
+    "summary|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 77,
+      "externalMax": 0,
+      "reads": 0
+    },
+    "region|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 152,
+      "externalMax": 0,
+      "reads": 0
+    },
+    "redundant|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 77,
+      "externalMax": 0,
+      "reads": 0
+    },
+    "limited|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 77,
+      "externalMax": 0,
+      "reads": 0
+    },
+    "approx|unbounded|adequate": {
+      "n": 48,
+      "joint": 36,
+      "continuous": 36,
+      "oracleNo": 0,
+      "localMax": 44,
+      "externalMax": 0,
+      "reads": 0
+    },
+    "full|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 77,
+      "externalMax": 0,
+      "reads": 0
+    },
+    "archive|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 8,
+      "externalMax": 69,
+      "reads": 1776
+    },
+    "archive-limited|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 8,
+      "externalMax": 69,
+      "reads": 1776
+    },
+    "adaptive|unbounded|adequate": {
+      "n": 48,
+      "joint": 48,
+      "continuous": 48,
+      "oracleNo": 0,
+      "localMax": 79,
+      "externalMax": 0,
+      "reads": 0
+    }
+  }
+}

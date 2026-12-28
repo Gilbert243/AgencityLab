@@ -1,0 +1,396 @@
+{
+  "check_families": {
+    "analytic_oracle": 11520,
+    "approx_axis_masks_distinct": 72,
+    "approx_specific_pattern": 72,
+    "archive_read_bits": 1152,
+    "archive_state": 1152,
+    "archive_write_bits": 1152,
+    "auxbits": 5760,
+    "eligible_budget": 3192,
+    "eligible_status": 2328,
+    "externalbits": 5760,
+    "full_factorial": 1,
+    "identical_params_response": 144,
+    "indistinguishable_params": 144,
+    "ineligible_status": 552,
+    "localbits": 5760,
+    "matched_inputs": 2880,
+    "material_nonbinding": 2880,
+    "oracle_cardinalities": 11520,
+    "oracle_no_witness": 2880,
+    "oracle_witness": 8640,
+    "oracle_witness_cont": 4320,
+    "oracle_witness_edges": 8640,
+    "oracle_witness_truth": 8640,
+    "paired_cases": 288,
+    "params_pair_success": 144,
+    "params_state": 576,
+    "path_atomic": 5760,
+    "path_domain": 5760,
+    "path_endpoints": 5760,
+    "path_horizon": 5760,
+    "qbits": 5760,
+    "row_identity": 5760,
+    "scenario_domain": 2880,
+    "summary_recomputed": 1,
+    "truth": 5760,
+    "unique": 2880
+  },
+  "checks": 136250,
+  "groups_including_ineligible": {
+    "adaptive|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "adaptive|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "adaptive|64|adequate": {
+      "OK": 12,
+      "OVERFLOW": 36,
+      "eligible": 12,
+      "joint": 12,
+      "total": 48
+    },
+    "adaptive|64|short": {
+      "OK": 12,
+      "OVERFLOW": 36,
+      "eligible": 12,
+      "joint": 0,
+      "total": 48
+    },
+    "adaptive|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "adaptive|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "approx|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 36,
+      "total": 48
+    },
+    "approx|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "approx|64|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 36,
+      "total": 48
+    },
+    "approx|64|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "approx|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 36,
+      "total": 48
+    },
+    "approx|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "archive-limited|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "archive-limited|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "archive-limited|64|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "archive-limited|64|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "archive-limited|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "archive-limited|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "archive|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "archive|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "archive|64|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "archive|64|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "archive|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "archive|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "full|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "full|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "full|64|adequate": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "full|64|short": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "full|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "full|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "limited|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "limited|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "limited|64|adequate": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "limited|64|short": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "limited|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "limited|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "params|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 24,
+      "total": 48
+    },
+    "params|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "params|64|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 24,
+      "total": 48
+    },
+    "params|64|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "params|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 24,
+      "total": 48
+    },
+    "params|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "redundant|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "redundant|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "redundant|64|adequate": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "redundant|64|short": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "redundant|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "redundant|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "region|128|adequate": {
+      "INELIGIBLE": 12,
+      "OK": 36,
+      "eligible": 36,
+      "joint": 36,
+      "total": 48
+    },
+    "region|128|short": {
+      "INELIGIBLE": 12,
+      "OK": 36,
+      "eligible": 36,
+      "joint": 0,
+      "total": 48
+    },
+    "region|64|adequate": {
+      "INELIGIBLE": 36,
+      "OK": 12,
+      "eligible": 12,
+      "joint": 12,
+      "total": 48
+    },
+    "region|64|short": {
+      "INELIGIBLE": 36,
+      "OK": 12,
+      "eligible": 12,
+      "joint": 0,
+      "total": 48
+    },
+    "region|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "region|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "summary|128|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "summary|128|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    },
+    "summary|64|adequate": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "summary|64|short": {
+      "OVERFLOW": 48,
+      "total": 48
+    },
+    "summary|unbounded|adequate": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 48,
+      "total": 48
+    },
+    "summary|unbounded|short": {
+      "OK": 48,
+      "eligible": 48,
+      "joint": 0,
+      "total": 48
+    }
+  },
+  "input_sha256": "98a5d69b14909488469d52e61402443ce5bb758ebdf0cb5307121dad5ce130c2",
+  "round_records": 5760,
+  "rows": 2880
+}

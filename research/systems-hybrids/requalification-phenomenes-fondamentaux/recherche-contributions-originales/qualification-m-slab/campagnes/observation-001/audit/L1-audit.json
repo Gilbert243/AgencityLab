@@ -1,0 +1,8460 @@
+{
+  "counts": {
+    "input_cell_controls": 67950,
+    "eligible_cells": 33810,
+    "eligible_histories": 9060,
+    "witness_controls": 33810,
+    "global_message_lt_configuration": 1441,
+    "decoder_table_gt_region": 1075,
+    "class_decreases": 286,
+    "class_decreases:exploration:0:weak": 33,
+    "class_decrease_bits_drop": 215,
+    "same_histories": 61,
+    "removed_histories": 225,
+    "lost_promised_cells": 286,
+    "same_histories_lost_promises": 61,
+    "same_universe_common_promise_non_decreasing": 286,
+    "class_decreases:exploration:0:diverse": 43,
+    "class_decreases:exploration:1:diverse": 34,
+    "class_decreases:exploration:2:weak": 21,
+    "class_decreases:exploration:2:diverse": 29,
+    "class_decreases:exploration:3:weak": 5,
+    "class_decreases:exploration:3:diverse": 12,
+    "class_decreases:confirmation:0:weak": 21,
+    "class_decreases:confirmation:0:diverse": 26,
+    "class_decreases:confirmation:1:diverse": 19,
+    "class_decreases:confirmation:3:weak": 6,
+    "class_decreases:confirmation:3:diverse": 8,
+    "class_decreases:confirmation:2:weak": 12,
+    "class_decreases:confirmation:2:diverse": 17
+  },
+  "decreases": [
+    {
+      "key": [
+        "exploration",
+        0,
+        0,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        1,
+        3
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        0,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        3
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        0,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        1,
+        3
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        0,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        3
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 6,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        1,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 17,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        1,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        2,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2
+      ],
+      "promises_lost": 6,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        2,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2
+      ],
+      "promises_lost": 33,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        4,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        6,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        4,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        6,
+        7
+      ],
+      "eligible_after": [
+        6,
+        7
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        4,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 29,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        4,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        6,
+        7
+      ],
+      "promises_lost": 10,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        4,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        6,
+        7
+      ],
+      "eligible_after": [
+        6,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        5,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 23,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        5,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 9,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        6,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        6,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        7
+      ],
+      "promises_lost": 27,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        7,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        2,
+        3,
+        4
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        7,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        2,
+        3,
+        4
+      ],
+      "promises_lost": 13,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        8,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        8,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        2,
+        3
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        8,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "promises_lost": 30,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        8,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        2,
+        3
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 10,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        9,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 25,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        10,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 5,
+      "bits_before": 3,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        10,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 20,
+      "bits_before": 3,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        12,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        7
+      ],
+      "promises_lost": 6,
+      "bits_before": 3,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        12,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        7
+      ],
+      "promises_lost": 32,
+      "bits_before": 3,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        13,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        14,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        14,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        16,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        3,
+        6
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        16,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        3,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 2,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        16,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 28,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        16,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        3,
+        6
+      ],
+      "promises_lost": 35,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        16,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        3,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 6,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        17,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 16,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        18,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 17,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        18,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 14,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        19,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        20,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        20,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        21,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        21,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        22,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        22,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        23,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 22,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        24,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        24,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "eligible_after": [
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        24,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        4,
+        7
+      ],
+      "eligible_after": [
+        4
+      ],
+      "promises_lost": 2,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        24,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 17,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        24,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "eligible_after": [
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 10,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        24,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        4,
+        7
+      ],
+      "eligible_after": [
+        4
+      ],
+      "promises_lost": 14,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        25,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 10,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        25,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        26,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        26,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 34,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        26,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        26,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 10,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        27,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 6,
+      "k_after": 5,
+      "common_before": 4,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 23,
+      "bits_before": 3,
+      "bits_after": 3
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        28,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        3,
+        5
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        28,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 28,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        28,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        3,
+        5
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        29,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 18,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        30,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 19,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        32,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        32,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "promises_lost": 16,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        32,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        2,
+        3,
+        6
+      ],
+      "promises_lost": 8,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        33,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 20,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        33,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 16,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        34,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        1,
+        4,
+        5
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        34,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        1,
+        4,
+        5
+      ],
+      "promises_lost": 17,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        35,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "promises_lost": 20,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        36,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        36,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        37,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 13,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        37,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 7,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        38,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 4,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 2,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        38,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        38,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 16,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        38,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "promises_lost": 8,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        39,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        39,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 30,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        40,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "eligible_after": [
+        2,
+        5
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        40,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        5
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        40,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 31,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        40,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "eligible_after": [
+        2,
+        5
+      ],
+      "promises_lost": 8,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        40,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        5
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 3,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        41,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        41,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 8,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        42,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 3,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        42,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        42,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        43,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        44,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        44,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 4,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 9,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        44,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2
+      ],
+      "promises_lost": 22,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        45,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 6,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        45,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 8,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        46,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        4,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        46,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        4,
+        7
+      ],
+      "promises_lost": 10,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        46,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        4,
+        7
+      ],
+      "eligible_after": [
+        0,
+        4,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        48,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        48,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        2,
+        4
+      ],
+      "eligible_after": [
+        0
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        48,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 6,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 20,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        48,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        48,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        2,
+        4
+      ],
+      "eligible_after": [
+        0
+      ],
+      "promises_lost": 6,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        49,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        50,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        4,
+        5
+      ],
+      "promises_lost": 4,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        50,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        4,
+        5
+      ],
+      "promises_lost": 31,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        51,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 21,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        52,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        5,
+        6
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        52,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        5,
+        6
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        52,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        52,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        5,
+        6
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 10,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        53,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 9,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        54,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        5,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        54,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        5,
+        7
+      ],
+      "promises_lost": 21,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        56,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        56,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        4
+      ],
+      "eligible_after": [
+        4
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        56,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 29,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        56,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        57,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 26,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        57,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        57,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        58,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "promises_lost": 3,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        58,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        58,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 42,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        58,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        59,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "promises_lost": 13,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        60,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        60,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "promises_lost": 21,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        61,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        62,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        3,
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        62,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 24,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        62,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        3,
+        6
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        63,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        7
+      ],
+      "promises_lost": 32,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        64,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "eligible_after": [
+        3,
+        5
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        64,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        3,
+        5
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        64,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 6,
+      "k_after": 4,
+      "common_before": 4,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 16,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        64,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "eligible_after": [
+        3,
+        5
+      ],
+      "promises_lost": 10,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        64,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        3,
+        5
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 8,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        65,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 20,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        65,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 7,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        66,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        66,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        67,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 20,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        68,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        68,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        4
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 2,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        68,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "promises_lost": 13,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        68,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        68,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        4
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 6,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        69,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 6,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        69,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 9,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        70,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        70,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 19,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        72,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        4,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        72,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        4,
+        7
+      ],
+      "eligible_after": [
+        7
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        72,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        4,
+        7
+      ],
+      "promises_lost": 25,
+      "bits_before": 3,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        72,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        4,
+        7
+      ],
+      "eligible_after": [
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        73,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 22,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        73,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        74,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        74,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "eligible_after": [
+        0,
+        4,
+        5
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        74,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "promises_lost": 29,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        74,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "eligible_after": [
+        0,
+        4,
+        5
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        75,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        75,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "promises_lost": 30,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        76,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        6,
+        7
+      ],
+      "eligible_after": [
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        76,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 30,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        0,
+        76,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        6,
+        7
+      ],
+      "eligible_after": [
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        77,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 9,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "exploration",
+        1,
+        77,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        78,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        2,
+        78,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "promises_lost": 14,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        79,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "exploration",
+        3,
+        79,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "promises_lost": 17,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        0,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        0,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 3,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        0,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "promises_lost": 28,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        0,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 15,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        1,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        3,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        3,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 31,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        4,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        4,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 31,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        4,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "promises_lost": 13,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        5,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        6,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        6,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "eligible_after": [
+        1,
+        4
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        6,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "promises_lost": 20,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        6,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "eligible_after": [
+        1,
+        4
+      ],
+      "promises_lost": 17,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        7,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 25,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        8,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        4,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        8,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        4,
+        7
+      ],
+      "promises_lost": 28,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        9,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 8,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        10,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        1,
+        5
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        10,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "promises_lost": 29,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        10,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        1,
+        5
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        11,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        11,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 17,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        12,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        7
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        12,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        3,
+        7
+      ],
+      "eligible_after": [
+        1,
+        7
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        12,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        7
+      ],
+      "promises_lost": 7,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        12,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        3,
+        7
+      ],
+      "eligible_after": [
+        1,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        13,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 5,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        13,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 9,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        14,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 5,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        14,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "promises_lost": 15,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        14,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 24,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        16,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "promises_lost": 4,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        16,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        5,
+        6
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        16,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "promises_lost": 21,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        16,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "eligible_after": [
+        1,
+        5,
+        6
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        16,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        5,
+        6
+      ],
+      "eligible_after": [
+        1
+      ],
+      "promises_lost": 7,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        17,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        18,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        3,
+        6
+      ],
+      "promises_lost": 4,
+      "bits_before": 3,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        18,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        3,
+        6
+      ],
+      "promises_lost": 22,
+      "bits_before": 3,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        19,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 28,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        20,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        20,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        3,
+        7
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        20,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "promises_lost": 16,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        20,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        2,
+        3,
+        7
+      ],
+      "eligible_after": [
+        2
+      ],
+      "promises_lost": 6,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        21,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 8,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        22,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "promises_lost": 19,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        23,
+        "weak"
+      ],
+      "prefix": 2,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        24,
+        "weak"
+      ],
+      "prefix": 2,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        24,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        2,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        24,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        2,
+        6
+      ],
+      "promises_lost": 19,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        24,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        2,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 10,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        25,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 13,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        25,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        26,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "promises_lost": 2,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        27,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 4,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "promises_lost": 2,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        27,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "promises_lost": 18,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        28,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "eligible_after": [
+        3,
+        4
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        28,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        3,
+        4
+      ],
+      "eligible_after": [
+        4
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        28,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "promises_lost": 26,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        28,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        3,
+        4
+      ],
+      "eligible_after": [
+        4
+      ],
+      "promises_lost": 4,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        29,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        30,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        30,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "promises_lost": 38,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        30,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "eligible_after": [
+        1,
+        3
+      ],
+      "promises_lost": 14,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        31,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        4
+      ],
+      "promises_lost": 20,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        32,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 4,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        32,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 21,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        32,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 4,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 14,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        32,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "eligible_after": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        32,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "eligible_after": [
+        5
+      ],
+      "promises_lost": 16,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        33,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        33,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 6,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        34,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 4,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "promises_lost": 20,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        35,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "eligible_after": [
+        3,
+        5,
+        6
+      ],
+      "promises_lost": 32,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        36,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        36,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 30,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        37,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 19,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        37,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        38,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        38,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "eligible_after": [
+        0,
+        4
+      ],
+      "promises_lost": 2,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        38,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 24,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        38,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "eligible_after": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "promises_lost": 25,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        38,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "eligible_after": [
+        0,
+        4
+      ],
+      "promises_lost": 7,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        40,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        40,
+        "weak"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        40,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        40,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "promises_lost": 9,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        40,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        6
+      ],
+      "promises_lost": 20,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        40,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        41,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        41,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 16,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        41,
+        "diverse"
+      ],
+      "prefix": 5,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 7,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        42,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        6
+      ],
+      "promises_lost": 4,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        42,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 38,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        42,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 3,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        2,
+        6
+      ],
+      "promises_lost": 21,
+      "bits_before": 2,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        43,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 4,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promises_lost": 2,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        44,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        4,
+        6
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        44,
+        "weak"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        4,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 1,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        44,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        4,
+        6
+      ],
+      "promises_lost": 11,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        0,
+        44,
+        "diverse"
+      ],
+      "prefix": 6,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        4,
+        6
+      ],
+      "eligible_after": [
+        6
+      ],
+      "promises_lost": 7,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        45,
+        "diverse"
+      ],
+      "prefix": 2,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 14,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        1,
+        45,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 2,
+      "k_after": 1,
+      "common_before": 1,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 12,
+      "bits_before": 1,
+      "bits_after": 0
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        46,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 5,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "eligible_after": [
+        0,
+        3,
+        6,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 3,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        46,
+        "weak"
+      ],
+      "prefix": 4,
+      "k_before": 3,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        3,
+        6,
+        7
+      ],
+      "eligible_after": [
+        3,
+        6,
+        7
+      ],
+      "promises_lost": 1,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        2,
+        46,
+        "diverse"
+      ],
+      "prefix": 4,
+      "k_before": 4,
+      "k_after": 2,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        3,
+        6,
+        7
+      ],
+      "eligible_after": [
+        3,
+        6,
+        7
+      ],
+      "promises_lost": 13,
+      "bits_before": 2,
+      "bits_after": 1
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        47,
+        "weak"
+      ],
+      "prefix": 3,
+      "k_before": 4,
+      "k_after": 3,
+      "common_before": 2,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 3,
+      "bits_before": 2,
+      "bits_after": 2
+    },
+    {
+      "key": [
+        "confirmation",
+        3,
+        47,
+        "diverse"
+      ],
+      "prefix": 3,
+      "k_before": 6,
+      "k_after": 3,
+      "common_before": 3,
+      "eligible_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligible_after": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "promises_lost": 28,
+      "bits_before": 3,
+      "bits_after": 2
+    }
+  ]
+}
