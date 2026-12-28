@@ -1,0 +1,21 @@
+# Recherche B : qualification finale des instruments
+Direction scientifique : Ir Gilbert BEMWIZ. Branche recherche, campagne originale non engagée.
+
+## Patrimoine et méthode
+Sources historiques 6384197 (Dot) et 72f7333 (confrontation indépendante, DeepSeek et Meta AI via le rapport), 34cc10d (antériorités). Le socle A et M-SLAB reste distinct. Aucune revendication nouvelle. Les trois moteurs historiques réexécutés dans un environnement propre avec Python 3.12.16 et Node 24.24.0 : quatre résultats (incluant contrôle transversal) reproduits octet à octet. Le programme indépendant versionné reproduit les dix agrégats historiques des 4 096 graphes (noms de champs réorganisés par rapport à l'exécution initiale).
+
+## Résultats complémentaires
+| Instrument | Vérifications et verdict |
+|---|---|
+| B1 | Rail : 23 040 comparaisons d'oracles historiques, 76 800 transitions ; 22 400 préfixes supplémentaires. 2 316 ouvertures sous horizon renouvelé, 0 sous budget et horizon globaux inchangés ; pertes, égalités et ouvertures présentes. Qualifié analytiquement et numériquement en domaine fini. |
+| B2 | 7 968 contrôles de ressources historiques, 640 sensibilités, 80 politiques ; 3 840 comparaisons probabilistes supplémentaires et 12 cas de classification. Verrou, temporisation, matière, stock, restriction de politique, budget distincts. Cinq mutations détectées, un cas neutre démontre la différence abstraction/état. Qualifié mathématiquement, non physique. |
+| B3 | Historique 177 DP/exhaustif, 41 flux/coupe ; témoins 0→2→1, 64 configurations indépendantes à deux voies, coût minimum 2 dans le remplacement jouet. Restauration fonctionnelle et exacte confrontées aux oracles exhaustifs. Qualifié mathématiquement et numériquement. |
+| B4 | Historique 301 politiques/oracles, 40 certificats rejoués, 408 UNKNOWN, 781 prédictions et 272 abstentions ; 16 matrices binaires, 288 contrats observation/coût/timing et coupures de calcul. Cas où information utile et inutile. Qualifié mathématiquement et numériquement. |
+
+Extension indépendante sur tous les 4 096 graphes orientés à 4 états, horizons 0–3 : 65 536 comparaisons d'atteignabilité, 65 536 de restauration fonctionnelle et 65 536 de restauration exacte, 393 216 suppressions d'un arc (toutes sources, tous budgets), 73 728 vérifications de budget global. 1 536 ouvertures sous horizon renouvelé, 0 échec de l'inclusion sous budget global ; 4 576 cas restauration fonctionnelle possible, exacte impossible. Les fréquences sont celles de cette population mathématique, non de systèmes réels. 6 contre-contrôles conceptuels passent; ne pas les confondre avec mutations d'implémentation.
+Les contrats [B1/B2](B1-B2/CONTRAT-FINAL-B1-B2.md) et [B3/B4](CONTRAT-FINAL-B3-B4.md) présentent niveaux 1 à 4, observables, contrôles opposés, budgets, limites. Le témoin Meta qui restaurait la configuration est corrigé : 0→2→1 restaure la fonction et non 0. Les hypothèses trop fortes de DeepSeek (réversibilité ⇒ conservation d'options, observation partielle ⇒ échec, redondance ⇒ restauration universelle) sont réfutées par contrôles de contrat, pas par mesures matérielles.
+
+## Reproduction
+Depuis recherche-B : python3 consolidation/run_all.py (bibliothèque standard, contrôles graphes, rail et jouets). Ajouter --historical pour réexécuter les moteurs historiques avec Node >=20. Les fichiers bruts et [validation](RUN-ALL-RESULTAT.json) conservent preuves de reproduction. Aucune écriture des fichiers historiques.
+## Verdict
+Ces instruments permettent une recherche objective dans leurs domaines finis, parce qu'ils restituent les réussites, échecs, cas neutres et indéterminés, et ne sélectionnent pas les 4 096 graphes ou les matrices selon les résultats. Les hypothèses peuvent être fausses sans rendre les instruments inutilisables. Les distributions de qualification et les témoins ne sont pas la future campagne scientifique. Fixer graines, familles et budgets avant la campagne ; enregistrer toutes observations. L'absence de mesure de systèmes physiques interdit toute prétention d'universalité empirique. Protocoles papier prêts, pas de manipulation physique. Chen–Wei confirmé par titre/DOI et passages accessibles; texte intégral non qualifié. Aucune preuve de priorité mondiale, aucune campagne originale.

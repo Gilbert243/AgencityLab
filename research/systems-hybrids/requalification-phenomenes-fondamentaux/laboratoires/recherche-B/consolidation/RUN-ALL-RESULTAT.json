@@ -1,0 +1,22 @@
+{
+  "dot_historical": {
+    "byte_identical": true,
+    "semantic_equal": true
+  },
+  "graphs_extended": {
+    "byte_identical": true,
+    "semantic_equal": true
+  },
+  "independent": {
+    "byte_identical": true,
+    "semantic_equal": true
+  },
+  "modular_and_observation": {
+    "byte_identical": true,
+    "semantic_equal": true
+  },
+  "rail_extension": {
+    "byte_identical": true,
+    "semantic_equal": true
+  }
+}

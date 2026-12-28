@@ -1,0 +1,24 @@
+{
+  "causal": {
+    "contracts": 288,
+    "info_helpful": 12,
+    "info_not_needed": 126,
+    "observation_too_late": 18,
+    "oracle_agreement": 288,
+    "unaffordable": 12,
+    "unknown_budget": 288
+  },
+  "graph": {
+    "at_least_two_edges_but_no_function": 25,
+    "budget_feasible_0_1_2": [
+      false,
+      false,
+      true
+    ],
+    "component_preserved_function_lost": 3,
+    "configs": 64,
+    "flow_agreement": 64,
+    "replacement_cost_min": 2
+  },
+  "scope": "toy unit lanes and one irreversible choice, no physical extrapolation"
+}

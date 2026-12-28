@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "matrices": 16,
+    "naive_false_certificates": 5,
+    "observation_not_useful": 14,
+    "offline_no": 7,
+    "offline_yes_blind_no": 2,
+    "offline_yes_blind_yes": 7
+  },
+  "graph": {
+    "all_edge_removal": 393216,
+    "fresh_horizon_opens": 1536,
+    "function_not_exact": 4576,
+    "global_budget": 73728,
+    "graphs": 4096,
+    "reach_oracle": 65536,
+    "restoration_exact_oracle": 65536,
+    "restoration_function_oracle": 65536,
+    "same_function_fewer_states": 14720,
+    "same_function_more_states": 4736
+  },
+  "negative_controls": {
+    "all_edges_removal_allows_gains": true,
+    "fresh_equals_global": true,
+    "function_equals_exact": true,
+    "offline_implies_causal": true,
+    "partial_information_always_harms": true,
+    "state_count_equals_function_count": true
+  },
+  "population": "all directed 4-state graphs, horizons 0\u20133; all 16 binary two-world payoff matrices",
+  "scope": "exact finite model; no physical measurements or new scientific claims"
+}

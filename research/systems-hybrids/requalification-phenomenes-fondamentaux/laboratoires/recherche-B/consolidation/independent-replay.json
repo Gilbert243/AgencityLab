@@ -1,0 +1,52 @@
+{
+  "adverse_controls": {
+    "after_states": [
+      1,
+      2,
+      3
+    ],
+    "before_states": [
+      0,
+      1,
+      2
+    ],
+    "fully_reversible_can_change_finite_horizon_options": true,
+    "indistinguishable_worlds_can_admit_common_action": true
+  },
+  "contracts": "finite digraph, unit cost per transition; budgets 0 to 3",
+  "exhaustive": {
+    "both_can_reach_other_function": 3072,
+    "both_restorable": 2640,
+    "budget_monotonicity": 24576,
+    "edge_removal_monotonicity": 4095,
+    "graphs": 4096,
+    "neither_restorable": 640,
+    "one_restorable": 816,
+    "oracle_comparisons": 32768,
+    "same_present_different_future": 768,
+    "same_present_same_future": 3328
+  },
+  "limits": "abstract graphs, no material validation, not evidence of international originality",
+  "witnesses": {
+    "B1_B2": {
+      "future_sets_same_at_one_step": true,
+      "present_same": true,
+      "restorable_from_0": false,
+      "restorable_from_1_budget_1": false,
+      "restorable_from_1_budget_2": true
+    },
+    "B3": {
+      "functional_path": [
+        0,
+        2,
+        1
+      ],
+      "returns_to_original_state": false
+    },
+    "B4": {
+      "common_action_without_observation": false,
+      "every_world_individually_solvable": true,
+      "one_bit_state_identification_suffices": true
+    }
+  }
+}
