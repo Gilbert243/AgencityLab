@@ -1,0 +1,17 @@
+83aaa40e6824641343b1c6c6ebd55e39b9a6b08d
+     80 1unit
+     51 1unit_2
+      1 1unit_code.ipynb
+     55 2unit_00_11
+     47 2unit_11_00
+     70 2unit_2_00_11
+      1 2units_code.ipynb
+      1 README.md
+      1 Robot_3D.3dm
+     30 Rubber_bands
+     20 Rubber_bands_robot
+100644 blob 39f579f666515ff443d7049abcc3c4728d413d39	1unit/1unit_MB.is_tcyclic_Exports/1unit_MB_1.txt
+cba88ab76842fbc5143a42bd090b09dc8c7171f7c541564917537f376d48eae3  -
+Raw Data
+Time Displacement Force
+(s) (mm) (N)

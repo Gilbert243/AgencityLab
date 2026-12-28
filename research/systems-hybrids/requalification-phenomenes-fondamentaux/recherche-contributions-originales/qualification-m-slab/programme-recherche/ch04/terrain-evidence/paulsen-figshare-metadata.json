@@ -1,0 +1,45 @@
+{
+  "id": 28856705,
+  "title": "Dataset and code for rotor-based mechanical hysteron experiments and theory",
+  "doi": "10.6084/m9.figshare.28856705.v1",
+  "published_date": "2026-04-14T07:01:43Z",
+  "modified_date": "2026-04-14T07:01:46Z",
+  "version": 1,
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "files": [
+    {
+      "id": 59845505,
+      "name": "Source Data.xlsx",
+      "size": 39870,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59845505",
+      "supplied_md5": "4562a8718272ccb9eb3e8f07ec0af2eb",
+      "computed_md5": "4562a8718272ccb9eb3e8f07ec0af2eb",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 59845508,
+      "name": "Kinematic-model.nb",
+      "size": 59468,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59845508",
+      "supplied_md5": "63af201e2733a94e88c29959d77e01d3",
+      "computed_md5": "63af201e2733a94e88c29959d77e01d3",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 59845511,
+      "name": "t-graph-maker.ipynb",
+      "size": 10845,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59845511",
+      "supplied_md5": "01d41a8468f6591b44c7a2e1cc61ce57",
+      "computed_md5": "01d41a8468f6591b44c7a2e1cc61ce57",
+      "mimetype": "application/json"
+    }
+  ]
+}

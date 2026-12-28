@@ -1,0 +1,394 @@
+{
+  "id": 17081375,
+  "title": "Data_fig4",
+  "doi": "10.6084/m9.figshare.17081375.v1",
+  "version": 1,
+  "description": "This data set belongs to the paper \"Complex pathways and memory in \ncompressed corrugated sheets\" by H. Bense and M. van Hecke, published in\n \"Proceedings of the National Academy of Sciences of the United States \nof America\". For more information on the methodology and techniques we \nrefer to this article and the supplemental information belonging to the \narticle.",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "files": [
+    {
+      "id": 31584086,
+      "name": "Angle1.csv",
+      "size": 2582221,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584086",
+      "supplied_md5": "c0532323f2f7dcff6e09faf746703966",
+      "computed_md5": "c0532323f2f7dcff6e09faf746703966",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584089,
+      "name": "Angle2.csv",
+      "size": 2597127,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584089",
+      "supplied_md5": "e63ccf664bc7ca7e5976f62b3ab9f087",
+      "computed_md5": "e63ccf664bc7ca7e5976f62b3ab9f087",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584092,
+      "name": "Angle3.csv",
+      "size": 2428553,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584092",
+      "supplied_md5": "63c9d91b67f198d1c61a97840313e82e",
+      "computed_md5": "63c9d91b67f198d1c61a97840313e82e",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584095,
+      "name": "Angle4.csv",
+      "size": 958369,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584095",
+      "supplied_md5": "2d7c4838150f3c656447d5f17b02249c",
+      "computed_md5": "2d7c4838150f3c656447d5f17b02249c",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584098,
+      "name": "Angle5.csv",
+      "size": 1249742,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584098",
+      "supplied_md5": "84a2119afbac6237754e2524a4139195",
+      "computed_md5": "84a2119afbac6237754e2524a4139195",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584101,
+      "name": "Angle6.csv",
+      "size": 1447641,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584101",
+      "supplied_md5": "533b32e2cff20a6dfc1aadac3a79e020",
+      "computed_md5": "533b32e2cff20a6dfc1aadac3a79e020",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584104,
+      "name": "ANgle7.csv",
+      "size": 1558310,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584104",
+      "supplied_md5": "e0baba101621ed06f7bf917e335d7368",
+      "computed_md5": "e0baba101621ed06f7bf917e335d7368",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584107,
+      "name": "Angle8.csv",
+      "size": 1740595,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584107",
+      "supplied_md5": "bbcccbad0a46ed58769f3e52cd5372d6",
+      "computed_md5": "bbcccbad0a46ed58769f3e52cd5372d6",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584110,
+      "name": "Angle9.csv",
+      "size": 1729517,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584110",
+      "supplied_md5": "df17abfd25faaaf31c9d39f64ca5a864",
+      "computed_md5": "df17abfd25faaaf31c9d39f64ca5a864",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584113,
+      "name": "bAngle10.csv",
+      "size": 1365925,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584113",
+      "supplied_md5": "ab638a53c043594aa3f57e658d49a310",
+      "computed_md5": "ab638a53c043594aa3f57e658d49a310",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584116,
+      "name": "bAngle11.csv",
+      "size": 1453650,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584116",
+      "supplied_md5": "3ba77f17248fbb55f7418955720a5944",
+      "computed_md5": "3ba77f17248fbb55f7418955720a5944",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584119,
+      "name": "bAngle12.csv",
+      "size": 1423924,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584119",
+      "supplied_md5": "26f731adc0d273b2ded36cd317112d56",
+      "computed_md5": "26f731adc0d273b2ded36cd317112d56",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584122,
+      "name": "bAngle13.csv",
+      "size": 983888,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584122",
+      "supplied_md5": "61898b1c0aeadb7c3c5cacade197a940",
+      "computed_md5": "61898b1c0aeadb7c3c5cacade197a940",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584125,
+      "name": "bAngle14_1.csv",
+      "size": 825027,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584125",
+      "supplied_md5": "5a45393e6d47df7c5bd4d1038edccaa2",
+      "computed_md5": "5a45393e6d47df7c5bd4d1038edccaa2",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584128,
+      "name": "bAngle15.csv",
+      "size": 952565,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584128",
+      "supplied_md5": "e9b360ec4d18f1dc40189679c80140d4",
+      "computed_md5": "e9b360ec4d18f1dc40189679c80140d4",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584131,
+      "name": "bAngle16.csv",
+      "size": 966483,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584131",
+      "supplied_md5": "8b248d8a11891a57846c062c02d123f3",
+      "computed_md5": "8b248d8a11891a57846c062c02d123f3",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584134,
+      "name": "bAngle17.csv",
+      "size": 969954,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584134",
+      "supplied_md5": "6ea8eb05496a0e4ce0f2015fb80055b6",
+      "computed_md5": "6ea8eb05496a0e4ce0f2015fb80055b6",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584137,
+      "name": "bAngle18.csv",
+      "size": 931687,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584137",
+      "supplied_md5": "bd540c1c10e2d3574c26ef5c76fc4e17",
+      "computed_md5": "bd540c1c10e2d3574c26ef5c76fc4e17",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584140,
+      "name": "bAngle19.csv",
+      "size": 913131,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584140",
+      "supplied_md5": "3ca2cf36e9a7f08f39f49c4e5293e842",
+      "computed_md5": "3ca2cf36e9a7f08f39f49c4e5293e842",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584143,
+      "name": "bAngle20.csv",
+      "size": 913127,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584143",
+      "supplied_md5": "60b0699273cc8af5199a0b34b5a68017",
+      "computed_md5": "60b0699273cc8af5199a0b34b5a68017",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584146,
+      "name": "bAngle21.csv",
+      "size": 920086,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584146",
+      "supplied_md5": "b6bf56143a95ec801db87b57b9976ecc",
+      "computed_md5": "b6bf56143a95ec801db87b57b9976ecc",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584149,
+      "name": "bAngle22.csv",
+      "size": 942069,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584149",
+      "supplied_md5": "b18c22ecb5b4ce3bc9a7aae95c310537",
+      "computed_md5": "b18c22ecb5b4ce3bc9a7aae95c310537",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584152,
+      "name": "bAngle23.csv",
+      "size": 939806,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584152",
+      "supplied_md5": "e41ed05842e32c180fec9e08b438a2dc",
+      "computed_md5": "e41ed05842e32c180fec9e08b438a2dc",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584155,
+      "name": "bAngle24.csv",
+      "size": 873686,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584155",
+      "supplied_md5": "72cae841b92b9206a09b8697d27b471f",
+      "computed_md5": "72cae841b92b9206a09b8697d27b471f",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584158,
+      "name": "bAngle25.csv",
+      "size": 877162,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584158",
+      "supplied_md5": "13a6f5723af60614e04c8fda63ec8502",
+      "computed_md5": "13a6f5723af60614e04c8fda63ec8502",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584161,
+      "name": "bAngle26.csv",
+      "size": 925702,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584161",
+      "supplied_md5": "63ba89aaafccc20eb315cdebafa241a7",
+      "computed_md5": "63ba89aaafccc20eb315cdebafa241a7",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584164,
+      "name": "bAngle27.csv",
+      "size": 842368,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584164",
+      "supplied_md5": "9bab9e279986d1fd74d24678a59072fc",
+      "computed_md5": "9bab9e279986d1fd74d24678a59072fc",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584167,
+      "name": "bAngle28.csv",
+      "size": 897831,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584167",
+      "supplied_md5": "6e0f18cf1c141aefc42580588cd71d50",
+      "computed_md5": "6e0f18cf1c141aefc42580588cd71d50",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584170,
+      "name": "bAngle29.csv",
+      "size": 849326,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584170",
+      "supplied_md5": "b34ab9f0e854f0853056b23d328071b8",
+      "computed_md5": "b34ab9f0e854f0853056b23d328071b8",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584173,
+      "name": "bAngle30.csv",
+      "size": 918926,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584173",
+      "supplied_md5": "022b371c334de9bf3ebf1d765874a6e8",
+      "computed_md5": "022b371c334de9bf3ebf1d765874a6e8",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584176,
+      "name": "bAngle31.csv",
+      "size": 331369,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584176",
+      "supplied_md5": "a92c4f96a7d20e69beabc217828cbbad",
+      "computed_md5": "a92c4f96a7d20e69beabc217828cbbad",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584179,
+      "name": "bAngle32.csv",
+      "size": 331439,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584179",
+      "supplied_md5": "d80d6bd6f38e3db78cc41cac9db733b8",
+      "computed_md5": "d80d6bd6f38e3db78cc41cac9db733b8",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584182,
+      "name": "bAngle33.csv",
+      "size": 331513,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584182",
+      "supplied_md5": "755289392a1d31ddabb9e18622781fe4",
+      "computed_md5": "755289392a1d31ddabb9e18622781fe4",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584185,
+      "name": "bAngle34.csv",
+      "size": 366238,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584185",
+      "supplied_md5": "93711cf01cec6ca1ad860e3d56b21898",
+      "computed_md5": "93711cf01cec6ca1ad860e3d56b21898",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584188,
+      "name": "bAngle35.csv",
+      "size": 383582,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584188",
+      "supplied_md5": "c12040cd255b9ddb43b66781e6911dc6",
+      "computed_md5": "c12040cd255b9ddb43b66781e6911dc6",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584191,
+      "name": "ReadMe.txt",
+      "size": 105,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584191",
+      "supplied_md5": "0c67c09112da1b3c066fb0e814137d19",
+      "computed_md5": "0c67c09112da1b3c066fb0e814137d19",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584194,
+      "name": "Fig3b.py",
+      "size": 10330,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584194",
+      "supplied_md5": "c14749d02659367f680378e9c860a5b9",
+      "computed_md5": "c14749d02659367f680378e9c860a5b9",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31584197,
+      "name": "SampleC_GetThreshold.py",
+      "size": 20495,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31584197",
+      "supplied_md5": "6954591f7d456928833bd41cac41a9bb",
+      "computed_md5": "6954591f7d456928833bd41cac41a9bb",
+      "mimetype": "text/x-python"
+    }
+  ]
+}

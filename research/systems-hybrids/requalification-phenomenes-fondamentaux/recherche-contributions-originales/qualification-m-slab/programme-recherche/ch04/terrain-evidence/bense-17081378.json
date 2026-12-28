@@ -1,0 +1,44 @@
+{
+  "id": 17081378,
+  "title": "Data_fig5",
+  "doi": "10.6084/m9.figshare.17081378.v1",
+  "version": 1,
+  "description": "This data set belongs to the paper \"Complex pathways and memory in \ncompressed corrugated sheets\" by H. Bense and M. van Hecke, published in\n \"Proceedings of the National Academy of Sciences of the United States \nof America\". For more information on the methodology and techniques we \nrefer to this article and the supplemental information belonging to the \narticle.",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "files": [
+    {
+      "id": 31582829,
+      "name": "Accumulator.csv",
+      "size": 1100148,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31582829",
+      "supplied_md5": "fe4e22635d67ca9a9d20002b6870434b",
+      "computed_md5": "fe4e22635d67ca9a9d20002b6870434b",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31582832,
+      "name": "RPM.csv",
+      "size": 905278,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31582832",
+      "supplied_md5": "c3fd3e4ede58ba9719ff12039c61b0c2",
+      "computed_md5": "c3fd3e4ede58ba9719ff12039c61b0c2",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 31582835,
+      "name": "Fig5ac.py",
+      "size": 5499,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/31582835",
+      "supplied_md5": "fbfa8c9e10360a60f16fd93930d35545",
+      "computed_md5": "fbfa8c9e10360a60f16fd93930d35545",
+      "mimetype": "text/x-python"
+    }
+  ]
+}

@@ -10,3 +10,7 @@ Ce premier état indexe les analyses effectives plutôt que recopier leurs bibli
 | F | ordre des tâches, non-commutativité; intersections statiques commutent | générique connu; ne pas confondre ordre subi et choisi |
 | G | contrôle dual, performativité, complément constant, état augmenté | maturation prioritaire effectuée; vérifier dépendances endogènes avant transformation; ne pas déduire de M-SLAB dont suffixe est externe |
 Références, mécanismes, niveaux d'accès et objections : [C1](ch01/REAPPROPRIATION-SCIENTIFIQUE.md), [C2 computation](ch02/computation.md), [C2 ingénierie/nature](ch02/ingenierie-nature.md). Aucune priorité internationale revendiquée. [C3 maturation et contre-épreuves](ch03/MATURATION.md) ; E ne subsiste que comme fenêtre d’information sûre couplée conditionnellement à G. C4 en cours.
+
+C4 : G et E génériques déclassés ; E conservée comme contrôle. Le résidu G conditionnel est une question spécialisée de détermination prospective économique sous reconfiguration partiellement connue. Les comparateurs TSS, minimisation du superviseur, jeux à observation partielle, sélection de capteurs/mémoire et diagnostic actif sont essentiels. [Sélection et critères d'abandon](ch04/SELECTION.md).
+
+Qualification terrain : comparateur TSS corrigé 2023 obligatoire; domaines logiques/physiques candidats mais données insuffisantes sous contrat constant. Décision finale de cycle : C5–C8 suspendus conditionnellement; [critères](ch04/QUALIFICATION-TERRAIN.md).

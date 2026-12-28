@@ -1,0 +1,58 @@
+[
+  {
+    "id": 17082362,
+    "title": "Raw pictures SampleA",
+    "doi": "10.6084/m9.figshare.17082362.v1",
+    "published_date": "2021-11-25T16:55:18Z",
+    "url_public_html": "https://figshare.com/articles/dataset/Raw_pictures_SampleA/17082362",
+    "url_public_api": "https://api.figshare.com/v2/articles/17082362"
+  },
+  {
+    "id": 17081831,
+    "title": "SI Movies",
+    "doi": "10.6084/m9.figshare.17081831.v1",
+    "published_date": "2021-11-25T13:28:54Z",
+    "url_public_html": "https://figshare.com/articles/dataset/SI_Movies/17081831",
+    "url_public_api": "https://api.figshare.com/v2/articles/17081831"
+  },
+  {
+    "id": 17081381,
+    "title": "Data_fig6",
+    "doi": "10.6084/m9.figshare.17081381.v1",
+    "published_date": "2021-11-25T13:19:13Z",
+    "url_public_html": "https://figshare.com/articles/dataset/Data_fig6/17081381",
+    "url_public_api": "https://api.figshare.com/v2/articles/17081381"
+  },
+  {
+    "id": 17081378,
+    "title": "Data_fig5",
+    "doi": "10.6084/m9.figshare.17081378.v1",
+    "published_date": "2021-11-25T13:18:20Z",
+    "url_public_html": "https://figshare.com/articles/dataset/Data_fig5/17081378",
+    "url_public_api": "https://api.figshare.com/v2/articles/17081378"
+  },
+  {
+    "id": 17081375,
+    "title": "Data_fig4",
+    "doi": "10.6084/m9.figshare.17081375.v1",
+    "published_date": "2021-11-25T13:17:27Z",
+    "url_public_html": "https://figshare.com/articles/dataset/Data_fig4/17081375",
+    "url_public_api": "https://api.figshare.com/v2/articles/17081375"
+  },
+  {
+    "id": 17081363,
+    "title": "Data_Fig1",
+    "doi": "10.6084/m9.figshare.17081363.v1",
+    "published_date": "2021-11-25T13:15:54Z",
+    "url_public_html": "https://figshare.com/articles/dataset/Data_Fig1/17081363",
+    "url_public_api": "https://api.figshare.com/v2/articles/17081363"
+  },
+  {
+    "id": 17081360,
+    "title": "Data_ Fig2",
+    "doi": "10.6084/m9.figshare.17081360.v1",
+    "published_date": "2021-11-25T13:13:45Z",
+    "url_public_html": "https://figshare.com/articles/dataset/Data_Fig2/17081360",
+    "url_public_api": "https://api.figshare.com/v2/articles/17081360"
+  }
+]
