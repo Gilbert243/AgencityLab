@@ -119,8 +119,23 @@ def census():
     assert counts["both_restorable"]>0 and counts["one_restorable"]>0 and counts["neither_restorable"]>0
     return counts
 
+def adverse_controls():
+    # A reversible system can lose one-step options even without consumption:
+    # 0 <-> 1 <-> 2 <-> 3, start at 1 versus 2, budget 1.
+    line=((1,), (0,2), (1,3), (2,))
+    before=bfs(line,1,1)
+    after=bfs(line,2,1)
+    assert before=={0,1,2} and after=={1,2,3}
+    # Partial observation need not hurt if the same action works in all worlds.
+    compatible={"world0":{"L":2,"R":3},"world1":{"L":2,"R":3}}
+    common=any(all(compatible[w][a]==2 for w in compatible) for a in ("L","R"))
+    assert common
+    return {"fully_reversible_can_change_finite_horizon_options":True,
+            "before_states":sorted(before),"after_states":sorted(after),
+            "indistinguishable_worlds_can_admit_common_action":common}
+
 if __name__=="__main__":
     print(json.dumps({"contracts":"finite digraph, unit cost per transition; budgets 0 to 3",
-       "witnesses":witnesses(),"exhaustive":census(),
+       "witnesses":witnesses(),"exhaustive":census(),"adverse_controls":adverse_controls(),
        "limits":"abstract graphs, no material validation, not evidence of international originality"},
        ensure_ascii=False,sort_keys=True,indent=2))
