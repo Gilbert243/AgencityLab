@@ -1,0 +1,143 @@
+{
+  "source": "Li et al. 2025 DOI 10.1038/s41467-025-57968-3 Table 2",
+  "kind": "arithmetic audit of published values; not raw measurements or rerun",
+  "mean_SOH_MPE": {
+    "5 coupled": 0.6233,
+    "SEI": 0.6133,
+    "SEI+dry": 0.6833
+  },
+  "sum_weighted_MPE": {
+    "5 coupled": 34.45,
+    "SEI": 94.15,
+    "SEI+dry": 45.14
+  },
+  "winners": {
+    "10": {
+      "SOH": [
+        0.42,
+        "5 coupled"
+      ],
+      "Res": [
+        4.41,
+        "SEI"
+      ],
+      "LLI": [
+        25.1,
+        "5 coupled"
+      ],
+      "LAM_NE": [
+        37.64,
+        "5 coupled"
+      ],
+      "LAM_PE": [
+        27.02,
+        "5 coupled"
+      ],
+      "total": [
+        11.99,
+        "5 coupled"
+      ]
+    },
+    "25": {
+      "SOH": [
+        0.15,
+        "SEI"
+      ],
+      "Res": [
+        4.05,
+        "SEI+dry"
+      ],
+      "LLI": [
+        22.75,
+        "5 coupled"
+      ],
+      "LAM_NE": [
+        20.58,
+        "5 coupled"
+      ],
+      "LAM_PE": [
+        30.94,
+        "5 coupled"
+      ],
+      "total": [
+        10.41,
+        "5 coupled"
+      ]
+    },
+    "40": {
+      "SOH": [
+        0.57,
+        "5 coupled"
+      ],
+      "Res": [
+        3.68,
+        "5 coupled"
+      ],
+      "LLI": [
+        31.58,
+        "5 coupled"
+      ],
+      "LAM_NE": [
+        34.18,
+        "5 coupled"
+      ],
+      "LAM_PE": [
+        24.45,
+        "SEI+dry"
+      ],
+      "total": [
+        12.05,
+        "5 coupled"
+      ]
+    }
+  },
+  "DM_five_vs_two": [
+    {
+      "temperature_C": 10,
+      "observable": "LLI",
+      "delta_percentage_points": -11.15
+    },
+    {
+      "temperature_C": 10,
+      "observable": "LAM_NE",
+      "delta_percentage_points": -15.93
+    },
+    {
+      "temperature_C": 10,
+      "observable": "LAM_PE",
+      "delta_percentage_points": -8.86
+    },
+    {
+      "temperature_C": 25,
+      "observable": "LLI",
+      "delta_percentage_points": -11.09
+    },
+    {
+      "temperature_C": 25,
+      "observable": "LAM_NE",
+      "delta_percentage_points": -17.59
+    },
+    {
+      "temperature_C": 25,
+      "observable": "LAM_PE",
+      "delta_percentage_points": -1.95
+    },
+    {
+      "temperature_C": 40,
+      "observable": "LLI",
+      "delta_percentage_points": -5.98
+    },
+    {
+      "temperature_C": 40,
+      "observable": "LAM_NE",
+      "delta_percentage_points": -10.18
+    },
+    {
+      "temperature_C": 40,
+      "observable": "LAM_PE",
+      "delta_percentage_points": 0.19
+    }
+  ],
+  "number_DM_improved": 8,
+  "SOH_max": 0.88
+}
