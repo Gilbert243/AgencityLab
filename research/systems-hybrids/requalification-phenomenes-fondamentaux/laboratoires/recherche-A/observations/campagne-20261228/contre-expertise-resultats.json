@@ -1,0 +1,48 @@
+{
+  "manifest": 9,
+  "A1_joint": 1260,
+  "A1_grid": 1260,
+  "A1_refine_joint": 500,
+  "A1_refine_grid": 2000,
+  "A3_paths": 3916,
+  "A3_gap": 63,
+  "A3_split": {
+    "exploration": [
+      1446,
+      253,
+      20
+    ],
+    "confirmation": [
+      2470,
+      538,
+      43
+    ]
+  },
+  "A4_aggregation": {
+    "exploration": {
+      "n": 320,
+      "static": 155,
+      "offline": 45,
+      "base": 26,
+      "history": 26,
+      "material": 45,
+      "both": 45,
+      "feedback": 39,
+      "feedback_not_both": 0
+    },
+    "confirmation": {
+      "n": 160,
+      "static": 60,
+      "offline": 23,
+      "base": 12,
+      "history": 12,
+      "material": 21,
+      "both": 21,
+      "feedback": 18,
+      "feedback_not_both": 2
+    }
+  },
+  "A2_static": 1134,
+  "A2_dynamic": 2268,
+  "A2_diagnose": 60
+}
