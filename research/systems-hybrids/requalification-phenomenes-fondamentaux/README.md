@@ -139,3 +139,7 @@ Les 65 fiches, la diversification de huit fiches, le registre des éliminations,
 ## Suite d'orientation — cartographie des portes d'entrée
 
 Le mandat suivant a distingué la sélection des véritables problèmes scientifiques de la recherche immédiate de solutions. Voir [Cartographie des portes d'entrée scientifiques](CARTOGRAPHIE-PORTES-ENTREE-SCIENTIFIQUES.md) : 13 orientations argumentées, affectation des 73 fiches sans doublon, 18 groupes préservés, enjeux et degrés de qualification. Aucune investigation de résolution, nouveau théorème, modification du formalisme de l'agencité ou nouveau programme engagé. Les décisions historiques de cette campagne restent intactes.
+
+
+## Qualification internationale des quatre portes (28 décembre 2026)
+[Rapport consolidé](qualification-internationale/00-RAPPORT-CONSOLIDE.md). Quatre investigations documentaires et contre-expertise. I et II prioritaires sous contrat resserré, III conditionnelle, IV satellite ; aucune contribution originale ni nouveau programme de résolution revendiqués. Les anciennes décisions, données, preuves et travaux restent intacts.
