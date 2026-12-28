@@ -1,0 +1,56 @@
+[
+  {
+    "id": "A1",
+    "lab": "A1",
+    "body": "const rand=(seed)=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed};\nconst rows=[]; for(const [split,seed,N] of [['exploration',7831,60],['confirmation',43519,45]]){const r=rand(seed);for(let j=0;j<N;j++){const L=2+r()%7;const orientations=[[1,0],[0,1],[1,1],[1,-1],[2,1],[1,2]];const ts=Array.from({length:3},()=>{const [x,y]=orientations[r()%6];const lo=L*Math.min(0,y),hi=L*(x+Math.max(0,y));return [x,y,lo+r()%(hi-lo+1)]}); for(const scale of [1,2,4])for(const tol of [0,1,2,4]){const tasks=ts.map(([x,y,c])=>[x,y,scale*c+1-tol,scale*c+1+tol,scale]);const dom=box(0,L,0,L),st=status(dom,tasks),dis=discreteO0(dom,tasks,L);const singles=st.individually;rows.push({split,j,L,ts,scale,tol,singles,pairwise:st.pairwise,joint:st.joint,grid:dis.jointCount,witness:st.witness?.map(q=>q.map(String))??null})}}}return {rows,cnt};",
+    "expected_fingerprint": "a1941787"
+  },
+  {
+    "id": "A1-refine",
+    "lab": "A1",
+    "body": "const r=(seed)=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed>>>8};const rows=[];for(const [split,seed,N] of [['exploration',19241,60],['confirmation',820331,40]]){const z=r(seed);for(let j=0;j<N;j++){const L=2+z()%5;const orientations=[[1,0],[0,1],[1,1],[1,-1],[2,1],[1,2]];const ts=Array.from({length:3},()=>{const [a,c]=orientations[z()%6];const lo=4*L*Math.min(0,c),hi=4*L*(a+Math.max(0,c));return [a,c,lo+z()%(hi-lo+1)]}); for(const tol of [0,1,2,3,4]){const domain=box(0,L,0,L),tasks=ts.map(([a,c,z])=>[a,c,z-tol,z+tol,4]);const witness=O0(domain,tasks);const refs=[];for(const n of [1,2,4,8]){let ds=box(0,L*n,0,L*n),tt=ts.map(([a,c,z])=>[a,c,n*(z-tol),n*(z+tol),4]);refs.push(discreteO0(ds,tt,L*n).jointCount)}for(let i=1;i<4;i++)if(refs[i]<refs[i-1])throw Error('nested grid');if(refs[3]>0&&!witness)throw Error('continuous'); rows.push({split,j,L,ts,tol,joint:!!witness,refs})}}}return {rows,cnt};",
+    "expected_fingerprint": "fd517f9e"
+  },
+  {
+    "id": "A2",
+    "lab": "A2",
+    "body": "const rand=(seed)=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed>>>8};\nconst rows=[]; for(const [split,seed,N] of [['exploration',8137,36],['confirmation',93511,27]]){const rand2=rand(seed);for(let j=0;j<N;j++){const start=[rand2()%4,rand2()%4],coef=[[1,0],[1,1],[1,-1],[2,1]][rand2()%4],z=coef[0]*start[0]+coef[1]*start[1];const target=rand2()%7;const policy=['free','up','latch'][rand2()%3];const cost=[1,1+rand2()%2];for(const tol of [0,1,2])for(const horizon of [2,4,6])for(const resource of [2,6]){const c=cfg(split+'-'+j,{hi:[3,3],start:{q:start,r:[2,2],e:resource,l:[0,0]},cost,policy:['free',policy],horizon,old:[linear(coef,z-tol,z+tol)],new:[linear([1,1],target)]});const static_=O0(c).witnesses.length;const p=search(c,true),t=search(c,false);if(p.feasible&&!t.feasible)throw Error('nest');const x={split,j,start,coef,z,target,policy,cost,tol,horizon,resource,static:static_,terminal:t.feasible,continuous:p.feasible,minT:t.minSteps,minC:p.minSteps,statesT:t.uniqueStates,statesC:p.uniqueStates};if(j%9===0&&horizon===4&&resource===6){for(const [flag,s] of [[true,p],[false,t]]){const q=exhaustive(c,flag);if(s.feasible!==q.feasible||s.minSteps!==q.minSteps)throw Error('oracle');}x.checked=true}rows.push(x)}}}return rows;",
+    "expected_fingerprint": "6b8e4d8"
+  },
+  {
+    "id": "A2-diagnose",
+    "lab": "A2",
+    "body": "const rows=[];for(const k of [1,2,3,4])for(const tol of [0,1,2,3,4])for(const budget of [3,4,5]){const c=cfg('scaled-band',{old:[linear([k,-k],-tol,tol)],new:[linear([1,1],4)],start:{q:[0,0],r:[2,2],e:budget,l:[0,0]},horizon:4});const o=O0(c),p=search(c,true),t=search(c,false),q=exhaustive(c,true);if(p.feasible!==q.feasible||p.minSteps!==q.minSteps)throw Error('oracle');if(p.feasible!==(tol>=k&&budget>=4))throw Error('scaled condition');rows.push({c,static:o.witnesses,terminal:t.feasible,continuous:p.feasible,trail:p.trail})}return rows;",
+    "expected_fingerprint": "c7f02219"
+  },
+  {
+    "id": "A3",
+    "lab": "A3",
+    "body": "const rng=(seed)=>n=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return (seed>>>0)%n};const rows=[];const modes=['gradient','threshold','anchor','projection','joint','localVoltage']; for(const [split,seed,N] of [['exploration',83051,36],['confirmation',138449,27]]){const r=rng(seed);for(let j=0;j<N;j++){const K=3+r(7),f=1+r(6),start=[1+r(K),1+r(K)],B=[1+r(19),20],fixed=[-1,-1,0,1][r(4)],upOnly=!!r(2);for(const tolA of [[0,1],[1,50],[1,10]]){const c={id:split+'-'+j,K,f,start,A:frac(start,f,0),B,tolA,tolB:[1,30],fixed,upOnly};const o=oracle(c);if(j%6===0){for(const [cont,z] of [[false,o.O1terminal],[true,o.O1continuous]]){const v=closure(c,cont);if(v.count!==z.count||v.minWrites!==z.minWrites)throw Error('closure')}}for(const limit of [2,8,20]){const m=modes.map(mode=>policy(c,mode,{tau:.008,lambda:.006,limit}));rows.push({split,j,c,limit,need:!satB(c,start),static:o.O0,term:o.O1terminal.minWrites,cont:o.O1continuous.minWrites,results:m})}}}}return rows;",
+    "expected_fingerprint": "977ef017"
+  },
+  {
+    "id": "A3-diagnose",
+    "lab": "A3",
+    "body": "const rows=[];for(const [split,Ks] of [['exploration',[3,4,5]],['confirmation',[6,7]]])for(const K of Ks)for(const f of [1,2,3,4])for(let x=1;x<=K;x++)for(let y=1;y<=K;y++)for(let numerator=1;numerator<=8;numerator++){const c={id:split+'-'+K+'-'+f+'-'+x+'-'+y+'-'+numerator,K,f,start:[x,y],A:frac([x,y],f,0),B:[numerator,10],tolA:[1,10],tolB:[1,30],fixed:-1,upOnly:true};if(satB(c,c.start))continue;const o=bfs(c,true);const modes=['gradient','projection','joint'];const results=modes.map(mode=>policy(c,mode,{limit:16}));const gap=o.minWrites!==null&&!results.some(z=>z.joint);rows.push({split,K,f,x,y,numerator,reachable:o.minWrites,greedy:results.map(z=>[z.joint,z.B,z.Acontinuous,z.writes]),gap,...(gap?{path:o.path,paths:results.map(z=>z.states)}:{})})}return rows;",
+    "expected_fingerprint": "cb2b9ec9"
+  },
+  {
+    "id": "A4",
+    "lab": "A4",
+    "body": "const rows=[];for(const [split,seed,N] of [['exploration',123671,36],['confirmation',891201,24]]){const r=rng(seed);for(let j=0;j<N;j++){const modelSeed=1+r(2000000000),model=generate(modelSeed,2,3,4,2),ww=worlds(model);for(const budget of [2,4,6])for(const steps of [2,3]){const q={};for(const historyBits of [0,1])for(const materialReads of [0,1])for(const sensorBits of [1,2]){if(!materialReads&&sensorBits===2)continue;const settings=config({steps,abstractBudget:budget,historyBits,materialReads,sensorBits,historyReads:0,continuous:true});const groups=partition(ww,w=>w.h%(2**historyBits));let ok=true,visits=0,edges=0,success=0;const details=[];for(const group of groups){const d=causalPolicy(model,settings,group),ch=chanceOracle(model,settings,group);ok&&=d.ok;visits+=d.visits;edges+=d.edges;success+=ch.numerator;const v=d.ok?verifyPolicy(model,settings,group,d.policy):null;if(d.ok&&!v)throw Error('policy');if(j%6===0&&budget===4){let t=traceOracle(model,settings,group);if(t.ok!==d.ok)throw Error('trace')}details.push({ids:group.map(w=>w.id),policy:d.policy,costs:v,chance:[ch.numerator,ch.denominator]})}q[[historyBits,materialReads,sensorBits].join('')]={ok,visits,edges,success,details}}rows.push({split,j,modelSeed,budget,steps,model,q})}}}return rows;",
+    "expected_fingerprint": "a5c46e2c"
+  },
+  {
+    "id": "A4-strat",
+    "lab": "A4",
+    "body": "const rows=[];for(const [split,seed,N] of [['exploration',83115,320],['confirmation',499712,160]]){const r=rng(seed);for(let j=0;j<N;j++){const modelSeed=1+r(2000000000),m=generate(modelSeed,2,2,4,3),ww=worlds(m),settings=config({steps:3,abstractBudget:6,continuous:true});const single=ww.map(w=>causalPolicy(m,settings,[w]).ok),staticWorld=ww.map(w=>m.old[w.h].some((x,q)=>x&&m.goal[w.p][q]));const q={};for(const [key,bits,read,obs] of [['base',0,0,false],['history',1,0,false],['material',0,1,false],['both',1,1,false],['feedback',0,0,true]]){const st={...settings,historyBits:bits,materialReads:read,visibleQ:obs},gs=partition(ww,w=>w.h%(2**bits));let ok=true,visits=0,success=0;for(const g of gs){const v=causalPolicy(m,st,g);ok&&=v.ok;visits+=v.visits;const ch=chanceOracle(m,st,g);success+=ch.numerator;if(v.ok&&!verifyPolicy(m,st,g,v.policy))throw Error('replay');if(j%32===0&&traceOracle(m,st,g).ok!==v.ok)throw Error('trace')}q[key]={ok,visits,success}} rows.push({split,j,modelSeed,single,staticWorld,q})}}return rows;",
+    "expected_fingerprint": "53d062d3"
+  },
+  {
+    "id": "A4-diagnose",
+    "lab": "A4",
+    "body": "const rs=[1998417799,1772082438];const rows=[];for(const seed of rs){const m=generate(seed,2,2,4,3),ww=worlds(m);for(const steps of [3,4,5])for(const abstractBudget of [4,6,8])for(const visibleQ of [false,true])for(const materialReads of [0,1]){const st=config({steps,abstractBudget,visibleQ,materialReads,historyBits:1});const gs=partition(ww,w=>w.h);const vs=gs.map(g=>causalPolicy(m,st,g));rows.push({seed,steps,abstractBudget,visibleQ,materialReads,ok:vs.every(v=>v.ok),costs:vs.map((v,i)=>v.ok?verifyPolicy(m,st,gs[i],v.policy):null)})}} return rows;",
+    "expected_fingerprint": "7bb2b913"
+  }
+]

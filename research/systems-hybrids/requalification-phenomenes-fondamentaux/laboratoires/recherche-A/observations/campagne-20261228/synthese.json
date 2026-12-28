@@ -1,0 +1,1009 @@
+{
+  "A1": {
+    "exploration/1/0": {
+      "n": 60,
+      "continuous": 4,
+      "grid": 3,
+      "pairOnly": 2
+    },
+    "exploration/1/1": {
+      "n": 60,
+      "continuous": 24,
+      "grid": 24,
+      "pairOnly": 0
+    },
+    "exploration/1/2": {
+      "n": 60,
+      "continuous": 37,
+      "grid": 37,
+      "pairOnly": 0
+    },
+    "exploration/1/4": {
+      "n": 60,
+      "continuous": 56,
+      "grid": 56,
+      "pairOnly": 0
+    },
+    "exploration/2/0": {
+      "n": 60,
+      "continuous": 3,
+      "grid": 0,
+      "pairOnly": 1
+    },
+    "exploration/2/1": {
+      "n": 60,
+      "continuous": 11,
+      "grid": 11,
+      "pairOnly": 3
+    },
+    "exploration/2/2": {
+      "n": 60,
+      "continuous": 24,
+      "grid": 11,
+      "pairOnly": 0
+    },
+    "exploration/2/4": {
+      "n": 60,
+      "continuous": 37,
+      "grid": 30,
+      "pairOnly": 0
+    },
+    "exploration/4/0": {
+      "n": 60,
+      "continuous": 2,
+      "grid": 0,
+      "pairOnly": 1
+    },
+    "exploration/4/1": {
+      "n": 60,
+      "continuous": 4,
+      "grid": 2,
+      "pairOnly": 3
+    },
+    "exploration/4/2": {
+      "n": 60,
+      "continuous": 11,
+      "grid": 2,
+      "pairOnly": 3
+    },
+    "exploration/4/4": {
+      "n": 60,
+      "continuous": 22,
+      "grid": 11,
+      "pairOnly": 0
+    },
+    "confirmation/1/0": {
+      "n": 45,
+      "continuous": 1,
+      "grid": 1,
+      "pairOnly": 1
+    },
+    "confirmation/1/1": {
+      "n": 45,
+      "continuous": 14,
+      "grid": 14,
+      "pairOnly": 1
+    },
+    "confirmation/1/2": {
+      "n": 45,
+      "continuous": 30,
+      "grid": 30,
+      "pairOnly": 0
+    },
+    "confirmation/1/4": {
+      "n": 45,
+      "continuous": 40,
+      "grid": 40,
+      "pairOnly": 0
+    },
+    "confirmation/2/0": {
+      "n": 45,
+      "continuous": 1,
+      "grid": 0,
+      "pairOnly": 0
+    },
+    "confirmation/2/1": {
+      "n": 45,
+      "continuous": 4,
+      "grid": 4,
+      "pairOnly": 1
+    },
+    "confirmation/2/2": {
+      "n": 45,
+      "continuous": 11,
+      "grid": 4,
+      "pairOnly": 2
+    },
+    "confirmation/2/4": {
+      "n": 45,
+      "continuous": 30,
+      "grid": 22,
+      "pairOnly": 0
+    },
+    "confirmation/4/0": {
+      "n": 45,
+      "continuous": 1,
+      "grid": 0,
+      "pairOnly": 0
+    },
+    "confirmation/4/1": {
+      "n": 45,
+      "continuous": 2,
+      "grid": 2,
+      "pairOnly": 1
+    },
+    "confirmation/4/2": {
+      "n": 45,
+      "continuous": 4,
+      "grid": 2,
+      "pairOnly": 1
+    },
+    "confirmation/4/4": {
+      "n": 45,
+      "continuous": 11,
+      "grid": 4,
+      "pairOnly": 2
+    }
+  },
+  "A1-refine": {
+    "exploration/0": {
+      "n": 60,
+      "continuous": 0,
+      "grid1": 0,
+      "grid2": 0,
+      "grid4": 0,
+      "grid8": 0
+    },
+    "exploration/1": {
+      "n": 60,
+      "continuous": 9,
+      "grid1": 2,
+      "grid2": 5,
+      "grid4": 9,
+      "grid8": 9
+    },
+    "exploration/2": {
+      "n": 60,
+      "continuous": 14,
+      "grid1": 7,
+      "grid2": 13,
+      "grid4": 14,
+      "grid8": 14
+    },
+    "exploration/3": {
+      "n": 60,
+      "continuous": 22,
+      "grid1": 12,
+      "grid2": 20,
+      "grid4": 22,
+      "grid8": 22
+    },
+    "exploration/4": {
+      "n": 60,
+      "continuous": 31,
+      "grid1": 21,
+      "grid2": 27,
+      "grid4": 30,
+      "grid8": 30
+    },
+    "confirmation/0": {
+      "n": 40,
+      "continuous": 2,
+      "grid1": 0,
+      "grid2": 0,
+      "grid4": 1,
+      "grid8": 1
+    },
+    "confirmation/1": {
+      "n": 40,
+      "continuous": 6,
+      "grid1": 0,
+      "grid2": 5,
+      "grid4": 6,
+      "grid8": 6
+    },
+    "confirmation/2": {
+      "n": 40,
+      "continuous": 11,
+      "grid1": 5,
+      "grid2": 8,
+      "grid4": 11,
+      "grid8": 11
+    },
+    "confirmation/3": {
+      "n": 40,
+      "continuous": 14,
+      "grid1": 10,
+      "grid2": 14,
+      "grid4": 14,
+      "grid8": 14
+    },
+    "confirmation/4": {
+      "n": 40,
+      "continuous": 16,
+      "grid1": 13,
+      "grid2": 15,
+      "grid4": 16,
+      "grid8": 16
+    }
+  },
+  "A2": {
+    "exploration/0": {
+      "n": 216,
+      "static": 84,
+      "terminal": 64,
+      "continuous": 54,
+      "independentControl": 4,
+      "gap": 10
+    },
+    "exploration/1": {
+      "n": 216,
+      "static": 126,
+      "terminal": 104,
+      "continuous": 104,
+      "independentControl": 4,
+      "gap": 0
+    },
+    "exploration/2": {
+      "n": 216,
+      "static": 156,
+      "terminal": 125,
+      "continuous": 125,
+      "independentControl": 4,
+      "gap": 0
+    },
+    "confirmation/0": {
+      "n": 162,
+      "static": 42,
+      "terminal": 36,
+      "continuous": 36,
+      "independentControl": 3,
+      "gap": 0
+    },
+    "confirmation/1": {
+      "n": 162,
+      "static": 84,
+      "terminal": 60,
+      "continuous": 60,
+      "independentControl": 3,
+      "gap": 0
+    },
+    "confirmation/2": {
+      "n": 162,
+      "static": 120,
+      "terminal": 82,
+      "continuous": 82,
+      "independentControl": 3,
+      "gap": 0
+    }
+  },
+  "A2-diagnose": {
+    "all": {
+      "n": 60,
+      "terminal": 40,
+      "continuous": 20
+    }
+  },
+  "A3": {
+    "exploration:0/1:2": {
+      "n": 36,
+      "need": 35,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "exploration:0/1:8": {
+      "n": 36,
+      "need": 35,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "exploration:0/1:20": {
+      "n": 36,
+      "need": 35,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "exploration:1/50:2": {
+      "n": 36,
+      "need": 35,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "exploration:1/50:8": {
+      "n": 36,
+      "need": 35,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "exploration:1/50:20": {
+      "n": 36,
+      "need": 35,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "exploration:1/10:2": {
+      "n": 36,
+      "need": 35,
+      "static": 11,
+      "term": 5,
+      "cont": 5,
+      "gradient": 5,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 5,
+      "joint": 5,
+      "voltage": 5,
+      "gradLocalDiff": 0
+    },
+    "exploration:1/10:8": {
+      "n": 36,
+      "need": 35,
+      "static": 11,
+      "term": 8,
+      "cont": 8,
+      "gradient": 7,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 7,
+      "joint": 7,
+      "voltage": 7,
+      "gradLocalDiff": 0
+    },
+    "exploration:1/10:20": {
+      "n": 36,
+      "need": 35,
+      "static": 11,
+      "term": 8,
+      "cont": 8,
+      "gradient": 7,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 7,
+      "joint": 7,
+      "voltage": 7,
+      "gradLocalDiff": 0
+    },
+    "confirmation:0/1:2": {
+      "n": 27,
+      "need": 25,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "confirmation:0/1:8": {
+      "n": 27,
+      "need": 25,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "confirmation:0/1:20": {
+      "n": 27,
+      "need": 25,
+      "static": 1,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "confirmation:1/50:2": {
+      "n": 27,
+      "need": 25,
+      "static": 2,
+      "term": 0,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "confirmation:1/50:8": {
+      "n": 27,
+      "need": 25,
+      "static": 2,
+      "term": 1,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "confirmation:1/50:20": {
+      "n": 27,
+      "need": 25,
+      "static": 2,
+      "term": 1,
+      "cont": 0,
+      "gradient": 0,
+      "threshold": 0,
+      "anchor": 0,
+      "projection": 0,
+      "joint": 0,
+      "voltage": 0,
+      "gradLocalDiff": 0
+    },
+    "confirmation:1/10:2": {
+      "n": 27,
+      "need": 25,
+      "static": 7,
+      "term": 4,
+      "cont": 4,
+      "gradient": 4,
+      "threshold": 0,
+      "anchor": 1,
+      "projection": 4,
+      "joint": 3,
+      "voltage": 4,
+      "gradLocalDiff": 0
+    },
+    "confirmation:1/10:8": {
+      "n": 27,
+      "need": 25,
+      "static": 7,
+      "term": 4,
+      "cont": 4,
+      "gradient": 4,
+      "threshold": 0,
+      "anchor": 1,
+      "projection": 4,
+      "joint": 3,
+      "voltage": 4,
+      "gradLocalDiff": 0
+    },
+    "confirmation:1/10:20": {
+      "n": 27,
+      "need": 25,
+      "static": 7,
+      "term": 4,
+      "cont": 4,
+      "gradient": 4,
+      "threshold": 0,
+      "anchor": 1,
+      "projection": 4,
+      "joint": 3,
+      "voltage": 4,
+      "gradLocalDiff": 0
+    }
+  },
+  "A3-diagnose": {
+    "exploration": {
+      "n": 1446,
+      "accessible": 253,
+      "allGreedyFail": 20,
+      "g": 227,
+      "p": 227,
+      "j": 153
+    },
+    "confirmation": {
+      "n": 2470,
+      "accessible": 538,
+      "allGreedyFail": 43,
+      "g": 467,
+      "p": 467,
+      "j": 309
+    }
+  },
+  "A4": {
+    "exploration/2/2": {
+      "n": 36,
+      "base": 1,
+      "history": 1,
+      "coarse": 1,
+      "fine": 1,
+      "coarseH": 1,
+      "fineH": 1,
+      "synergy": 0,
+      "partial": 23
+    },
+    "exploration/2/3": {
+      "n": 36,
+      "base": 1,
+      "history": 1,
+      "coarse": 1,
+      "fine": 1,
+      "coarseH": 1,
+      "fineH": 1,
+      "synergy": 0,
+      "partial": 23
+    },
+    "exploration/4/2": {
+      "n": 36,
+      "base": 1,
+      "history": 1,
+      "coarse": 1,
+      "fine": 1,
+      "coarseH": 1,
+      "fineH": 1,
+      "synergy": 0,
+      "partial": 26
+    },
+    "exploration/4/3": {
+      "n": 36,
+      "base": 1,
+      "history": 1,
+      "coarse": 1,
+      "fine": 1,
+      "coarseH": 1,
+      "fineH": 1,
+      "synergy": 0,
+      "partial": 26
+    },
+    "exploration/6/2": {
+      "n": 36,
+      "base": 1,
+      "history": 1,
+      "coarse": 1,
+      "fine": 1,
+      "coarseH": 1,
+      "fineH": 1,
+      "synergy": 0,
+      "partial": 26
+    },
+    "exploration/6/3": {
+      "n": 36,
+      "base": 1,
+      "history": 1,
+      "coarse": 1,
+      "fine": 1,
+      "coarseH": 1,
+      "fineH": 1,
+      "synergy": 0,
+      "partial": 26
+    },
+    "confirmation/2/2": {
+      "n": 24,
+      "base": 0,
+      "history": 0,
+      "coarse": 0,
+      "fine": 0,
+      "coarseH": 0,
+      "fineH": 0,
+      "synergy": 0,
+      "partial": 15
+    },
+    "confirmation/2/3": {
+      "n": 24,
+      "base": 0,
+      "history": 0,
+      "coarse": 0,
+      "fine": 0,
+      "coarseH": 0,
+      "fineH": 0,
+      "synergy": 0,
+      "partial": 15
+    },
+    "confirmation/4/2": {
+      "n": 24,
+      "base": 0,
+      "history": 0,
+      "coarse": 0,
+      "fine": 0,
+      "coarseH": 0,
+      "fineH": 0,
+      "synergy": 0,
+      "partial": 15
+    },
+    "confirmation/4/3": {
+      "n": 24,
+      "base": 0,
+      "history": 0,
+      "coarse": 0,
+      "fine": 0,
+      "coarseH": 0,
+      "fineH": 0,
+      "synergy": 0,
+      "partial": 15
+    },
+    "confirmation/6/2": {
+      "n": 24,
+      "base": 0,
+      "history": 0,
+      "coarse": 0,
+      "fine": 0,
+      "coarseH": 0,
+      "fineH": 0,
+      "synergy": 0,
+      "partial": 15
+    },
+    "confirmation/6/3": {
+      "n": 24,
+      "base": 0,
+      "history": 0,
+      "coarse": 0,
+      "fine": 0,
+      "coarseH": 0,
+      "fineH": 0,
+      "synergy": 0,
+      "partial": 15
+    }
+  },
+  "A4-strat": {
+    "exploration": {
+      "n": 320,
+      "allStatic": 155,
+      "allOffline": 45,
+      "base": 26,
+      "history": 26,
+      "material": 45,
+      "both": 45,
+      "feedback": 39,
+      "synergy": 0,
+      "irreducible": 0
+    },
+    "confirmation": {
+      "n": 160,
+      "allStatic": 60,
+      "allOffline": 23,
+      "base": 12,
+      "history": 12,
+      "material": 21,
+      "both": 21,
+      "feedback": 18,
+      "synergy": 0,
+      "irreducible": 2
+    }
+  },
+  "A4-diagnose": {
+    "1998417799/3/4/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/4/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/4/true/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/4/true/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/6/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/6/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/6/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/3/6/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/3/8/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/8/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/3/8/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/3/8/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/4/4/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/4/4/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/4/4/true/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/4/4/true/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/4/6/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/4/6/false/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/4/6/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/4/6/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/4/8/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/4/8/false/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/4/8/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/4/8/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/5/4/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/5/4/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/5/4/true/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/5/4/true/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/5/6/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/5/6/false/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/5/6/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/5/6/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/5/8/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1998417799/5/8/false/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/5/8/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1998417799/5/8/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/3/4/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/4/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/4/true/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/4/true/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/6/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/6/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/6/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/3/6/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/3/8/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/8/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/3/8/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/3/8/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/4/4/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/4/4/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/4/4/true/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/4/4/true/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/4/6/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/4/6/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/4/6/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/4/6/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/4/8/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/4/8/false/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/4/8/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/4/8/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/5/4/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/5/4/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/5/4/true/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/5/4/true/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/5/6/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/5/6/false/1": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/5/6/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/5/6/true/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/5/8/false/0": {
+      "n": 1,
+      "ok": 0
+    },
+    "1772082438/5/8/false/1": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/5/8/true/0": {
+      "n": 1,
+      "ok": 1
+    },
+    "1772082438/5/8/true/1": {
+      "n": 1,
+      "ok": 1
+    }
+  }
+}

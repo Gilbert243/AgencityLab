@@ -1,0 +1,62 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "source_commit": "7e9befae01c45a5931b3e795927b6f88794c1f56",
+  "checks": [
+    {
+      "id": "A1",
+      "fingerprint": "a1941787",
+      "bytes": 204306,
+      "sha256": "55b54199a244261f6fe1500b99af81bbb4e58eb474471404f9dbcc510a6fd190"
+    },
+    {
+      "id": "A1-refine",
+      "fingerprint": "fd517f9e",
+      "bytes": 55030,
+      "sha256": "bb8cbf70730d2bdf61190492bd572e92d56371ad44375836b049031ec1ff5e66"
+    },
+    {
+      "id": "A2",
+      "fingerprint": "6b8e4d8",
+      "bytes": 260963,
+      "sha256": "c6c9ade62ddddfc0a73ef12fcb61ca23aa594883894364f5c5e8f41396159032"
+    },
+    {
+      "id": "A2-diagnose",
+      "fingerprint": "c7f02219",
+      "bytes": 29630,
+      "sha256": "2513a9cdaa9d69835b32769c35cd68bf6137d68a391aec44c10959a230688f42"
+    },
+    {
+      "id": "A3",
+      "fingerprint": "977ef017",
+      "bytes": 854373,
+      "sha256": "4db2d644adc5981c65993323a8a0870ea2682805017a3465ec67caf431a03eca"
+    },
+    {
+      "id": "A3-diagnose",
+      "fingerprint": "cb2b9ec9",
+      "bytes": 651146,
+      "sha256": "08c0ef2ed98586b60b2e6c4b0e7b4d8e0025dc3e6f08a88a2fc0078e6a6d7150"
+    },
+    {
+      "id": "A4",
+      "fingerprint": "a5c46e2c",
+      "bytes": 514220,
+      "sha256": "e69c6e6125cb696026b57e719c632717d5d4a8d46f5c54fbd7896247dd85f922"
+    },
+    {
+      "id": "A4-strat",
+      "fingerprint": "53d062d3",
+      "bytes": 171275,
+      "sha256": "9dea66f4014e99818de39882510148e22d4da56caeca7cb334a9a846dca1b7ee"
+    },
+    {
+      "id": "A4-diagnose",
+      "fingerprint": "7bb2b913",
+      "bytes": 22436,
+      "sha256": "78006e8ceac0c410a26768eef74e135302f3790a365f4cf95c6ad130dc386f8e"
+    }
+  ]
+}
