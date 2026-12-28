@@ -26,3 +26,8 @@ Objectif : comprendre les transformations des possibilités futures, non reprodu
 | B-R (certification restauration des options) | **Suspendre autonome**, tester comme cas de B-P lorsque données suffisantes. |
 
 Le résultat de ce cycle est une réduction rationnelle des soupçons, pas la découverte d'une loi. Le terrain le plus révélateur reste un support aux mécanismes reconfigurables mesurables, avec variation de la future réponse à coût comparable. Les connaissances actuelles peuvent déjà résoudre une partie importante. Prochaine phase : examiner les conséquences intellectuelles et finalités strictement sous B-P, et définir des comparateurs avant toute formalisation ou expérience. Aucun test matériel propre. Ne pas engager une vaste campagne dans B1–B4.
+
+## Étapes 4–5 — sélection après audit des données
+[Conséquences, données et sélection](05-CONSEQUENCES-ET-SELECTION.md) achevées. Les LCE réentraînables constituent un terrain authentique (le reset peut devenir plus difficile), mais lecture effective des scripts auteurs et des métadonnées du dépôt montre que les exports disponibles ne fournissent pas les trajectoires réservées par spécimen et coûts nécessaires à B-P. Les archives de fatigue traitent une autre cible.
+
+**Décision : B-P suspendue empiriquement, question conditionnelle conservée ; B-R seulement test possible de B-P.** Les comparateurs, critères de reprise/arrêt et coûts complets sont établis, pas d'expérience artificielle. Étapes 6–9 non engagées faute de données conjointes réellement discriminantes. Ce n'est ni une prétention de complétude des sciences ni un abandon de toute problématique B.
