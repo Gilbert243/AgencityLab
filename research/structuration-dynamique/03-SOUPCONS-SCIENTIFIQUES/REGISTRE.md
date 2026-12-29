@@ -24,3 +24,65 @@ S01–S14 sont les soupçons initiaux de Gilbert BEMWIZ, mandat du 29 décembre 
 | S18 | Une réduction de représentation peut déplacer la difficulté vers l'identification ou la reconstruction. Complément S04/S14. | Modèles réduits, statistiques suffisantes, compressions. | Quel contrat exact permet de conserver la prédiction et à quel coût ? | Ne pas confondre taille du modèle, taille du témoin, nombre d'observations et ressources. |
 
 **Suivi** : tous les soupçons restent au statut « recensé, non maturé dans ce programme ». Un même soupçon peut inspirer plusieurs projets, ne donner aucun projet ou être reformulé. Les antériorités mentionnées sont des points de départ, pas une qualification exhaustive. La référence aux recherches A/B/M-SLAB conserve leurs décisions de suspension et n'ouvre pas ces chantiers.
+
+---
+
+# Extension consolidée inter-agents, 29 décembre 2026
+
+Les [quatre archives originales](../13-CONTRIBUTIONS-INDEPENDANTES/README.md) sont préservées. Texte ci-dessous : synthèse de confrontation, pas une citation. Aucun soupçon n'a été maturé, sélectionné ou validé.
+
+## 1. Registre des soupçons : continuité et extensions
+Les S01–S18 restent inchangés : S01 énergie disponible, S02 organisation informationnelle, S03 indiscernabilité observable, S04 mémoire mobilisée, S05 structuration interne/externe/couplée, S06 conversion fonctionnelle, S07 structure/computation, S08 acquisition et devenir, S09 émergence par interaction, S10 rapports interdisciplinaires, S11 inférence causale, S12 transformation des moyens de transformation, S13 substitution de ressources, S14 simplification de descriptions couplées, S15 frontière système/milieu, S16 coût d'observation/stabilisation/modification, S17 équivalence présente et réponses futures, S18 coût déplacé de la représentation. Les numéros locaux S15+ des quatre contributeurs **ne coïncident pas** avec ces IDs et ne les remplacent pas. Les extensions ci-dessous sont proposées pour préserver des mécanismes réellement distincts sans transformer chaque version en nouveau soupçon.
+
+| ID proposé | Interrogation consolidée (pas résultat) | Origines explicites | Phénomènes et rapport aux acquis |
+|---|---|---|---|
+| S19 | Le coût et l'accessibilité d'une restructuration ou d'une restauration pourraient dépendre de la conservation ou de l'effacement des distinctions nécessaires au retour, et pas seulement du travail de construction. | Meta AI S15 | Réversibilité logique, apprentissage continu, mémoire matérielle, restauration. S04/S12/S13 connexes. L'effacement thermodynamique n'est pas automatiquement un coût de toute transformation. |
+| S20 | La séparation entre description des règles, mécanisme d'application et transmission de description pourrait étendre certaines reconfigurations possibles tout en créant des vulnérabilités spécifiques à la description. | Meta AI S17 | Firmware et machines reconfigurables, systèmes biologiques. S02/S12 connexes ; cette séparation architecturale ne doit pas être imposée à tout support. |
+| S21 | L'organisation des couplages entre parties, dont la quasi-décomposabilité, pourrait déterminer quelles transformations locales préservent la fonction globale ou les capacités de restauration au-delà de la seule redondance. | Meta AI S18 | Réseaux modulaires, systèmes hiérarchiques ; S09/S12/S17 connexes. |
+| S22 | Les échelles et contraintes temporelles de l'action et de la restructuration pourraient être distinctes, et la cadence d'intervention se substituer partiellement à de la complexité matérielle jusqu'à des limites propres au support. | Meta AI S20 ; Gemini S18 | Inerties/relaxations, commande, apprentissage, mémoire immunitaire ; S07/S13 précisés. Distinguer temps de réponse, d'acquisition, de restauration et de pilotage ; ne pas affirmer leur indépendance universelle. |
+| S23 | L'incorporation durable d'un système, d'un outil ou d'un partenaire pourrait accroître les possibilités d'un ensemble tout en changeant ses dépendances et possibilités de restructuration sans ce partenaire. | Meta AI S21 ; Grok S20 (volet frontière transformée) ; DeepSeek S16 (connexe) | Symbiose, outillage, dépendances organisées ; distinct de S15 qui examine la variation de frontière de description, non la modification effective de la frontière. |
+| S24 | La dissymétrie ou le choix initial pourrait canaliser des futurs accessibles de manière disproportionnée, même à ressources comparables. | Meta AI S23 | Brisure de symétrie, choix précoce, réalisation dépendante de l'histoire ; S03/S08/S12 connexes. |
+| S25 | Une contrainte ou un réservoir partagé pourrait créer des régimes coordonnés, compétitifs ou stabilisés même en l'absence de couplage direct entre parties. | Gemini S16 ; Grok S15/S20 (connexes) | Réservoir thermique, oscillateurs, réseau de charge, valves ; S05/S09 précisés. Couplage indirect n'est pas absence de causalité. |
+| S26 | La réversibilité apparente d'étapes locales et la restauration d'une fonction nominale pourraient masquer un changement durable de régime, de marge de stabilité ou de possibilité de reconfiguration sous histoire cyclique. | Gemini S15/S17 | Fatigue, vieillissement, transitions, hystérésis ; S03/S12/S17 connexes. Une propriété de cycle ou de régime ne suit pas automatiquement de la réversibilité microscopique. |
+| S27 | La géométrie, les secteurs d'états, les modes persistants ou d'autres propriétés du support pourraient déterminer quelle information est conservée et mobilisable, à quantité de stockage comparable. | Gemini S19 ; DeepSeek S15/S18 ; Grok S16 | Matériaux à mémoire, réseaux élastiques et résistifs, patrons biologiques. S04/S07 précisés ; garder distincts topologie, cinétique, barrières, bruit et codage. |
+| S28 | L'organisation spatiale et temporelle des flux dissipatifs pourrait rendre certaines transformations ou certains régimes accessibles, en plus d'imposer des coûts et des limites. | Grok S15 ; DeepSeek S20 (formulation corrigée conditionnelle) | Structures dissipatives, matière active ; S01/S06/S13 connexes. Pas d'entropie produite inévitable par chaque structuration, ni borne universelle du nombre de transformations par joule. |
+| S29 | L'échelle où une capacité structurante devient manifeste pourrait évoluer avec l'organisation elle-même, notamment lorsque les interactions locales produisent une capacité collective. | Grok S18 ; DeepSeek S19 | Essaims, agrégats, matériaux programmables ; S09/S10/S15 connexes. Distinguer changement d'échelle de description et évolution réelle des interactions. |
+| S30 | Une réserve informationnelle, de structure ou de redondance inutilisée par la fonction présente pourrait devenir pertinente pour une future acquisition, restauration ou robustesse. | Grok S19 | Redondance biologique/technique, mémoire dormante ; S04/S08/S17 connexes. Bruit structuré n'est pas nécessairement information exploitable. |
+| S31 | La restauration d'une fonction sans retour à la configuration initiale pourrait utiliser une réserve d'actions, de ressources ou de redondance qui conditionne ensuite d'autres possibilités fonctionnelles. | DeepSeek S17 | Robotique modulaire, voies alternatives, maintenance ; S12/S13/S17 connexes. Restaurer fonction et restaurer structure sont deux exigences différentes ; récupération plus facile seulement dans certaines classes. |
+
+Ces 13 lignes sont des extensions candidates, pas une nouvelle liste de priorités, et peuvent encore être fusionnées ou distinguées par la direction scientifique. S22 garde deux dimensions (temps d'action vs de transformation ; cadence vs structure) dans une même famille, S26 garde deux dimensions (marge latente après cycle ; franchissement de régime) et S27 garde trois mécanismes (géométrie, topologie/secteurs, persistance matérielle) sans les déclarer équivalents.
+
+## 2. Table de traçabilité intégrale (27 numéros locaux nouveaux)
+Chaque identifiant local apparaît une fois dans cette table. Les quatre rapports reproduisent S01–S14 ; cela ne constitue pas 56 nouveaux soupçons, ni une correction des textes canoniques. Ils enrichissent les 14 par exemples et combinaisons. Les S15–S18 déjà présents au commit 9564749 gardent leurs origines propres.
+
+| Auteur | ID local | Noyau (index rédactionnel) | Destination canonique proposée | Traitement |
+|---|---|---|---|---|
+| Meta AI | S15 | Effacement et perte information de retour | S19 | Nouveau ; rapprocher S04/S13 |
+| Meta AI | S16 | Variété effective des réponses à ressources égales | S03/S17 ; préciser S02 | Fusion/enrichissement, comparaison Ashby |
+| Meta AI | S17 | Séparation description/constructeur et vulnérabilité | S20 | Nouveau |
+| Meta AI | S18 | Quasi-décomposabilité | S21 | Nouveau mécanisme |
+| Meta AI | S19 | Relaxation physique et coûts préparation/lecture | S07/S13/S18 | Enrichissement du bilan complet |
+| Meta AI | S20 | Temps de restructuration vs action | S22 | Nouveau, distinct de la seule substitution |
+| Meta AI | S21 | Incorporation et autonomie | S23 | Nouveau |
+| Meta AI | S22 | Observation pouvant coûter davantage que restructuration | S16/S11 | Enrichissement ciblé, sans postulat universel |
+| Meta AI | S23 | Dissymétrie initiale canalisant devenir | S24 | Nouveau |
+| Gemini | S15 | Cycle, hystérésis d'architecture et perte de marges | S26 + S17 | Nouveau consolidé |
+| Gemini | S16 | Couplage par flux/réservoir commun | S25 | Nouveau mécanisme |
+| Gemini | S17 | Réversibilité locale, bifurcation | S26 | Fusion de famille, mécanisme local/régime conservé |
+| Gemini | S18 | Granularité temporelle et complexité | S22 + S07/S13 | Enrichissement/union partielle |
+| Gemini | S19 | Information latente de configuration | S27 + S04/S07 | Fusion de famille |
+| DeepSeek | S15 | Topologie des états accessibles et rétention | S27 | Fusion ; titre exclusif corrigé |
+| DeepSeek | S16 | Relativité de la frontière et attribution | S05/S15 ; S23/S29 connexes | Enrichissement ; pas mesure canonique postulée |
+| DeepSeek | S17 | Restaurabilité fonctionnelle et budget de reconfiguration | S31 | Nouveau ; ne présuppose pas supériorité de la restauration fonctionnelle |
+| DeepSeek | S18 | Mémoire matérielle, barrières, états | S27 + S07/S13 | Fusion ; absence de bits symboliques ≠ absence d'information ou de calcul |
+| DeepSeek | S19 | Structuration émergente et distribuée | S09/S15 + S29 | Enrichissement ; attribution multi-échelle |
+| DeepSeek | S20 | Structuration/dissipation et borne thermodynamique | S28 + S01/S13 | Reformulation conditionnelle ; pas de borne universelle |
+| Grok | S15 | Dissipation organisée comme moyen | S28 | Nouveau fusionné |
+| Grok | S16 | Mémoire incarnée dans configuration | S27 + S04 | Fusion ; distinction support/mobilisation |
+| Grok | S17 | Même trajectoire, réponses différentes | S03/S17 | Fusion/enrichissement |
+| Grok | S18 | Échelle de structuration elle-même variable | S29 | Nouveau |
+| Grok | S19 | Redondance dormante, futur | S30 | Nouveau |
+| Grok | S20 | Frontière elle-même transformable | S23 + S15 | Enrichissement ; transformation effective vs choix descriptif |
+| Grok | S21 | Substitution énergie/information/structure | S13/S07 | Fusion ; coût complet |
+
+Pour les précautions scientifiques et le niveau de preuve, consulter le [rapport de confrontation](../14-CONSOLIDATION-INTER-AGENTS/RAPPORT.md). Les extensions S19–S31 restent des interrogations de phase préparatoire.

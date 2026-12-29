@@ -53,3 +53,7 @@ La direction scientifique arbitre les finalités, ressources, changements de pé
 **Annexes de suivi** : carnet chronologique, registres sources/hypothèses/objections, protocoles préenregistrés, artefacts et résultats bruts, bilan d'originalité/utilité/portée, décisions avec date et motif.
 
 Ce modèle complète et ne remplace pas la [fiche d'étude commune](https://github.com/Gilbert243/AgencityLab/blob/4172548a5b05e2c25d096f050f891026f586a372/research/templates/FICHE-ETUDE.md). Aucun formulaire fictivement rempli pour un projet non lancé.
+
+## Après confrontation inter-agents
+
+Le portefeuille reste vide : les nouveaux D, S, ST et F documentaires sont des matériaux, non des projets. Ne pas créer un projet pour chaque famille de soupçons ni présélectionner les résultats attendus. Les sessions facultatives G05/G06 n'imposent aucun supplément de projets, et peuvent être absorbées si elles font double emploi. Le nombre de projets dépendra de la fécondité réelle des propositions indépendantes. Les critères initiaux restent inchangés.

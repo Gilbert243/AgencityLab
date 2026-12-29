@@ -203,3 +203,124 @@ Sources d'autorité ou publications originales identifiées et vérifiées par a
 
 **Clôture :** ce registre rassemble des choix de description et relations scientifiques établies. Les regroupements sont un instrument de travail, sans nouvelle grandeur, loi, expérimentation, validation d'agencité ou unification imposée.
 
+
+
+## 10. Complément consolidé inter-contributions — phénomènes F21–F33
+
+Ce complément préserve le registre initial. Il ne crée ni grandeur de structuration ni loi nouvelle. Les codes F renvoient aux nouvelles fiches du corpus. Statuts O/E/C/P définis en section 1. Les sources expérimentales sont répertoriées dans chaque fiche ; les calculs et relations familières ci-dessous sont des définitions ou régimes connus, pas des résultats de notre programme.
+
+### 10.1 Grandeurs effectivement pertinentes
+
+| Identifiant/objet | Définition et nature | Unité SI / dimension | Statut ; condition et limite | Phénomènes |
+|---|---|---|---|---|
+| Amplitude de forçage A_f | excursion maximale autour d'une référence | m ou unité du forçage | O ; ne pas confondre avec amplitude de réponse | F21 F22 |
+| Pulsation Ω | fréquence angulaire 2πf | rad/s ; T⁻¹ | O/C ; signal périodique | F21 F24 F29 F33 |
+| Rapport de temps ε | τ_rapide/τ_lent | 1 | E/C ; préciser les deux échelles, séparation seulement si ε petit | F21 F29 F30 F37 |
+| Paramètre de forçage Π_K | A_f²Ω²/(gℓ) pour pendule vertical idéal | 1 | C ; approximation de moyennage sous conditions, pas mesure de structuration | F21 |
+| Taux de dilatation linéaire α_L | (1/ℓ)(∂ℓ/∂T_abs) sous contraintes précisées | K⁻¹ ; Θ⁻¹ | E/O ; dépend de direction, matériau et température | F22 |
+| Courbure κ_g | inverse du rayon de courbure local | m⁻¹ ; L⁻¹ | O/E ; géométrie et signe précisés | F22 F32 |
+| Contrainte mécanique σ_m | force surfacique (tenseur en général) | Pa ; ML⁻¹T⁻² | E/O ; référentiel, surface, état local | F24 F30 |
+| Déformation ε_m | allongement relatif dans modèle uniaxial, tenseur au général | 1 | O/E ; convention petite/grande déformation | F22 F24 F30 |
+| Taux de déformation | dε_m/dt | s⁻¹ ; T⁻¹ | E ; série temporelle et bruit | F24 |
+| Module tangent E_t | ∂σ_m/∂ε_m sur branche donnée | Pa ; ML⁻¹T⁻² | E ; non constant en hystérésis | F22 F24 F30 |
+| Nombre de cycles | compte d'expositions définies | 1 | C ; fréquence, amplitude, durée et interruptions non équivalentes | F24 F30 |
+| Densité massique ρ | m/V | kg/m³ ; ML⁻³ | O/E ; masse minérale osseuse et volume au protocole, pas densité de matière unique | F24 F30 |
+| Densité surfacique minérale | masse minérale/aire projetée | kg/m² ; ML⁻² | E ; différente densité volumique, pas interchangeable | F24 |
+| Fraction de volume | V_phase/V_total | 1 | O/E ; segmentation, porosité ou composition, pas mesure de capacité | F24 F27 F30 |
+| Pas moléculaire Δx | différence de positions successives détectées dans trajectoire | m ; L | O/E ; résolution instrumentale et charge | F23 |
+| Fréquence de pas k_step | événements détectés par durée | s⁻¹ ; T⁻¹ | O/E ; distribution d'attente non déterminée par moyenne | F23 |
+| Flux chimique j_ATP | quantité ATP consommée par temps | mol/s ; NT⁻¹ | O/E ; biochimie et frontière ; compte molécules/s équivalent via N_A | F23 F28 |
+| Ratio de couplage n_ATP | ATP consommée par pas (nombres, ou rapport taux) | 1 | E ; condition charge et état, pas universalité | F23 |
+| Travail par pas w_step | intégrale force·déplacement ; FΔx pour force constante colinéaire | J ; ML²T⁻² | E ; sous charge réelle, signe direction | F23 |
+| Rapport mécanicochimique η_m | travail utile par consommation d'énergie libre chimique | 1 | E ; mêmes fenêtres, autres échanges comptés | F23 |
+| Débit volumique Q_v | volume traversant surface par durée | m³/s ; L³T⁻¹ | O/E ; direction et débit moyen/instantané | F26 F27 |
+| Viscosité dynamique μ_f | contrainte de cisaillement/taux dans fluide newtonien | Pa s ; ML⁻¹T⁻¹ | O/E ; température et rhéologie | F26 F27 |
+| Résistance hydraulique R_h | Δp/Q_v | Pa s/m³ ; ML⁻⁴T⁻¹ | E ; linéarité non garantie hors régime | F26 F27 |
+| Conductance hydraulique G_h | Q_v/Δp, inverse de R_h au point pertinent | m³/(Pa s) ; M⁻¹L⁴T | E ; non confondre avec conductance électrique | F26 F27 |
+| Puissance hydraulique P_h | Δp Q_v lorsque flux unique et bilan approprié | W ; ML²T⁻³ | E ; pompage, pertes, pression dynamique selon frontière | F26 F27 |
+| Nombre de Reynolds Re | ρ v ℓ/μ_f | 1 | C ; inertie/viscosité dans écoulement défini | F26 F27 |
+| Nombre capillaire Ca | μ_f v/γ | 1 | C ; contrainte visqueuse/tension superficielle | F26 F32 |
+| Rapport rectification D_r | rapport débit direct/inverse à même module de Δp, ou pression inverse/directe à même module de Q | 1 | E ; protocoles distincts, divergence si dénominateur zéro ; pas rendement | F26 |
+| Tension superficielle γ | énergie d'interface par aire, ou force par longueur | N/m=J/m² ; MT⁻² | O/E ; composition, température, interface | F26 F32 |
+| Concentration c_i | quantité matière par volume | mol/m³ ; NL⁻³ | O/E ; état chimique, quantité libre et totale distinctes | F23 F25 F28 F31 F33 |
+| Flux molaire j_i | quantité de matière par surface et temps | mol/(m² s) ; NL⁻²T⁻¹ | O/E ; surface, signe, diffusion et advection | F23 F28 |
+| Débit molaire ṅ_i | quantité de matière traversant frontière par temps | mol/s ; NT⁻¹ | O/E ; ne pas additionner avec débit énergétique sans bilan | F23 F28 |
+| Flux de production de biomasse | masse produite par durée | kg/s ; MT⁻¹ | O/E ; masse humide/sèche, dilution, mortalité | F28 |
+| Taux spécifique de croissance | (1/m)dm/dt | s⁻¹ | E ; choisir population, biomasse et fenêtre | F28 |
+| Abondance cellulaire | compte de cellules d'une population | 1 | O/E ; échantillonnage, méthode, identité de population | F25 |
+| Diversité clonale | entropie statistique des fréquences des clonotypes ou indice choisi | bit/nat ou 1 selon indice | E ; pas mesure directe de mémoire immunitaire fonctionnelle | F25 |
+| Affinité biochimique K_D | constante de dissociation à l'équilibre | mol/m³ ; NL⁻³ | E ; modélisation, ne pas confondre avec affinité chimique A_r en J/mol | F25 |
+| Amplitude de signal bioluminescent | puissance ou photons détectés par temps selon instrument | W ou s⁻¹ ; ML²T⁻³ ou T⁻¹ | O/P ; proxy d'expression de gène, pas énergie totale de l'horloge | F29 |
+| Phase relative Δφ | différence de phase entre oscillateurs définis | rad ; 1 | E ; modulo 2π ; phase bien définie seulement pour signal adapté | F29 F33 |
+| Temps de réentraînement | délai pour atteindre phase/régime cible à tolérance fixée | s ; T | E/O ; référence, tolérance, changement d'environnement | F29 |
+| Temps d'attente t_w | durée depuis préparation ou changement de régime | s ; T | O ; vieillissement/nonstationnarité, ne pas confondre avec temps de mesure | F30 |
+| Volume spécifique v_sp | V/m | m³/kg ; L³M⁻¹ | O/E ; volume thermodynamique selon conditions | F30 |
+| Indice de réfraction n_opt | rapport vitesse lumière vide/milieu (modèle pertinent) | 1 | O/P ; proxy de volume via relation/calibration appropriée, pas mesure directe universelle | F30 |
+| Fréquence Raman décalée | différence de fréquence diffusée et incidente | Hz ; T⁻¹, ou nombre d'onde m⁻¹ | O/E ; spectre, résolution, calibrage, interprétation structurale indirecte | F30 |
+| Profil d'expression | compte normalisé, intensité de marquage, concentration selon mesure | compte / 1 / mol m⁻³ | O/P/E ; comparer même plateforme, réplicats et normalisation ; distances sans signification SI générale | F31 |
+| Distance entre profils | métrique choisie appliquée à profils comparables | unité de coordonnées ou 1 normalisée | C/E ; géométrie dépend normalisation et variables | F31 |
+| Temps de convergence observé | durée jusqu'à voisinage de référence selon tolérance | s ; T | E ; pas preuve formelle d'attracteur global | F31 |
+| Longueur totale d'un réseau L_total | somme de longueurs d'arêtes présentes | m ; L | C/O ; représentation, résolution et seuils | F27 F32 |
+| Longueur de plus court chemin | somme des poids le long du meilleur chemin selon graphe | m ou unité des poids | C ; dépend poids et réseau, distinct de débit/latence | F27 F32 |
+| Fraction de nœuds restant connectés | nombre restant relié après perturbation / effectif initial selon contrat | 1 | C/E ; choix des pannes et source de mesure | F27 |
+| Aire d'interface A_s | aire géométrique d'une interface | m² ; L² | O/E ; multiplicité interfaces, épaisseur | F32 |
+| Taux service μ_s | unités de tâche traitées par temps | tâche/s ; T⁻¹ | E/O ; dépend charge, service, tâche définie | F33 |
+| Intensité d'utilisation ρ_q | λ_arrivée/μ_s dans modèle simple un serveur | 1 | E ; ne suffit pas à toute distribution de délais | F33 |
+| Occupation/file N_q | nombre d'éléments présents ou en attente | compte ; 1 | O/E ; scope (en service inclus ?), moyenne vs instantané | F33 |
+| Temps de séjour W_q | durée arrivée–départ selon scope | s ; T | O/E ; stationnarité/stabilité et moyenne finie pour relations de flux | F33 |
+| Prix dual λ_dual | multiplicateur associé à contrainte de capacité | unité objectif / unité capacité | C ; pas nécessairement prix monétaire ni puissance physique | F33 |
+
+### 10.2 Relations établies sous conditions (ne pas composer par analogie seule)
+
+| Relation | Domaine de validité et interprétation | Piège à éviter |
+|---|---|---|
+| Π_K=A_f²Ω²/(gℓ) | Pendule idéal forcé verticalement et séparation des temps ; dans approximation classique le seuil simple de stabilisation inversée correspond à Π_K>2. Longueur, excitation et gravité conjointement pertinentes. | Seuil non universel à tout pendule réel ni tout mouvement entretenu ; ne pas confondre énergie instantanée et stabilité. |
+| Δℓ/ℓ≈α_L ΔT | Dilatation uniaxiale petite perturbation, conditions mécaniques/thermiques explicites ; courbure du bilame dépend aussi épaisseurs et modules. | Une déformation thermique ne constitue pas un thermostat régulé en boucle fermée sans autres éléments. |
+| σ_m≈E_t ε_m | Relation uniaxiale linéarisée autour d'un état et pour branche locale | Remodelage osseux, fatigue et hystérésis ne se déduisent pas de Hooke seul. |
+| W_m≈FΔx ; ΔG_mol=Δμ ; w_chim≈n_ATP Δμ/N_A | Moteur à étapes, travail mécanique sous force définie, potentiel chimique exprimé en J/mol et nombre de molécules converti avec N_A. | ATP consommé par pas n'est pas un invariant universel ni un coût égal à k_BT. |
+| Δp=R_h Q_v, P_h=Δp Q_v | Régime hydraulique décrit, unité et signe cohérents, Q_v volume/time ; si conduit cylindrique rigide, écoulement stationnaire, laminaire, incompressible, newtonien, R_h=8 μ_fℓ/(πr⁴). | Ne pas appliquer à toutes valves, bulles ou tubes biologiques élastiques ; les non-linéarités font précisément partie du phénomène. |
+| ṅ_i = ∫ j_i·dA | Flux molaire intégré à frontière définie, compléter production interne et accumulation | La croissance de l'organisme n'est pas égale à un seul nutriment ; symbiose change bilan et frontière. |
+| R=module(Σ_j exp(iφ_j)/N) | Paramètre d'ordre de phases ; N et phase bien définis | R=1 ne démontre pas mécanisme unique, stabilité future ni absence de couplage externe. |
+| E_γ≈2γA_s ; Δp=γ(1/R₁+1/R₂) pour une interface à courbures définies | Tension superficielle uniforme, équilibre capillaire ; facteur deux pour deux interfaces du film de savon selon géométrie. | Minimum local ≠ global ; gravité, mouillage et pinning peuvent modifier équilibre. |
+| L̄=λ W̄ | Loi de Little pour système stable, mêmes conventions pour population, flux d'entrée et séjour, moyennes bien définies ; Little 1961. | N'apporte pas de loi sur l'énergie ni une preuve de synchronisation ; pour file seule, W_q et L_q avec conventions cohérentes. |
+| ∂objectif/∂capacité comme prix marginal | Optimisation avec dualité forte et régularité appropriées ; le multiplicateur peut fournir borne/sensibilité sous les hypothèses | Pas une monnaie universelle de ressources, ne pas additionner prix dual calculé et énergie sans relation de coût. |
+
+### 10.3 Compléments transversaux proposés par DeepSeek/Grok
+
+Ces définitions peuvent être utiles aux fiches confiées à l'autre agent, sans prétendre valider ces fiches :
+
+- Conductance électrique G=I/V en siemens (M⁻¹L⁻²T³I²), et résistance V/I en ohms (ML²T⁻³I⁻²) sous régime ohmique. Dans une matrice idéale de conductances, une somme de courants exprime un produit matriciel analogue ; précision, non-linéarité, conversion et lecture ont des coûts distincts.
+- Potentiel membranaire V_mem = potentiel interne − externe, V (ML²T⁻³I⁻¹) ; gradient spatial V/m. Une image de fluorescence est souvent un proxy de potentiel et doit être calibrée.
+- Sensibilité de carte de réponse J_{ij}=∂y_i/∂θ_j (unités y_i/θ_j), rang/nullité (1). Une direction noyau ∂y=0 n'est pas une invariance finie, ni une preuve d'inaccessibilité sous toute observation. Dans une matrice de mesures bruitées, seuil de rang numérique dépend tolérance et normalisation.
+- Information effective : dans le contrat discret de Hoel et al., I(intervention;effet), intervention uniformisée sur répertoire spécifié ; bit/nat (1). Comparaison entre niveaux change le répertoire d'interventions. Une mesure d'efficacité informationnelle ne prouve pas d'irréductibilité physique.
+- Empowerment (mesure existante) : capacité du canal des actes vers observations futures sous état, horizon, distribution et bibliothèque d'actions définis, généralement max_{p(A)} I(A;O_futur) ; bit/nat (1). C/E, pas agencité b, pas pouvoir causal absolu ni capacité physique mesurée directement. Source primaire à consulter : [Klyubin, Polani, Nehaniv, *Empowerment: a universal agent-centric measure of control*, IEEE CEC 2005](https://doi.org/10.1109/CEC.2005.1554676) (A, [texte auteur](https://uhra.herts.ac.uk/id/eprint/282/1/901241.pdf)). Pas qualification de priorité ni calcul.
+- Masse/densité de population, vitesse, fraction agrégée, temps de collision et taille de groupes peuvent décrire un collectif civil ; ils sont des mesures d'organisation locale, pas une unité nouvelle d'intelligence collective. Aucune conception de véhicule ou stratégie de commande proposée.
+
+### 10.4 Articulation registre/corpus
+
+| Famille documentaire | Grandeurs observées ou estimées à garder ensemble | Coûts et variables latentes à ne pas oublier |
+|---|---|---|
+| F21, F22 | forçage, vitesse/phase, température, déformation, gain, temps de réponse | source externe d'énergie, frontière mécanisme de régulation, dissipation |
+| F23 | pas, force, flux ATP, travail par pas, température | fluctuations, charge, état moléculaire, bilan libre-énergie |
+| F24 | contraintes, taux/cycles, masse et géométrie osseuse | état biologique, nutritif, durée/voies cellulaires, mesure minérale proxy |
+| F25, F31 | populations, diversité/profils, affinité, délai, sortie | échantillonnage, histoire latente et coût de maintien ; pas identification par une seule observable |
+| F26, F27 | pression, débit, conductance, géométrie, longueur réseau, temps | alimentation, pertes, modèles non linéaires, environnement/instrumentation |
+| F28 | flux matière, métabolisme, croissance, seuils nutritionnels | frontière hôte/symbionte et coûts séparés, dépendance/complémentarité |
+| F29, F30 | phase, température, indice/signal proxy, temps d'attente et réentraînement | état latent, vieillissement et nonstationnarité ; pas mélange des mécanismes biologiques/physiques |
+| F32 | aire, tension, frontière, temps de relaxation, longueur réseau | coût de préparation/lecture et minima locaux ; pas optimalité garantie |
+| F33 | taux de service, demande, capacité, file, séjour, multiplicateur | concurrence implicite, délais, contraintes et échelles ; stabilité conditionnelle |
+
+Sources nouvelles de relations : [Little, *A Proof for the Queuing Formula: L=λW*, Operations Research 9 (1961)](https://doi.org/10.1287/opre.9.3.383) (T, [article original accessible](https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/9/2055/files/2020/05/ContentServer.pdf)), [Kelly et al. 1998](https://doi.org/10.1057/palgrave.jors.2600523) (A/T), [source Kapitza 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6117283/) (T), [méthodes de Timoshenko](https://doi.org/10.1364/JOSA.11.000233) (A/T), autres sources liées dans les fiches F21–F33. La réserve de b demeure, aucune nouvelle mesure ou hypothèse quantitative de structuration n'a été ajoutée.
+
+## Complément de rattachement aux fiches F34–F38
+
+| Fiche | Observable/quantité existants (voir tableaux de conventions) | Relation ou limite à conserver |
+|---|---|---|
+| F34 | Potentiel membranaire (V), concentrations ioniques (mol m⁻³), distribution des formes et temps de régénération (s) | Mesures du support versus forme restaurée ; statut de mémoire physique à préciser, pas une mesure universelle en bits. |
+| F35 | Nombre d'états/nœuds (comptage), conductance (S), rang/noyau d'une carte de réponse selon dimensions entrée/sortie | Directions invisibles au premier ordre ≠ invariance globale ; borne prépubliée dépend du graphe et des poids, ne pas confondre avec nombre de forêts. |
+| F36 | Concentration ionique/nutriment, potentiel membranaire, temps, vitesse de propagation et flux | Couplage métabolique/électrique sous environnement et conditions spécifiques, mesures/proxy séparés. |
+| F37 | Conductance (S), tension (V), courant (A), précision numérique, nombre d'opérations, durée, énergie instrumentée (J) | Conversion et lecture non gratuites ; calcul analogique approximatif, coût total et erreurs, pas d'économie universelle. |
+| F38 | Paramètres estimés, erreur d'estimation et de sortie, variance dans unité de sortie au carré, cadence (s⁻¹), coût calcul/mesure | Convergence et contrôle de variance sous hypothèses d'identification ; stabilité/temps de mise à jour distincts. |
+| RDG1/RDG2 | Efficacité informationnelle selon métrique et interventions ; règles/indicateurs de décisions collectives | Mesures conditionnelles et analogies, pas d'une grandeur d'agencité imposée ni d'une équivalence physique. |
+
+Les 56 nouvelles entrées et neuf relations conditionnelles de la section 10 complètent les 10 ensembles initiaux ; le tableau de rattachement ci-dessus précise des usages, sans postuler de nouvelle grandeur ni relation fondamentale.

@@ -38,3 +38,29 @@ Aucune autre information indispensable n'a été identifiée pour terminer la co
 ## Contrôle de livraison
 
 Vérifier que chaque entrée du README existe, que D01–D12, S01–S18, ST01–ST12 et F01–F20 sont présents, que les référentiels de grandeurs et les procédures sont lisibles, que le portefeuille n'annonce aucun projet démarré, que les sources de provenance sont versionnées et que la comparaison Git ne contient que des fichiers du nouveau dossier. La traçabilité de publication est à vérifier par le commit et la branche effectivement enregistrés.
+
+---
+
+## Deuxième phase préparatoire : consolidation inter-agents (29 décembre 2026)
+
+Mandat distinct de la constitution initiale et de toute recherche particulière. Les quatre rapports sont conservés à l'identique [ici](../13-CONTRIBUTIONS-INDEPENDANTES/README.md), archive commit ce3419c. Référence initiale 9564749. Le [rapport de confrontation](../14-CONSOLIDATION-INTER-AGENTS/RAPPORT.md) distingue les propositions et la connaissance établie.
+
+| Registre | État consolidé |
+|---|---|
+| Démarches | D01–D12 conservées, D13–D26 nouvelles fonctions intellectuelles, additifs non destructifs D07/D11/D12, provenance et sources/limites. |
+| Soupçons | S01–S18 conservés, S19–S31 interrogations nouvelles. Les 27 codes locaux nouveaux des quatre rapports sont harmonisés, jamais confondus. |
+| Stratégies | ST01–ST12 + ST13–ST18 spécialisées, mapping des 18 propositions locales, et sous-opérations fusionnées. |
+| Corpus | F01–F20 conservés, F21–F38 documentés, 2 enrichissements explicites et 2 réserves documentaires ; chaque proposition du corpus rapprochée. |
+| Grandeurs | Registre initial conservé, 56 entrées et neuf ensembles de relations conditionnelles complémentaires + rattachements F34–F38. |
+| Mandats | G01–G04 et C01 actualisés, G05/G06 facultatifs et absorbables. Ni séances exécutées ni projets générés, ni nombre de projets imposé. |
+
+### Décisions de consolidation
+
+- J08 : récupérer le message intégral du user incluant les quatre rapports. Archiver les segments d'auteur sans reformulation, et garder les sources d'origine et limites d'accès. Les rapports sont des matériaux, non des preuves internationales.
+- J09 : ne renommer aucun identifiant canonique historique ; local S/stratégie d'un auteur est référencé avec son nom. Dédupliquer lorsque l'opération ou le mécanisme est réellement identique, enrichir si une modalité apporte un objet distinct, mettre en réserve si l'antériorité ou l'assertion est insuffisamment qualifiable. Les décisions détaillées sont dans les registres.
+- J10 : conserver les cinq corrections scientifiques du mandat en formulations conditionnelles ; rejeter la prétention à dissipation positive universelle, mémoire exclusivement topologique, causalité macro irréductible, matrice transition universelle ou frontière nécessairement optimale par empowerment. Ces corrections ne sont pas une validation d'une nouvelle loi.
+- J11 : préserver audace scientifique. Les indiscernables, contre-exemples minimaux ou recherches de lacunes ne sont pas requis pour chaque intuition. Les sources établies peuvent être mobilisées en vue de conséquences, compositions, unifications et simplifications, avant qualification exacte si une piste mûrit.
+- J12 : préparation documentaire répartie entre quatre tâches (démarches historiques, soupçons/stratégies, corpus et grandeurs, complément corpus spécialisé) ; coordination, déduplication et corrections par le coordinateur. Aucun travail de maturation de projet particulier, aucune démonstration, simulation ou expérience nouvelle.
+- J13 : référentiels historiques intacts dans Git, A/B/M-SLAB non réactivés et main non modifiée. Les bases antérieures sont versionnées et consultables.
+
+**Seules décisions restantes avant la phase de découverte :** ouverture effective des séances, choix des ressources disponibles et des contraintes de temps éventuelles. Les perspectives G05/G06 restent facultatives ; pas d'obligation de les financer ni de définir à l'avance un nombre de projets. Aucun projet n'est présélectionné et aucune nouvelle recherche particulière n'est lancée sans cette ouverture.

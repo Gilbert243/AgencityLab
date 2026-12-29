@@ -22,3 +22,7 @@ Le nouveau dossier se fonde sur le commit scientifique 4172548 (branche requalif
 ## Ce que le nouveau programme doit conserver
 
 Faire naître des questions sans que les théories existantes soient des frontières de pensée ; traiter les antériorités comme connaissance et instrument. Ne pas assimiler « une explication existe » à « toute conséquence est connue ». Refuser simultanément les expériences massives auto-confirmatoires, les revendications de nouveauté lexicales, le transfert sans contrat, le coût non compté, l'équation décorative et la découverte forcée. Tenir compte des échecs de méthode, des résultats négatifs et des terrains indisponibles ; cela n'épuise pas nécessairement le problème scientifique.
+
+## Contributions inter-agents préservées
+
+[Archive des quatre textes originaux](../13-CONTRIBUTIONS-INDEPENDANTES/README.md), [confrontation et intégration](../14-CONSOLIDATION-INTER-AGENTS/RAPPORT.md), programme initial [9564749](https://github.com/Gilbert243/AgencityLab/commit/9564749cda2ebecc23e86b7a646421f6160abf60), archives [ce3419c](https://github.com/Gilbert243/AgencityLab/commit/ce3419c14a9a2a8bef3dcad97c3efaaaa46a9e33). Les sources primaires ajoutées sont documentées dans les registres concernés avec leurs niveaux de consultation. Elles ne sont pas des preuves des idées nouvelles ; ne pas faire des références bibliographiques une revendication de priorité. Versions historiques conservées et pas de réactivation de recherches antérieures.
