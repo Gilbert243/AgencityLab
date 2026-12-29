@@ -1,6 +1,6 @@
 # Structuration dynamique des systèmes — programme de recherche fondamentale
 
-**Direction scientifique : Ir Gilbert BEMWIZ | 29 décembre 2026 | Phase 0 : constitution et consolidation inter-agents**
+**Direction scientifique : Ir Gilbert BEMWIZ | 29 décembre 2026 | Phase 1 : séances indépendantes et confrontation achevées**
 
 Ce programme étudie comment des systèmes matériels, vivants, computationnels et hybrides acquièrent, mobilisent et transforment les mécanismes qui structurent leur dynamique. Il ne préjuge ni d'une théorie particulière ni d'une grandeur universelle. Les travaux A, B, M-SLAB et les autres recherches restent indépendants.
 
@@ -22,4 +22,7 @@ Ce programme étudie comment des systèmes matériels, vivants, computationnels 
 | [Quatre contributions originales](13-CONTRIBUTIONS-INDEPENDANTES/README.md) | Archives Meta AI, Gemini, DeepSeek, Grok, formulations exactes |
 | [Rapport de confrontation](14-CONSOLIDATION-INTER-AGENTS/RAPPORT.md) | Convergences, divergences, singularités, corrections et provenance |
 
-**État** : programme constitué et consolidé ; aucune séance de combinaison effective, maturation de projet, simulation, laboratoire, découverte ou publication lancée. Les fiches de phénomènes proviennent de recherche documentaire, non d'observations réalisées par notre équipe. Les projets futurs sont à générer après ouverture de la phase suivante.
+| [Séances G01–G04 et C01](15-SEANCES-DECOUVERTE/README.md) | Quatre productions indépendantes archivées avant confrontation ; avis croisés, décisions, références complémentaires |
+| [Portefeuille de projets candidats](10-PORTEFEUILLE-DE-PROJETS/PORTEFEUILLE-20261229.md) | Trois directions conditionnelles, objections, ressources, réserves, critères d'arrêt |
+
+**État** : phase 1 achevée le 29 décembre 2026. Quatre séances distinctes, G05/G06 absorbées si pertinentes. Les projets sont proposés après C01, mais leur maturation approfondie et toute campagne de simulation, démonstration, expérimentation ou publication ne sont pas encore engagées. Aucune découverte revendiquée. Les résultats externes documentés ne sont pas des observations matérielles de notre équipe.

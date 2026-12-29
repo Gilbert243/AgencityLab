@@ -64,3 +64,15 @@ Mandat distinct de la constitution initiale et de toute recherche particulière.
 - J13 : référentiels historiques intacts dans Git, A/B/M-SLAB non réactivés et main non modifiée. Les bases antérieures sont versionnées et consultables.
 
 **Seules décisions restantes avant la phase de découverte :** ouverture effective des séances, choix des ressources disponibles et des contraintes de temps éventuelles. Les perspectives G05/G06 restent facultatives ; pas d'obligation de les financer ni de définir à l'avance un nombre de projets. Aucun projet n'est présélectionné et aucune nouvelle recherche particulière n'est lancée sans cette ouverture.
+
+
+---
+
+## Phase 1 : ouverture effective des séances et clôture C01 (29 décembre 2026)
+
+- J14 : ouverture expressément autorisée par la direction scientifique à partir de 4ad22b7. Quatre agents distincts ont exécuté G01–G04 sans échange de conclusions avant dépôt ; G05/G06 intégrées aux perspectives G03/G02, sans simuler deux chercheurs supplémentaires.
+- J15 : quatre originaux préservés par leurs blobs inchangés, archivés au commit c3aa8ba0af4826b0eccd8d8cb1c584f2c346078d, branche research/structuration-dynamique. C01 effectuée ensuite : quatre avis croisés, divergences attribuées, complément bibliographique et coordination.
+- J16 : portefeuille [SD-P01–P03](../10-PORTEFEUILLE-DE-PROJETS/PORTEFEUILLE-20261229.md) issu de la [confrontation](../15-SEANCES-DECOUVERTE/C01-CONFRONTATION.md) : deux priorités conditionnelles et une direction secondaire, trois réserves. Aucun score arbitraire, aucune propriété ou originalité supposée établie.
+- J17 : limite stricte : aucun projet entré en maturation spécifique, aucune nouvelle démonstration, simulation ou expérimentation. Aucun article, aucune dépense. Les travaux A/B/M-SLAB et main restent intacts. Autorisation distincte nécessaire pour lancer les projets ; le patrimoine et les pistes écartées restent consultables dans les originaux.
+
+État de la phase : séances et portefeuille terminés ; décision attendue sur autorisation/périmètre de maturation, les dépenses et validations matérielles restant distinctes.
