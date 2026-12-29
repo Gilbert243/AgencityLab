@@ -1,0 +1,350 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{times}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,booktabs,array,microtype,xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\G}{\mathcal G}
+\newcommand{\M}{\mathcal M}
+\newcommand{\Ssize}{\mathcal S}
+\newcommand{\SAT}{\operatorname{SAT}}
+\newcommand{\INDEX}{\textsc{Index}}
+\graphicspath{{figures/}}
+\title{Short Feasible Witnesses Can Require Linear Streaming Memory:\\
+Promised-Feasible Affine Slab Constraints in Two Dimensions}
+\author{Gilbert BEMWIZ}
+\date{29 December 2026}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\maketitle
+\begin{abstract}
+A parameter vector that realizes all requirements encountered so far need not preserve the information required to realize a later compatible requirement. We isolate this phenomenon in an exact one-pass search problem: rational affine slab constraints in two dimensions arrive sequentially, every full stream is promised feasible, and only an arbitrary feasible point at the end is required. For every horizon parameter $T$, an explicit family of $T+1$ slabs with common tolerance one and $O(\log T)$-bit coefficients admits a witness encoded in $O(\log T)$ bits, yet any uniform deterministic algorithm correct on the family must retain at least $T$ bits of persistent state. A randomized algorithm with fixed state capacity and failure probability at most $\delta<1/2$ needs at least $T[1-h_2(\delta)]$ bits by a one-way indexing argument. The geometric mechanism is a late constraint that separates the required outputs of distinct histories without making either history infeasible. We distinguish this search-under-promise result from earlier streaming lower bounds for affine approximation that decode a bit through feasibility versus infeasibility. We determine the exact uniform-relaxation thresholds of the construction, including different continuous and grid thresholds, and identify changes of contract that remove the obstruction. Exact computational checks and finite-model observations illustrate, but do not establish, the theorem. The result concerns information under a specified computational contract, not a universal law of learning, adaptation, or physical energy.
+\end{abstract}
+
+\noindent\textbf{Keywords:} streaming algorithms; continual learning; feasible witness; affine slabs; persistent memory; communication complexity; relaxation.
+
+\section{Introduction}\label{sec:intro}
+A sequential system can meet all its current constraints without retaining the distinctions that will determine its next feasible transformation. Consider a parameter setting that meets two different histories of requirements. The setting may be identical in both histories, although the sets of other valid settings differ. A later requirement can then demand different adjustments in the two cases. If neither earlier requirements nor an adequate summary are available, satisfaction of the current requirements does not by itself tell the system how to proceed.
+
+This observation raises an information question distinct from a question about time or batch optimization: is the size of a valid solution sufficient to bound the information that must be retained to produce a solution after an unknown continuation? Set-membership estimation, for example, represents information about the set of possible parameters rather than merely one estimate \cite{WalterPiet1990}. Continual learning distinguishes current performance from obligations accumulated over time. Knoblauch and Diethe's recent audit \cite{KnoblauchDiethe2026}, revisiting \cite{KnoblauchHusainDiethe2020}, explicitly asks in Section~6.4 whether affine slab constraints in continuous dimension at least two can force memory growth in a bit model. Their revised formulation emphasizes that the structure of the task family, not task count alone, drives memory requirements. It also explains why unrestricted real scalars are not meaningful finite-memory units.
+
+A particularly close antecedent exists in streaming approximation. Luo et al.\ \cite{LuoEtAl2015}, Section~VI and Theorem~2, establish a linear space lower bound for one-line approximation of a time series under a common maximum-error constraint. This is already a two-dimensional affine slab problem in parameter space. Their construction uses a late pair of observations to distinguish a feasible from an infeasible stream. Hence a linear lower bound for generic two-dimensional slabs is not new. It does not follow from that decision-based construction alone, however, that memory growth remains necessary when all relevant histories and continuations are feasible and the algorithm is required only to output some feasible point.
+
+We address this narrower question. We do not ask for an infeasibility decision, an optimal witness, a representation of the feasible region, or preservation of the full history. These obligations could impose additional demands. Instead, we require some witness on inputs guaranteed to have one. This eliminates the possibility of reading an encoded distinction merely from a negative feasibility decision.
+
+The main contribution is an explicit geometric family, called M-SLAB, that realizes this separation. The same eventual request is feasible after either value of a historical bit, but every valid answer reveals which value occurred. The family demonstrates a gap between the description length of \emph{one} feasible witness and the persistent state needed before the eventual request is known. An elementary one-way communication reduction then gives the information bound. The communication argument is classical; the specific promised-feasible search construction is the contribution here.
+
+Sections~\ref{sec:geometry}--\ref{sec:random} prove the deterministic and randomized bounds. Sections~\ref{sec:variants}--\ref{sec:relax} examine bounded coefficients, earlier results and exact relaxation boundaries. Finally, we report selected computational observations and delimit their significance.
+
+\section{Problem and memory model}\label{sec:model}
+An affine slab of tolerance $\varepsilon>0$ is a subset of a specified domain $\Theta\subseteq\R^d$ of the form
+\[
+C(\mathbf v,r;\varepsilon)=
+\{\theta\in\Theta:\lvert\mathbf v^\top\theta-r\rvert\leq\varepsilon\},
+\qquad \mathbf v\in\Q^d,\quad r\in\Q.
+\]
+For a history $H=(C_1,\ldots,C_t)$, let $\SAT(H)=\bigcap_{j=1}^t C_j$.
+A stream is \emph{promised feasible} if its final intersection is nonempty, hence every prefix is feasible as well. No correctness guarantee is required outside this promise.
+
+\begin{definition}[One-pass witness search]\label{def:contract}
+A single uniform algorithm processes the slabs one at a time in order, then outputs some $\theta\in\SAT(H)$. It may know the family and horizon in advance, but not the historical choices or the index encoded in the late request. It has no free access to earlier slabs after processing them. The total persistent state includes every history-dependent item accessible subsequently: retained parameters, auxiliary bits, readable outputs, caches, mutable configuration, data-dependent software state, and any accessible record of previous random choices. The public algorithm and constants independent of the history do not count as history storage.
+\end{definition}
+
+Persistent memory is measured in bits of an actual state representation. Local computation between elements is unrestricted, but information surviving to the next element is subject to the state budget. Thus unlimited computation after the prefix cannot recover distinctions that were not retained. Initially take capacity $B$ bits to mean at most $2^B$ possible persistent states. Other encoding conventions are considered in Section~\ref{sec:random}.
+
+We distinguish the domain $\Theta=\R^2$, with state measured in bits, from a prescribed finite grid $\Theta=\G_T$, where
+\[
+N=2T,\qquad
+\G_T=\{1,\ldots,N\}\times\{1,\ldots,N^2\}.
+\]
+The first setting requires global separation regardless of an algorithm's chosen output; the second additionally permits a bound on the state that cannot be carried by the grid-constrained parameter alone. Let $\M(T)$ denote worst-case total persistent bit capacity after $T$ history elements for an algorithm correct uniformly on the construction. Let $\Ssize(T)$ denote the length of an explicit encoding of a witness supplied by the construction, an existence upper bound rather than a restriction on arbitrary real outputs.
+
+\section{The geometric construction}\label{sec:geometry}
+
+\begin{theorem}[M-SLAB, exact deterministic model]\label{thm:main}
+For every integer $T\geq1$, there exists a family of streams of $T+1$ rational affine slabs in $\R^2$ with tolerance one and coefficients representable in $O(\log(T+1))$ bits, all with nonempty intersection, such that:
+\begin{enumerate}
+\item Every stream has a feasible witness in $\G_T$, encodable in $O(\log(T+1))$ bits.
+\item Every uniform deterministic algorithm satisfying Definition~\ref{def:contract} on the family needs at least $2^T$ distinct states after the $T$-slab history. Consequently $\M(T)\geq T$.
+\end{enumerate}
+The conclusion holds also when outputs must lie in $\G_T$. Requiring a feasible witness at each prefix does not weaken the bound.
+\end{theorem}
+
+\subsection{Parabolic points encode historical choices}
+Place $N=2T$ points on a parabola:
+\[
+p_k=(k,k^2),\qquad 1\leq k\leq N.
+\]
+For pair $j\in\{1,\ldots,T\}$ set
+\[
+a_j=2j-1,\qquad c_j=2j,\qquad m_j=\frac{a_j+c_j}{2}.
+\]
+The affine form $Q_j(x,y)=y-(a_j+c_j)x+a_jc_j$ vanishes at both $p_{a_j}$ and $p_{c_j}$, whose secant is the line $Q_j=0$. A history is specified by $s=(s_1,\ldots,s_T)\in\{0,1\}^T$. Set
+\[
+\sigma_j=(-1)^{s_j},\qquad F_j(x,y)=4Q_j(x,y)-4\sigma_j(x-m_j)-1.
+\]
+The form $F_j$ depends on $s_j$; $Q_j$ does not. Consider first the half-plane $F_j\geq0$. At the two points of pair $j$, $Q_j=0$ and $x-m_j=\pm1/2$, so
+\[
+F_j(p_{a_j+s_j})=1,\qquad F_j(p_{c_j-s_j})=-3.
+\]
+At points outside that pair,
+\[
+Q_j(p_k)=(k-a_j)(k-c_j)=(k-m_j)^2-\tfrac14 .
+\]
+Since $|k-m_j|\geq3/2$, $Q_j(p_k)-|k-m_j|\geq1/2$. Thus $F_j(p_k)\geq1$. Each historical half-plane admits every parabolic point except the unselected point of its own pair, and all $T$ selected points survive all historical half-planes. Every history and prefix is feasible.
+
+\subsection{Genuine common-tolerance slabs}
+The half-planes are not yet the claimed slabs. Take
+\[
+\mathcal B=[0,N]\times[0,N^2],\qquad M=40N^2+4N+4.
+\]
+All $p_k$ belong to $\mathcal B$. By the affine corner bounds, on $\mathcal B$,
+\[
+|Q_j|\leq2N^2,\quad |x-m_j|\leq N,\quad |F_j|\leq8N^2+4N+1<M.
+\]
+Replace each historical half-plane by
+\begin{equation}\label{eq:historical}
+\left|\frac{2F_j(x,y)}{M}-1\right|\leq1.
+\end{equation}
+This is equivalent to $0\leq F_j\leq M$. In $\mathcal B$ the upper bound is automatic, so the same selected points survive. Outside $\mathcal B$ we use only the global implication from the slab to $F_j\geq0$; we do not assert global equivalence of slab and half-plane. No box need be imposed on the solver's parameter domain.
+
+\subsection{The late request and separating geometry}
+After the $T$ historical slabs, reveal $i\in\{1,\ldots,T\}$ by appending the single, bit-independent slab
+\begin{equation}\label{eq:suffix}
+|8Q_i(x,y)|\leq1.
+\end{equation}
+The selected point $p_{a_i+s_i}$ satisfies this query because $Q_i=0$, and it satisfies all historical slabs. Every full stream is feasible for every $(s,i)$. Any feasible answer anywhere in $\R^2$ must satisfy
+\[
+Q_i(x,y)\leq \frac18,\qquad Q_i(x,y)\geq \sigma_i(x-m_i)+\frac14.
+\]
+Therefore
+\begin{equation}\label{eq:sign}
+\sigma_i(x-m_i)\leq-\frac18 .
+\end{equation}
+If $s_i=0$, every answer lies in $x\leq m_i-1/8$; if $s_i=1$, every answer lies in $x\geq m_i+1/8$. The answer sets are disjoint although both are nonempty. No particular optimizer or designated witness need be returned.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.75\linewidth]{fig01-construction.pdf}
+\caption{Separating geometry of pair $i$. Here $u=x-m_i$, and the common query bounds $Q_i$ between $-1/8$ and $1/8$. The colored subsets obey the respective historical inequality and query; other historical slabs can only shrink them. The selected parabolic points are indicated. Analytical illustration, not empirical data.}
+\label{fig:geometry}
+\end{figure}
+
+\subsection{Memory versus witness representation}
+Suppose two strings $s\neq s'$ resulted in the same state after the prefix. Choose an index $i$ where they differ and append the identical query \eqref{eq:suffix}. Determinism and state equality imply equality of outputs, contradicting \eqref{eq:sign}. Hence all $2^T$ histories require distinct states and $\M(T)\geq T$.
+
+The coefficients in \eqref{eq:historical} and \eqref{eq:suffix} are rational with numerators and denominators bounded polynomially in $T$. Each slab has $O(\log(T+1))$ bits of description. Each designated witness is a point of $\G_T$; one explicit encoding, indexing both coordinates from zero, uses
+\[
+w_T=\lceil\log_2N\rceil+\lceil\log_2(N^2)\rceil
+\]
+bits. This proves Theorem~\ref{thm:main}. Theorem~\ref{thm:main} measures state before the late request, not the representation of the final answer (Figure~\ref{fig:memory}).
+
+The family also has a matching-order upper bound. Store the $T$ historical bits and $O(\log(T+1))$-bit control state; return the selected point of the queried pair, or the selected point of pair 1 at a nonempty prefix. Input alternatives and queries can be identified from their coefficients using the public family. Thus $\Theta(T)$ total memory is necessary and sufficient up to constant factors on this exact family only, not on all streams of affine slabs.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.75\linewidth]{fig04-memory.pdf}
+\caption{Theoretical $T$-bit lower bound and the length of one explicit grid-witness encoding. The witness curve does not represent the memory cost of a solving algorithm. Neither curve measures physical energy.}
+\label{fig:memory}
+\end{figure}
+
+\begin{corollary}[Auxiliary memory on a finite alphabet]\label{cor:aux}
+If the retained parameter takes values in $\G_T$ and the state is $(\theta,I)$, then a fixed-capacity auxiliary representation needs at least
+\[
+\max\{0,\lceil T-\log_2(8T^3)\rceil\}
+\]
+bits in the worst case.
+\end{corollary}
+\begin{proof}
+There are at most $|\G_T|=N^3=8T^3$ possible retained parameter values. With $B_{\mathrm{aux}}$ auxiliary bits there are at most $|\G_T|2^{B_{\mathrm{aux}}}$ states, which must be at least $2^T$ by Theorem~\ref{thm:main}.
+\end{proof}
+The alphabet restriction is essential. Existence of a short witness does not bound the alphabet of all permitted parameter representations. An unrestricted exact real scalar could encode a whole finite history; in a bit model its encoding consumes memory. Embedding the construction in a higher dimension by ignoring additional coordinates is immediate, but memory carried in those coordinates must still be counted.
+
+\section{Randomized lower bound}\label{sec:random}
+\begin{theorem}[Bounded-error bit capacity]\label{thm:random}
+Let $0\leq\delta<1/2$. A one-pass randomized algorithm with fixed persistent state capacity $B$ bits, correct with probability at least $1-\delta$ on every constructed promised stream, must satisfy
+\begin{equation}\label{eq:random}
+B\geq T[1-h_2(\delta)],\qquad
+h_2(t)=-t\log_2 t-(1-t)\log_2(1-t)
+\end{equation}
+with $h_2(0)=h_2(1)=0$. The result also holds under success probability at least $1-\delta$ averaged over independent uniform histories and request indices, and allows public randomness independent of the input.
+\end{theorem}
+\begin{proof}
+Let $S$ be uniform on $\{0,1\}^T$, $J$ independently uniform on $\{1,\ldots,T\}$, and $R$ public randomness independent of $(S,J)$. Let $Z$ be the persistent state after the prefix; private randomness affects its distribution. After request $J$, the algorithm uses $(Z,R,J)$ and independent fresh coins. On a correct output, \eqref{eq:sign} identifies $S_J$; decode other outputs arbitrarily. This is the classical one-way \INDEX{} problem \cite{KremerNisanRon1999}, with average bit error at most $\delta$.
+
+For each bit $j$, a Bayes estimator of $S_j$ given $(Z,R)$ has error $e_j$ no greater than that of the randomized decoder, so $\frac1T\sum_j e_j\leq\delta$. Binary Fano's inequality, subadditivity of conditional entropy and concavity of $h_2$ give
+\[
+H(S\mid Z,R)\leq \sum_j H(S_j\mid Z,R)
+\leq\sum_j h_2(e_j)\leq T h_2(\delta).
+\]
+Since $H(S\mid R)=T$,
+\[
+T[1-h_2(\delta)]\leq I(S;Z\mid R)\leq H(Z\mid R)\leq B ,
+\]
+proving \eqref{eq:random}.
+\end{proof}
+On a finite parameter alphabet one may subtract $\log_2|\G_T|$ from this lower bound on total state to obtain a nonnegative auxiliary bit bound.
+
+If the state is a binary string of maximum length $B$ whose length is freely observable, there are at most $2^{B+1}-1$ strings; the randomized bound becomes $\log_2(2^{B+1}-1)\geq T[1-h_2(\delta)]$. The deterministic exact conclusion still gives integer $B\geq T$. A prefix-free code of expected length at most $B$ satisfies the entropy bound used above. For non-prefix-free variable length with mean $\mu$, conditioning on length and using the maximum entropy of a nonnegative integer of a given mean yields
+\[
+H(Z\mid R)\leq\mu+\log_2(e(\mu+1)).
+\]
+Thus linear growth persists for fixed $\delta<1/2$, but the fixed-capacity constant cannot be asserted unchanged under every representation. History-dependent random state cannot be counted as independent public randomness.
+
+
+\section{Bounded coefficients and precision}\label{sec:variants}
+The construction uses finite rational coefficients. It can further use uniformly bounded labels and normals, preserving tolerance one and global separation.
+
+\begin{proposition}[Bounded coefficients]\label{prop:bounded}
+After changing coordinates to $(u,v)=(x/N,y/N^2)$, there exists a family of $T+2$ tolerance-one slabs with uniformly bounded labels and normals of Euclidean norm less than one, and rational encodings of $O(\log(T+1))$ bits, having the same separation and memory lower bounds.
+\end{proposition}
+\begin{proof}
+Use the historical slabs \eqref{eq:historical} in normalized coordinates. Replace \eqref{eq:suffix} by
+\begin{equation}\label{eq:double}
+\left|\frac{2(1+8Q_i)}{L}-1\right|\leq1,\qquad
+\left|\frac{2(1-8Q_i)}{L}-1\right|\leq1,
+\quad L=64N^2+16.
+\end{equation}
+They imply $1\pm8Q_i\geq0$ globally and hence $|Q_i|\leq1/8$. On $\mathcal B$, $|1\pm8Q_i|\leq16N^2+1<L$, and both admit the designated point. The historical normal in $(u,v)$ is
+\[
+\left(-\frac{8N(a_j+c_j+\sigma_j)}{M},\frac{8N^2}{M}\right)
+\]
+whose component magnitudes are less than $0.4$ and $0.2$. The corresponding bounds for each query are $0.5$ and $0.25$. All normal norms are thus less than one, labels are uniformly bounded, and the encodings require $O(\log(T+1))$ bits. Separation follows by \eqref{eq:sign} and the invertible coordinate change.
+\end{proof}
+These normals are not necessarily of norm exactly one. Independent normalization would change the tolerance.
+
+An exact dyadic variant takes $N$ to be the least power of two at least $2T$, keeps only the $2T$ points used in the historical pairs, and sets $M=L=128N^2$ for the two-query-slab construction. The same corner estimates and inequalities apply. The normalized witness coordinates and all coefficients and labels are then dyadic with $O(\log(T+1))$ bits: the precision grows logarithmically, rather than remaining fixed as the horizon grows. The relaxation thresholds below use the relevant adjusted constants in this variant.
+
+To express the construction as affine fitting with an intercept, define $A_j=Q_j-\sigma_j(x-m_j)-1/4$, $G_i^\pm=1/8\pm Q_i$ and $D=16N^2+16$. Use $|2A_j/D-1|\leq1$ and $|2G_i^\pm/D-1|\leq1$. The lower constraints give exactly the historical half-planes and query interval; the upper bounds preserve the designated points by the box estimates. In coordinates $X=x/N$, $Y=2y/D$, the coefficient of $Y$ is 1 or $-1$, the latter sign being reversed without changing the absolute value. This gives affine constraints with common intercept coefficient and uniformly bounded remaining coefficients and labels, without imposing strictly increasing observation abscissae.
+
+\section{Relation to prior results}\label{sec:related}
+The separation of valid witness sets by a common query, rather than a feasibility decision, is the central distinction from earlier constructions.
+
+\paragraph{One-line approximation.} Luo et al.\ \cite{LuoEtAl2015} use two parameters (slope and intercept), slabs of common tolerance, and strictly increasing data abscissae. Their reduction uses an additional pair of observations determined by an index. The full intersection is empty for one bit and nonempty for the other. Returning a valid answer or correctly declaring infeasibility solves the indexing problem in their reduction. In our promised-feasible search problem, the feasibility decision on all inputs is trivially affirmative.
+
+There is a specific difficulty in directly adapting their gadget. For a historical index, the two alternatives in the Luo construction are translated parallel slabs and their intervals of projection onto their common normal overlap. Let $C$ be the convex intersection of the common constraints and common convex continuation. If $C$ intersects both alternatives, its projection onto the normal is an interval meeting both overlapping intervals. Three pairwise-intersecting intervals have a common point. Thus the completed feasible sets would intersect. Simply modifying the common suffix of that parallel-normal gadget cannot create two nonempty, disjoint answer sets. In contrast, our historical normals depend on the bit; their opposite inclinations relative to the common query give \eqref{eq:sign}. This is an obstruction to direct reuse of that specific gadget, not a proof that no other reduction could strengthen the earlier theorem. We claim neither the first streaming lower bound for two-dimensional slabs nor certified priority over all literature.
+
+\paragraph{Continual learning and streaming optimization.} Knoblauch and Diethe's revised weak-optimality contract \cite{KnoblauchDiethe2026} replaces the stronger definition in \cite{KnoblauchHusainDiethe2020}; the audit establishes costly historical distinctions for expressive families while identifying structured families with small states. Our result addresses the promised-feasible witness-only special case of the question raised in their Section~6.4. An algorithm meeting their stronger weak-optimality contract must solve our instances, but our proof does not require invariance under equivalent task descriptions. In other antecedents, low-dimensional linear programming in streaming and distributed models \cite{AssadiKarpovZhang2019}, multipass lower bounds \cite{GuhaMcGregor2008}, geometric query and region approximation \cite{BishnuEtAl2018}, linear prediction in growing dimension \cite{DaganKurShamir2019}, and memory bounds for statistical continual learning \cite{ChenPapadimitriouPeng2022} establish related information costs. They differ in objective, answer obligations, precision or statistical task contract. A bound for retaining a region, for optimizing a function, or for deciding feasibility outside the promise is not automatically a bound for outputting any feasible point under the promise. Our contribution uses classical one-way communication, not a new indexing lower bound.
+
+\section{Exact relaxation boundaries}\label{sec:relax}
+Keep the stream family and exact feasibility promise unchanged but allow every tolerance-one slab to be satisfied at an enlarged tolerance $1+\eta$, $\eta\geq0$. Use original constants $N=2T$, $M=40N^2+4N+4$, $L=64N^2+16$.
+
+\begin{theorem}[Sharp family-specific thresholds]\label{thm:relax}
+For continuous parameters, the single-query and two-query-slab variants have thresholds
+\[
+\eta_1=\frac1{M+1},\qquad \eta_2=\frac2{2M+L}.
+\]
+Below the corresponding threshold, the separation and the deterministic and randomized bounds of Theorems~\ref{thm:main} and \ref{thm:random} persist. At and above it, a history-independent output suffices for this family, with $O(\log(T+1))$ persistent state. For grid outputs, the corresponding threshold for either variant is $\eta_G=6/M$.
+\end{theorem}
+\begin{proof}
+The relaxed historical slab implies $F_i\geq-\eta M/2$, hence $\sigma_i(x-m_i)\leq Q_i-1/4+\eta M/8$. In the single-query variant the query bounds $Q_i\leq(1+\eta)/8$, giving
+\begin{equation}\label{eq:relax1}
+\sigma_i(x-m_i)\leq -\frac18+\frac{\eta(M+1)}8.
+\end{equation}
+The double query bounds $|Q_i|\leq1/8+\eta L/16$, hence
+\begin{equation}\label{eq:relax2}
+\sigma_i(x-m_i)\leq -\frac18+\frac{\eta(2M+L)}{16}.
+\end{equation}
+Negative right sides enforce disjoint answer sets, giving the same lower-bound argument.
+
+At the respective continuous threshold, take $x=m_i$ and
+\[
+y=(a_i^2+c_i^2)/2+q,\qquad
+q=\begin{cases}
+(1+\eta_1)/8 &\text{single query},\\
+(1+\eta_2 L/2)/8 &\text{double query}.
+\end{cases}
+\]
+Then $Q_i=q$ and $F_i=4q-1=-\eta M/2$ independent of the historical sign. The relaxed single query holds at its upper boundary. In the double query $1-8q=-\eta_2 L/2$ and $1+8q<L$, so both relaxed slabs hold. For $j\neq i$, the two endpoints of pair $i$ satisfy $F_j\geq1$ regardless of the historical bit at $j$. By affineness the midpoint has $F_j\geq1$, and the vertical displacement by $q>0$ adds $4q$. All upper historical bounds follow from the point belonging to $\mathcal B$ ($q<1/4$ and the midpoint lies more than $1/4$ below the upper boundary). This gives a common witness at the threshold. Monotonicity of enlarged tolerance extends this to larger $\eta$.
+
+For grid outputs below $6/M$, either query enforces $|Q_i|<1$: use $(1+6/M)/8<1$ or $1/8+6L/(16M)<1$, since $L/M<2$. The form $Q_i$ is integer-valued on the grid, hence $Q_i=0$. The difference $x-m_i$ is a nonzero half-integer; one of the opposite signs gives $F_i\leq-3<-\eta M/2$. No grid point can satisfy both opposite-bit streams. At $6/M$, the fixed endpoint $p_{a_i}$ satisfies the query and all other historical slabs exactly. Its value of $F_i$ is either 1 or $-3$, the latter now allowed. Thus a common grid witness exists.
+
+The history-independent threshold witnesses are computable by the public index with $O(\log(T+1))$ persistent state. For the prefix-output requirement, the algorithm may return the common relaxed witness of pair 1 during the historical part, then that of the requested pair as soon as the query begins; the double-query witness satisfies both query slabs already. No historical bits need be stored.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.76\linewidth]{fig02-thresholds.pdf}
+\caption{Analytical thresholds for uniform relaxation in this family with the original $M,L$. Below the relevant curve, opposite-bit answer sets are disjoint; at the curve there is a common answer. These are family-specific mathematical boundaries, not physical measurements or universal phase transitions.}
+\label{fig:threshold}
+\end{figure}
+All three thresholds scale as $\Theta(T^{-2})$ with the given constants. The normalized witness residual margins also decrease with $T$. At a fixed positive relaxation the constructed obstruction eventually disappears. This neither proves nor rules out lower bounds for other approximate families; no universal lower bound at fixed robustness margin or fixed numerical precision follows.
+
+\section{Contracts that remove the obstruction}\label{sec:boundaries}
+\paragraph{Intervals and aligned boxes.} In one dimension a current feasible point may be projected onto the arriving interval. Under the promise of nonempty cumulative intersection, if the old point lies outside the new interval, the approached endpoint lies between it and a common feasible point, hence remains in the earlier intersection. Coordinatewise projection gives the same argument for axis-aligned boxes. No persistent history beyond the feasible parameter and elementary control state is required, a case already known in \cite{KnoblauchDiethe2026}.
+
+\paragraph{Directions, finite alphabet and precision.} For a fixed finite list of slab directions, retain the largest required lower bound and smallest required upper bound in each direction. With fixed precision and $m$ directions, $O(m\ell)$ bits for bounds encoded in $\ell$ bits suffice, in addition to the witness and update computation. For a fixed finite alphabet of $K$ candidate witnesses, retaining a $K$-bit mask of surviving points gives state independent of horizon. For a compact domain with radius $R_0$, bounded normal magnitudes $C_0>0$, and allowed residual slack $\eta>0$, a finite net of radius $\eta/C_0$ gives a nearby relaxed witness to every exact witness. A standard covering net has order $O((1+R_0 C_0/\eta)^d)$ points for fixed $d$; its surviving-point mask, tests and encoding still consume resources. No unbounded linear growth at fixed positive slack follows for our family.
+
+\paragraph{One violation, anticipation and replay.} Allowing violation of one historical slab removes the separation of this family: return the endpoint $p_1$ at a nonempty historical prefix, and $p_{a_i}$ upon the query. All other historical slabs and queries hold exactly. This is not the same as allowing a probability of algorithmic failure. If $i$ is known before the history, only $s_i$ and small control state are needed. A selective read of the $i$th slab, or a second pass after the index is known, likewise permits $O(\log(T+1))$ local state on this particular family. The archive, time, and communication required for replay must be accounted for separately. These are not upper bounds for arbitrary slab streams.
+
+\section{Computational checks and finite-model observations}\label{sec:checks}
+The analytic proof establishes the continuous result. Computation supplies reproducibility checks and illustrates the distinction between an information obstacle and failures under different constraints. The versioned programs and raw records are identified in Section~\ref{sec:availability}.
+
+\paragraph{Exact construction checks.} The historical benchmark enumerates 510 histories, 3,586 suffixes, 7,172 designated-witness checks, 1,552,592 grid-point visits, and 11,709,264 historical and an equal number of query constraint evaluations, with no discrepancies. These counts refer to nested checks, not independent systems. Independent integer checks verified the corner bounds and designated points over larger finite ranges. A compact rational verification supplied with publication preparation (\texttt{verify\_small.py}) reported 5,712 selected-witness checks, 5,984 rational threshold checks, and 272 opposite-sign grid checks for $T\leq16$, with no discrepancy. None of these finite checks proves the theorem on the entire plane.
+
+\paragraph{Distinctions in the finite information instrument (L1).} L1 computes how histories can share messages at a fixed prefix with a finite library of future queries: the histories in a group must admit a common witness for each query on those histories for which that query is promised feasible. The minimum partition is a static communication quantity, not automatically a memory bound for an online encoder. Its decoder table and cost of preparation can exceed the nominal message size.
+
+The archived observation campaign used 128 new scenarios from four families, six prefixes and two query libraries, yielding 1,536 finite contracts. Of these, 1,508 had exactly computed partition optima and 28 had no eligible histories. The current witness, chosen by a fixed minimum-index rule, alone sufficed as a message in 1,210 eligible contracts. Comparing successive eligible prefixes suggested 286 decreases in class counts, 61 with unchanged history count. Re-examination showed that 225 decreases removed eligible histories; the other 61 lost promised history/query cells. All 286 disappeared under comparisons restricted to common histories and a common promise. On such a promise, appending requirements only shrinks the witness sets; a grouping valid after shrinkage was valid before it, so the minimum partition cannot decrease under those assumptions. Fifty-five class increases remained with histories and promised cells unchanged. A reduction obtained by removing an obligation is not an information saving on the same problem.
+
+\paragraph{Distinguishing information from action horizon (L2).} A separate finite dynamical model uses integer configurations with atomic coordinate changes, local memory limits, and explicit external archives. This model does not prove the general streaming result. A post-observation paired diagnostic starts at $q=(r,r)$ with an earlier requirement either $q_1=r$ or $q_2=r$, and zero write horizon at that first step. The new demand is $q_1+q_2=2r+\Delta$, each atomic write changing just one coordinate by one unit. At horizon $H=\Delta$, the unique joint target is $(r,r+\Delta)$ or $(r+\Delta,r)$ respectively, reachable monotonically without violating the earlier requirement. A policy retaining only $q$ cannot distinguish the pair; one bit identifying the earlier axis suffices for this special family. At $H=\Delta-1$, even the new demand alone is inaccessible since each write increases the sum by at most one: no additional memory solves the horizon failure.
+
+The diagnostic used 96 scenarios crossing grid sizes $\{6,8,10,12\}$, $r\in\{2,3\}$, $\Delta\in\{1,2,3\}$, two horizons and two retained-axis requirements. Of the 48 sufficient-horizon cases with unlimited local memory, the parameter-only policy attained 24 joint successes, an approximate policy 36, and exact full-history and archive policies 48 each. In all 48 shorter-horizon cases, none could produce a joint solution. Table~\ref{tab:paired} includes policy groups and local memory limits. 
+
+\begin{table}[t]
+\centering
+\caption{Joint successes out of 48 L2 adequate-horizon scenarios. A zero can reflect a capacity violation rather than failure to find an attainable path; the insufficient horizon yields zero joint successes.}
+\label{tab:paired}
+\begin{tabular}{lrrr}
+\toprule
+Policy & Unlimited & 64 bits & 128 bits\\
+\midrule
+Parameters only &24&24&24\\
+Approximate &36&36&36\\
+Full, summary, limited, redundant (each)&48&0&48\\
+Exact region &48&12&36\\
+Adaptive &48&12&48\\
+Archive, archive-limited (each)&48&48&48\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig03-observation.pdf}
+\caption{Historical finite-model observations. Left: all 286 apparent decreases in L1 classes involved changes in the eligibility or feasibility promise, disappearing under common-promise comparison. Right: matched L2 diagnostic with sufficient ($H=\delta$ in the archived figure, denoted $\Delta$ in the text) or insufficient ($H=\delta-1$) write horizon and unlimited local capacity. Archive storage is external; approximate failures are not all information-theoretic. No physical measurements are represented.}
+\label{fig:observations}
+\end{figure}
+The approximation policy's 36/48 does not certify an information-theoretic insufficiency: its masks can distinguish histories while its planner selects the same unsuitable path. Archive success under 64 local bits is not success under 64 total bits. The relevant external archive reaches 69 bits with 1,776 bits reread across the 48 sufficient second stages. Independent replay recorded 136,250 checks of 2,880 sequences and 5,760 records, without divergence. These are related model configurations and policy runs, not independent physical experiments. Logical counts do not measure heap usage, seconds or joules.
+
+\section{Discussion and limitations}\label{sec:discussion}
+Feasibility concerns whether a solution exists. Information sufficiency concerns whether the available state contains the distinctions needed to select one. Operational reachability concerns whether an admissible transformation, with the available action and time resources, can realize it. Our theorem isolates the second distinction under a promise about the first, with no intermediate path restriction. The paired diagnostic illustrates why access to more information cannot fix every operational failure.
+
+M-SLAB is a family-specific worst-case separation rather than a law that memory always grows with the number of requirements. We have not established a lower bound at fixed positive relaxation and fixed numerical precision or on general adaptation tasks. The result uses an explicit bit model and one pass without free replay; it supplies neither a new learning algorithm nor a demonstrated industrial memory saving. It does not quantify computational work or physical energy. An affine calibration protocol (L3) in the research archive remains unexecuted; no laboratory result is claimed. A physical application would require a verified parameter and noise model, realistic mapping of historical demands, action limits, and complete resource accounting.
+
+The distinction between present function and information needed for subsequent changes is important in established fields such as set-membership estimation, active diagnosis, dual control, and supervisory control. Transformational supervisor synthesis \cite{ThuijsmanReniers2022}, for example, is an existing framework for evolving discrete-event systems; its subsequent correction \cite{ThuijsmanReniers2023Correction} revises the reported empirical efficiency comparison. We do not claim a new general theory of reconfiguration. A narrower question for further investigation is whether under a verified operational contract, distinctions needed for later transformations can be identified or acquired more economically than retaining an unrestricted history. This is a conditional direction, not a result of the present paper.
+
+\section{Reproducibility and availability}\label{sec:availability}
+The research archive preserves the construction, exact checks, instrument contracts, observation code and raw records, including unsuccessful and ineligible runs:
+\begin{itemize}
+\item \href{https://github.com/Gilbert243/AgencityLab/tree/33847a6f231605d2244bc24c24c1241f7630b5f4/research/systems-hybrids/requalification-phenomenes-fondamentaux/recherche-contributions-originales/qualification-m-slab/}{Mathematical and information-theoretic qualification (33847a6)}: proofs, encoding and relaxation analysis, scripts and results in \texttt{reproductibilite/}.
+\item \href{https://github.com/Gilbert243/AgencityLab/tree/b91c2dda859ee40106d611aa8f7259f4c1350987/research/systems-hybrids/requalification-phenomenes-fondamentaux/recherche-contributions-originales/qualification-m-slab/laboratoires/}{Instrument contracts and qualification (b91c2dd)}: L1 and L2, independent audit programs and output records; L3 protocol only.
+\item \href{https://github.com/Gilbert243/AgencityLab/tree/09c3ba22720e9f22c10f41a276b79dd316938d98/research/systems-hybrids/requalification-phenomenes-fondamentaux/recherche-contributions-originales/qualification-m-slab/campagnes/observation-001/}{Observation campaign (09c3ba2)}: preregistered initial scenarios, raw traces, exact outputs, post-observation paired diagnostic and independent audits. The diagnostic is not a preregistered independent confirmation.
+\item \href{https://github.com/Gilbert243/AgencityLab/tree/4172548a5b05e2c25d096f050f891026f586a372/research/systems-hybrids/requalification-phenomenes-fondamentaux/recherche-contributions-originales/qualification-m-slab/preparation-publication/}{Figure sources and rational checks (4172548)}: scripts generating analytical figures and reaggregating finite observations from historical artifacts.
+\end{itemize}
+The accompanying reproducibility notes identify commands, environments and paths. No theorem here depends on an empirical measurement.
+
+\section{Conclusion}
+A short feasible witness is not necessarily an adequate summary of a feasible history. The M-SLAB construction separates witness size from the memory of a uniform one-pass algorithm in constant dimension, without objective optimization or infeasible adversary inputs. The distinguishing feature is that the same late request requires disjoint nonempty answer sets after opposite historical choices. Exact relaxation thresholds and structured counterexamples delimit the claim. The result specifies one rigorous informational obstacle to sequentially realizing compatible demands, not a universal property of evolving systems.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
