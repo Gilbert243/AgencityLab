@@ -76,3 +76,11 @@ Mandat distinct de la constitution initiale et de toute recherche particulière.
 - J17 : limite stricte : aucun projet entré en maturation spécifique, aucune nouvelle démonstration, simulation ou expérimentation. Aucun article, aucune dépense. Les travaux A/B/M-SLAB et main restent intacts. Autorisation distincte nécessaire pour lancer les projets ; le patrimoine et les pistes écartées restent consultables dans les originaux.
 
 État de la phase : séances et portefeuille terminés ; décision attendue sur autorisation/périmètre de maturation, les dépenses et validations matérielles restant distinctes.
+
+
+## Phase 1bis — dernier arbitrage génératif (29 décembre 2026)
+
+- J18 : mandat explicite de confrontation des cinq productions de découverte ; archive brute 51aa5f35db3f7e06ba67fd0a6398f006b0cfa213, distincte de la compilation préparatoire d'autres rapports.
+- J19 : trois perspectives complémentaires originales conservées avant synthèse de coordination ; [C02](../16-CONFRONTATION-GENERATIVE/C02-RAPPORT.md) confronte chaque provenance et génère cinq interrogations, sans résultat imposé.
+- J20 : [portefeuille actualisé](../10-PORTEFEUILLE-DE-PROJETS/PORTEFEUILLE-APRES-C02.md) propose P04 direction centrale multigrandeurs, extension substantielle de P01 et P03, P02 enrichi et conditionnel. E demeure transcription transversale et ouverte si interrogation indépendante.
+- J21 : la formule historique de l'agencité n'est ni réévaluée ni imposée, les recherches historiques A/B/M-SLAB non réactivées ; aucune expérience, simulation, campagne particulière, dépense, nouvelle démonstration ou article. Décision de direction nécessaire avant engagement de la maturation.

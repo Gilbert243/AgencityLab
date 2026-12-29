@@ -1,6 +1,6 @@
 # Structuration dynamique des systèmes — programme de recherche fondamentale
 
-**Direction scientifique : Ir Gilbert BEMWIZ | 29 décembre 2026 | Phase 1 : séances indépendantes et confrontation achevées**
+**Direction scientifique : Ir Gilbert BEMWIZ | 29 décembre 2026 | Phase 1bis : confrontation générative et portefeuille révisé achevés**
 
 Ce programme étudie comment des systèmes matériels, vivants, computationnels et hybrides acquièrent, mobilisent et transforment les mécanismes qui structurent leur dynamique. Il ne préjuge ni d'une théorie particulière ni d'une grandeur universelle. Les travaux A, B, M-SLAB et les autres recherches restent indépendants.
 
@@ -26,3 +26,8 @@ Ce programme étudie comment des systèmes matériels, vivants, computationnels 
 | [Portefeuille de projets candidats](10-PORTEFEUILLE-DE-PROJETS/PORTEFEUILLE-20261229.md) | Trois directions conditionnelles, objections, ressources, réserves, critères d'arrêt |
 
 **État** : phase 1 achevée le 29 décembre 2026. Quatre séances distinctes, G05/G06 absorbées si pertinentes. Les projets sont proposés après C01, mais leur maturation approfondie et toute campagne de simulation, démonstration, expérimentation ou publication ne sont pas encore engagées. Aucune découverte revendiquée. Les résultats externes documentés ne sont pas des observations matérielles de notre équipe.
+
+
+## Actualisation après confrontation générative C02
+
+[Confrontation des cinq productions](16-CONFRONTATION-GENERATIVE/README.md) achevée. [Portefeuille révisé proposé à la maturation](10-PORTEFEUILLE-DE-PROJETS/PORTEFEUILLE-APRES-C02.md) prévaut pour l'arbitrage actuel : quatre projets conditionnels SD-P04 (central), SD-P01 et SD-P03 (complémentaires), SD-P02 (collectif) ; variété transversale. C01 reste historique. Aucune maturation propre ni expérimentation lancée.
