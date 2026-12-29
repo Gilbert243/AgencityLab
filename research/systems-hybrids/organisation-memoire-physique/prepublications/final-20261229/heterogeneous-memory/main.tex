@@ -1,0 +1,334 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{times}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx,xcolor}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Hcal}{\mathcal H}
+\newcommand{\Dcal}{\mathcal D}
+\newcommand{\one}{\mathbf 1}
+\title{Limits of Reassignment in Heterogeneous Binary Memories: Static Blackwell Domination and the Role of Decision Deadlines}
+\author{Gilbert BEMWIZ}
+\date{}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\maketitle
+\begin{abstract}
+Heterogeneous memory can distribute reliable storage across data and time. Does the ability to change this distribution confer a decision advantage even if no new information enters the memory? We study native binary symbols subject to independent symmetric Markov flips, with a fixed number of stronger cells, freely chosen initial placement, and prescribed cost-free reassignment that preserves the possibly corrupted symbols. For any single terminal read, we construct a labeled random static placement that Blackwell-dominates the experiment induced by an arbitrary time-varying placement. The construction preserves the product of two retention correlations along an exchange, mixes its endpoints with a hyperbolic weight, and applies an input-independent joint sign flip. It implies that every fixed finite decision problem with any joint prior and scalar expected utility admits an optimal deterministic static placement. A separate exchange-convexity argument reduces an additive objective at several known deadlines to schedules constant between deadlines, provided decisions use only contemporaneous readings and never affect storage. A two-symbol example then gives a strict gain from changing placement at a deadline (74\% versus 71\%); a separate example distinguishes scalar expected utility from simultaneous guarantees. Archived numerical checks corroborate the finite-channel identities and their decision-theoretic consequences but do not constitute physical validation. The results delimit the value of changing organization in an idealized retention model, not a universal limit on adaptive memory.
+\end{abstract}
+
+\section{The problem: change in organization versus value of change}
+A memory with heterogeneous retention offers an organizational choice: which symbols should occupy the more persistent storage, and for how long? That question is not exhausted by a comparison of cell error rates. In contemporary memory engineering, retention can be traded against write latency or energy; heterogeneous STT-RAM designs with refresh \cite{sun2011}, dynamically configured retention \cite{kuan2019}, approximate storage \cite{sampson2013}, and bitwise resource allocation for estimation \cite{kern2022} exemplify different ways of making storage quality depend on application requirements. These designs address important mechanisms outside the mathematical contract studied here, in particular writes, refresh, migration overhead and changing workloads.
+
+The scientific question motivating this work is narrower and precedes architecture optimization: \emph{does the freedom to move data among retention classes itself improve the information available for an eventual decision, even in the absence of feedback, rewriting and switching costs?} It would be plausible to protect different symbols in succession, on the grounds that spreading reliability across time might protect multiple aspects of an input. But decisions need not treat bits independently. A requested parity, a classification, an asymmetric loss, or a decision under a correlated prior can respond nontrivially to simultaneous changes in reliabilities. An allocation rule proved for independent symbol recovery cannot resolve the general question.
+
+The distinction between what a system can change and what it gains by changing matters for design. If the answer is negative even when moving is free, a nonnegative migration cost cannot rescue a move for that fixed terminal objective under otherwise identical conditions. If the answer changes when there are several deadlines, forbidding all reorganization would be equally unjustified. The task here is thus to compare the \emph{experiments} that the memory produces, rather than infer utility from a physical or informational scalar without a decision contract.
+
+Comparison of experiments is classical: Blackwell's order compares opportunities for decision, not merely a chosen communication figure of merit \cite{blackwell1951,blackwell1953,rauh2017}. Pairwise exchange rounding is also classical \cite{ageev2004}, as is the diagonal action of binary noise on Fourier characters \cite{odonnell2014,mossel2010}. These tools are useful precisely because they separate the specific question from more general claims about intelligence, adaptation, or information. Our results use them as established machinery. The specific synthesis developed below is the construction of a garbling identity for heterogeneous exponential retention and its implications for allocating a fixed number of reliable cells over time. We do not claim priority for comparison of experiments, exchange rounding, allocation by bit importance, or static graph optimization.
+
+The paper contributes three statements with distinct scope:
+\begin{enumerate}
+\item For a \emph{single terminal reading}, a revealed random static placement dominates every prescribed moving schedule in the Blackwell order. An optimal static placement for any fixed scalar decision objective consequently exists.
+\item For separate decisions at known deadlines, an independent convexity proof shows that an optimal prescribed schedule may be taken constant between deadlines, under additive utility and contemporaneous-only reading.
+\item These results have sharp conceptual boundaries. Reassignment can strictly improve a multi-deadline objective; at a single deadline, deterministic time sharing can improve a minimum of separate task guarantees. Neither observation contradicts the terminal scalar theorem.
+\end{enumerate}
+The emphasis is on what follows from a specified model and what does not. The present study does not establish an energy saving in a device, a universal law of memory, a coding theorem, or an advantage for closed-loop adaptive control.
+
+\section{Model and epistemic scope}
+Let $X=(X_1,\ldots,X_n)\in\{-1,+1\}^n$ denote an initialized vector of native binary symbols with arbitrary joint prior $\pi$. At every instant exactly $k\in\{0,\ldots,n\}$ positions occupy the stronger retention class. Let $\lambda_s$ and $\lambda_w$, with $0\leq\lambda_s\leq\lambda_w<\infty$, be the corresponding symmetric flip rates, in reciprocal time units. Conditional on the known assignment, the errors of distinct symbols are independent. A measurable schedule $S(t)\subseteq[n]$, $|S(t)|=k$, for $0\le t\le T$, is prescribed independently of $X$ and of all noise realizations. The initial assignment is unconstrained. Reassignment carries the current possibly corrupted symbol and its identity into the new retention class without adding errors, changing the symbol, obtaining information, or incurring a modeled cost. The contract excludes redundancy, recoding, error correction, recomputation, refresh, rewriting, feedback and side information from the retention process.
+
+These are assumptions about a model of storage, not assertions that all devices, including magnetic memories, behave this way. Thermal two-state systems can motivate exponential retention; physical coupling can introduce correlations, and real migration can itself consume energy and change error processes. A measured memory must be checked against the model separately. The rates and durations below are not energy measurements.
+
+\subsection{The retention experiment}
+Write
+\[
+h_i=\int_0^T \one_{\{i\in S(t)\}}\,dt,\qquad \sum_i h_i=kT.
+\]
+Under a symmetric flip process of time-dependent rate $\lambda(t)$, the conditional mean of a sign at time $T$ is its initial sign times $\exp(-2\int_0^T\lambda(t)\,dt)$. This follows by solving the two-state forward equation for the difference of conditional probabilities, whose derivative is $-2\lambda(t)$ times that difference. Thus the correlations at the terminal horizon are
+\begin{equation}
+\rho_i(h_i)=\exp[-2\lambda_w T+2(\lambda_w-\lambda_s)h_i].
+\label{eq:rho}
+\end{equation}
+The transition kernel for the full final reading $Y$ is
+\begin{equation}
+K_h(y\mid x)=2^{-n}\prod_{i=1}^n(1+\rho_i(h_i)x_i y_i).
+\label{eq:channel}
+\end{equation}
+In this model, at a single horizon, interval order is immaterial given the strong residence vector $h$. This fact alone does not prove that a static placement is optimal; an interior vector might still offer a more useful joint experiment.
+
+The feasible residence domain is the scaled hypersimplex
+\begin{equation}
+\Hcal_{k,T}=\{h\in[0,T]^n:\ \one^\top h=kT\}.
+\label{eq:polytope}
+\end{equation}
+For $T>0$, its vertices are $T\one_S$, $|S|=k$. If at least one coordinate is fractional, the fixed sum requires at least two; moving those coordinates oppositely until one reaches a boundary expresses the vector as a convex combination of points with fewer fractional coordinates. Recursively, every vector in \eqref{eq:polytope} is a convex combination of vertices. Conversely, allocating the corresponding fractions of $T$ to each static vertex implements this combination. A vertex is one placement held throughout retention. When $T=0$, $k=0$, $k=n$, or $\lambda_w=\lambda_s$, the relevant comparison assertions are immediate.
+
+\subsection{Decision quality rather than a selected bit score}
+Let $\Dcal$ be a finite nonempty action set, with arbitrary finite real utility $u(d,x)$. Given a single read, the optimal expected utility is
+\begin{equation}
+V_{\pi,u}(h)=\sum_y\max_{d\in\Dcal}\sum_x \pi(x) K_h(y\mid x)u(d,x).
+\label{eq:value}
+\end{equation}
+There is no assumption of a uniform prior, a factorized prior, a symmetric loss, or a Boolean objective. A weighted sum of separate utilities can also be expressed by taking actions in a product set. In contrast, an objective involving the minimum of several independently computed risks, or a requirement imposed on every realization, is not automatically represented by this scalar functional.
+
+For experiments with a common finite input space, if $E$ can be obtained from $F$ by a stochastic post-processing independent of the input, then $F$ Blackwell-dominates $E$. Indeed, any decision based on $E$ can be simulated after observing $F$. For finite actions, randomizing a decision does not raise the maximum expected utility. The constructive implication is the part of Blackwell's theory that will be used below \cite{blackwell1951,blackwell1953,rauh2017}.
+
+\section{A two-coordinate channel identity}
+Set $\gamma=2(\lambda_w-\lambda_s)$. Consider varying two coordinates of $h$ by equal and opposite durations, with all other coordinates fixed. When $\gamma>0$, write $z=\gamma\delta$ for the displacement from an interior vector; the correlations at the displaced vector are $r_i e^z$ and $r_j e^{-z}$, with $r_i,r_j$ their interior values.
+
+\begin{lemma}[Exchange domination]\label{lem:exchange}
+Let the two distinct feasible endpoints of an exchange through an interior point be $z=-a$ and $z=d$, where $a,d>0$. The interior experiment is an input-independent stochastic degradation of a revealed mixture of the endpoint experiments. The mixture and degradation are independent of both the prior and the decision utility.
+\end{lemma}
+\begin{proof}
+Select the endpoint $-a$ with probability
+\[
+\theta=\frac{\sinh d}{\sinh a+\sinh d},
+\]
+and otherwise select $d$. Reveal the endpoint label. The average multipliers of the two correlations are equal:
+\begin{align}
+c&=\theta e^{-a}+(1-\theta)e^d \nonumber\\
+ &=\theta e^{a}+(1-\theta)e^{-d}
+ =\frac{\sinh(a+d)}{\sinh a+\sinh d}\ge1 .
+\label{eq:mix}
+\end{align}
+For example, equality of the first expressions follows from
+$\theta\sinh a=(1-\theta)\sinh d$; the common expression reduces by the addition formula for $\sinh$. Since $a,d>0$, the denominator is positive and $\sinh(a+d)=\sinh a\cosh d+\cosh a\sinh d$ is at least that denominator.
+
+Conditional on any input $x$, consider error signs $W_i=x_iY_i$ and $W_j=x_jY_j$. At either endpoint they are independent and their marginal means are the corresponding correlations. Their product mean equals $r_i r_j$ at both endpoints. After ignoring the endpoint label, the pair therefore has moments
+\[
+\E W_i=cr_i,\quad \E W_j=cr_j,\quad
+\E W_iW_j=r_ir_j .
+\]
+The signs are generally not independent at this intermediate step. Draw an independent common sign $Z$ with mean $1/c$, that is, flip \emph{both} output signs with probability $(1-1/c)/2$. The resulting moments of the error signs are $r_i,r_j,r_ir_j$: the marginal means are each multiplied by $1/c$ whereas the product is unchanged. The three moments determine the law of a sign pair, since for $\varepsilon,\varepsilon'\in\{-1,+1\}$,
+\[
+\Pr(W_i=\varepsilon,W_j=\varepsilon')=
+\tfrac14(1+\varepsilon\E W_i+\varepsilon'\E W_j+
+\varepsilon\varepsilon'\E W_iW_j).
+\]
+Thus the transformed pair has exactly the interior product-channel law. The other coordinates have identical conditional laws at the two endpoints and remain independent of the pair given $x$. Combining them gives precisely $K_h$ in \eqref{eq:channel}. The stochastic transformation acts only on the outputs, without knowledge of the input. Degenerate exchanges and coincident rates are covered by the identity transformation.
+\end{proof}
+
+The exchange has two indispensable features: the product of the correlations is conserved, and the pair's marginal coefficients can be scaled by another channel without changing the product. The mixing distribution is not generally the affine interpolation of residence times. It compensates for exponential, rather than affine, dependence on duration. This is why an appeal to ordinary convexity of the feasible residence set alone would not establish the information order.
+
+\begin{figure}[t]
+\centering
+\setlength{\fboxsep}{8pt}
+\begin{tabular}{c@{\quad}c@{\quad}c}
+\fbox{\shortstack{Endpoint $-a$: $(r_i e^{-a},r_j e^a)$\\[5pt]Endpoint $d$: $(r_i e^d,r_j e^{-d})$}}&
+$\xrightarrow[\;1-\theta\;]{\;\theta\;}$&
+\fbox{\shortstack{Forget endpoint label\\$(cr_i,cr_j,r_ir_j)$}}\\[9pt]
+&&$\downarrow\ \Pr(\text{joint flip})=(1-c^{-1})/2$\\[6pt]
+&&\fbox{\shortstack{Interior pair\\$(r_i,r_j,r_ir_j)$}}
+\end{tabular}
+\caption{Schematic of the exchange identity. The two endpoint channels are mixed with probabilities $\theta$ and $1-\theta$; the first two entries in each moment triple are marginal correlations and the third is the joint moment. The post-channel uses a shared random sign, not independent additional bit flips. The schematic represents a mathematical construction, not a physical migration protocol.}
+\label{fig:exchange}
+\end{figure}
+
+\section{Static Blackwell domination}
+\begin{theorem}[Terminal static domination]\label{thm:terminal}
+For every admissible prescribed schedule, there exists a random static placement chosen before retention, independent of the stored data and prior, whose \emph{labeled} final experiment Blackwell-dominates the schedule's final experiment. The label need only specify the static placement. For every fixed $\pi,u$,
+\begin{equation}
+\max_{h\in\Hcal_{k,T}} V_{\pi,u}(h)=
+\max_{\substack{S\subseteq[n]\\ |S|=k}}V_{\pi,u}(T\one_S).
+\label{eq:opt}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Begin with $h$. Whenever a residence vector is not a vertex, choose two fractional entries and extend their exchange to its largest feasible endpoints. Each endpoint has at least one fewer fractional entry. Apply Lemma~\ref{lem:exchange} to select one endpoint, and continue recursively. Each branch terminates at a vertex; at most $n-1$ exchanges are needed, since a fixed integer multiple of $T$ rules out exactly one remaining fractional coordinate. At each branch the selection probabilities depend only on the residence vector and retention rates, not on $X$, its prior or the utility. The resulting leaf distribution is a law on static placements. Given a labeled leaf read, apply the output garblings along its branch in reverse order. Induction on tree depth shows that the transformed experiment at each node is its residence-vector channel: the stochastic child choices supply the mixture in Lemma~\ref{lem:exchange}, and the node's garbling produces exactly the parent. The root read is therefore reproduced conditional on every $x$. If several paths end at the same placement, draw the path from its known conditional distribution given the placement, independently of $x$ and its read; the same simulation works. Revealing the placement rather than the entire tree path is consequently sufficient.
+
+For a fixed decision objective the value of the labeled experiment is the average, over its static labels, of the individual optimal values. Because each decision using the original read can be reproduced, that average is at least $V_{\pi,u}(h)$, and at least one of its terms is at least the average. The reverse inequality in \eqref{eq:opt} follows from feasibility of static placement. All degenerate cases mentioned in Section~2 are immediate.
+\end{proof}
+
+The theorem is stronger than domination for uniform inputs or an aggregate error score. Correlated priors, arbitrary finite actions and signed utilities are all permitted. Yet the quantifiers are important: the \emph{distribution} over labeled static placements is independent of the decision task; the optimizing deterministic placement is in general not. We do not assert that one particular static vertex dominates all moving schedules or all tasks. The theorem eliminates the continuous schedule from fixed-terminal optimization, but the remaining $\binom nk$ choices can still constitute a hard discrete problem.
+
+An exogenous randomized moving schedule, when its label is available, is a mixture of deterministic schedules; applying the theorem conditionally to each schedule gives the same upper bound for scalar expected utility. If its label is hidden, revealing it cannot diminish value, so the bound still applies. This observation does not cover choices based on $X$ or actual errors.
+
+\section{Known decision deadlines}
+The channel proof above concerns one reading. Several readings from the same physical memory have temporal correlations, so the argument must not be applied as though all readouts were independent experiments. A second proof establishes the required property in a restricted multi-deadline contract.
+
+\begin{lemma}[Exchange convexity]\label{lem:convex}
+For fixed $\pi,u$, the value \eqref{eq:value} is convex along every opposite-coordinate exchange in $\Hcal_{k,T}$.
+\end{lemma}
+\begin{proof}
+For a fixed choice of the other output signs, consider the payoff of action $l$ in the inner sum of \eqref{eq:value}. By \eqref{eq:channel} its form in the two remaining signs is
+\[
+A_l+D_l y_iy_j+B_l e^z y_i+C_l e^{-z}y_j .
+\]
+Here the coefficients are real, independent of $z$. Fix the parity $\eta=y_iy_j$. The two sign pairs with this parity yield payoffs $a_l+v_l(z)$ and $a_l-v_l(z)$, where
+\[
+a_l=A_l+\eta D_l,\qquad
+v_l(z)=B_l e^z+\eta C_l e^{-z}.
+\]
+Summing the maximal payoffs over these two readings gives
+\begin{align*}
+\max_l(a_l+v_l)+\max_m(a_m-v_m)
+ &=\max_{l,m}(a_l+a_m+v_l-v_m)\\
+ &=\max_{l,m}(a_l+a_m+|v_l-v_m|).
+\end{align*}
+The last equality uses symmetry of the pair of action indices. For any $p,q\in\R$, the function $|p e^z+q e^{-z}|$ is convex: on intervals where the inner function is nonzero its second derivative equals its value, and at a sign-changing zero its first derivative has a nonnegative jump. If the inner function is identically zero the assertion also holds. A maximum of finitely many convex functions is convex. Summing over the two parities and all other outputs proves the lemma.
+\end{proof}
+This argument is a problem-specific exchange-convexity certificate for classical endpoint rounding \cite{ageev2004}. It yields the scalar conclusion independently of the more informative channel comparison in Theorem~\ref{thm:terminal}.
+
+Let $0=t_0<t_1<\dots<t_L$. The initialized vector is unchanged as a target; only its corrupted retention state evolves. At each deadline $t_j$, a separate decision has a prescribed utility, and uses \emph{only} its contemporaneous reading $Y(t_j)$, with no access to earlier readings or their decisions. Each marginal decision has a specified prior consistent with the initialized ensemble; the convexity argument also allows distinct priors as task weights in a mathematical objective. Earlier decisions do not affect the memory, and the entire schedule is exogenous and chosen in advance. The objective is the sum of the individual expected utilities with nonnegative weights $w_j$.
+
+\begin{theorem}[Deadline reduction]\label{thm:deadlines}
+Under this additive contemporaneous-only decision contract, an optimal schedule exists that is constant on each interval $(t_{j-1},t_j)$. The placement need not be the same on distinct intervals.
+\end{theorem}
+\begin{proof}
+Define $h^{(q)}$ to be the residence vector for interval $q$, in $\Hcal_{k,t_q-t_{q-1}}$. A marginal read at deadline $j$ uses cumulative residence $H^{(j)}=\sum_{q\le j}h^{(q)}$, with $T=t_j$ in \eqref{eq:rho}. The resulting objective is the continuous function
+\[
+J(h^{(1)},\ldots,h^{(L)})=
+\sum_{j=1}^L w_j V_{\pi_j,u_j}(H^{(j)}).
+\]
+Its domain is a finite product of compact hypersimplices, and each feasible tuple has a piecewise-constant realization. Fix all other intervals and conduct an exchange in one $h^{(q)}$; terms with $j<q$ are unchanged, whereas terms with $j\ge q$ are exchange convex by Lemma~\ref{lem:convex}, since their cumulative coordinates move oppositely by the same amounts. Their nonnegative weighted sum is convex along the exchange. At least one maximal feasible endpoint is therefore no worse. Repeatedly round fractional coordinates in each interval as in the proof of Theorem~\ref{thm:terminal}. This yields interval vertices without reducing an optimum. Such a vertex in every interval is a schedule constant between deadlines.
+\end{proof}
+
+The theorem is about marginal utilities, not Blackwell domination of the entire read sequence. If a decoder keeps earlier readings, then it has a different joint statistical experiment. If actions affect future storage or the schedule, the stated exogeneity is lost. In those cases neither Theorem~\ref{thm:deadlines} nor its proof supplies a conclusion.
+
+\section{When changing placement becomes useful}
+\subsection{Two deadlines, one strong cell}
+Take $n=2$, $k=1$, uniform independent symbols, and two equal intervals of length $\Delta$. At $\Delta$ the task is to recover $X_1$ and at $2\Delta$ it is to recover $X_2$. Define the per-interval correlations
+\[
+s=e^{-2\lambda_s\Delta},\qquad r=e^{-2\lambda_w\Delta},
+\qquad 0<r<s\le1.
+\]
+For a uniform native bit, the decision to use its current sign attains the optimal success probability $(1+\rho)/2$ at correlation $\rho$. Equal weighting of the two tasks gives Table~\ref{tab:deadlines}. The difference in average success between schedule $(1,2)$ and constant schedule $(1,1)$ is $r(s-r)/4$; the difference relative to $(2,2)$ is $(1-s)(s-r)/4$. Both are positive if $s<1$. Relative to schedule $(2,1)$ the advantage is $(s-r)/4$. Theorem~\ref{thm:deadlines} excludes any further gain from time sharing inside the intervals. Thus the example rigorously separates an optimal terminal allocation from an optimal multi-deadline allocation.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{cccc}
+\toprule
+Strong bit in interval 1&Strong bit in interval 2&Mean accuracy&$s=.8,\ r=.2$\\
+\midrule
+1&1&$(2+s+r^2)/4$&$0.71$\\
+2&2&$(2+r+s^2)/4$&$0.71$\\
+1&2&$(2+s+rs)/4$&$\mathbf{0.74}$\\
+2&1&$(2+r+rs)/4$&$0.59$\\
+\bottomrule
+\end{tabular}
+\caption{Analytic accuracies, not observations of a physical device. Each schedule's accuracy averages recovery of the first bit at the first deadline and the second bit at the final deadline.}
+\label{tab:deadlines}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\newcommand{\baracc}[1]{\textcolor{blue!60!black}{\rule{#1 cm}{7pt}}}
+\begin{tabular}{lcc@{\qquad}l}
+&\multicolumn{2}{c}{Protected symbol}&Mean success\\
+&$[0,\Delta)$&$[\Delta,2\Delta]$&\\
+Static 1 &\colorbox{blue!15}{1}&\colorbox{blue!15}{1}&\baracc{3.55}\ 71\%\\
+Static 2 &\colorbox{gray!20}{2}&\colorbox{gray!20}{2}&\baracc{3.55}\ 71\%\\
+Deadline change &\colorbox{blue!15}{1}&\colorbox{gray!20}{2}&\baracc{3.70}\ 74\%\\
+Reverse change &\colorbox{gray!20}{2}&\colorbox{blue!15}{1}&\baracc{2.95}\ 59\%\\
+\end{tabular}
+\caption{The four schedules in the two-deadline example, at $s=0.8$ and $r=0.2$. Bars encode probabilities on a common zero-based scale of 5 cm per unit probability. The advantage is three percentage points over either constant placement.}
+\label{fig:bars}
+\end{figure}
+
+\subsection{Two separate guarantees at the same deadline}
+Even at one terminal horizon, different ways of aggregating requirements change the comparison. Let $s$ and $r$ now denote the correlations over the entire horizon under constant strong and weak assignment. Independent uniform bits, $n=2,k=1$, have recovery correlations $(s,r)$ or $(r,s)$ in the two deterministic static placements. Spending half the horizon in each class for each symbol yields $(\sqrt{sr},\sqrt{sr})$. The worst of the two symbol-recovery probabilities is then $(1+\sqrt{sr})/2$, strictly greater than $(1+r)/2$ for $s>r>0$.
+
+This does not contradict Theorem~\ref{thm:terminal}. A minimum taken \emph{after} evaluating separate tasks is a different objective from a fixed scalar expected utility; the order of averaging and minimization differs. The revealed randomized static experiment can improve the minimum of expected task performances averaged over labels, but does not make both tasks equally protected in every fixed assignment. Thus guarantees conditioned on a placement must be distinguished from averages over random placements. No claim is made about dominance for all possible risk criteria.
+
+\section{Relation to Fourier prediction and reliability allocation}
+For uniform independent inputs and a Boolean target $f:\{-1,+1\}^n\to\{-1,+1\}$, write the Walsh expansion
+\[
+ f(x)=\sum_{A\subseteq[n]}\widehat f(A)\prod_{i\in A}x_i .
+\]
+By the product channel in \eqref{eq:channel}, the posterior mean of $f(X)$ given $Y=y$ is
+\[
+m_f(y)=\sum_{A}\widehat f(A)\prod_{i\in A}(\rho_i y_i).
+\]
+The optimal classification success is $\tfrac12+\tfrac12\E_Y|m_f(Y)|$. This is the familiar noise-operator calculation \cite{odonnell2014,mossel2010}; its restriction to the product prior is not needed by Theorems~\ref{thm:terminal} and~\ref{thm:deadlines}. In particular, the terminal result is not just a statement about the attenuation of individual Fourier coefficients. It compares full conditional likelihoods and therefore all finite decisions.
+
+A concrete special case clarifies the combinatorial remainder. Let a requested target be the parity on a uniformly sampled edge of a nonempty simple graph $G=(V,E_G)$, revealed to the decoder, with independent uniform bits. The expected success using the optimal parity decision is
+\[
+\frac12+\frac{1}{2|E_G|}\sum_{\{i,j\}\in E_G}\rho_i\rho_j .
+\]
+For a static set $S$ of protected vertices, let $\rho_s$ and $\rho_w$ denote terminal strong and weak correlations, and $\delta=\rho_s/\rho_w-1$. Dividing the correlation sum by $\rho_w^2$ gives exactly
+\[
+|E_G|+\delta\sum_{i\in S}\deg_G(i)+
+\delta^2\,|\{\{i,j\}\in E_G:i,j\in S\}|.
+\]
+The linear and quadratic terms constitute a cardinality-constrained quadratic knapsack objective; no new complexity result or general efficient algorithm is claimed \cite{pferschy2013}. In $K_{2,3}$, with $k=2$, selecting the two degree-three vertices or one vertex from each side has scores $|E_G|+6\delta$ and $|E_G|+5\delta+\delta^2$ respectively. The third type, two vertices from the degree-two side, has $|E_G|+4\delta$; hence the mixed set strictly becomes preferable for $\delta>1$, i.e.\ $\rho_s/\rho_w>2$. This is a horizon-dependent choice among static optima. It is not evidence that moving is advantageous within that horizon. Theorem~\ref{thm:terminal} explicitly rules out that inference.
+
+\section{Computational checks and reproducibility}
+The proofs concern a continuous feasible domain and do not rest on numerical enumeration. Nevertheless, the underlying investigation checked the formulas, exchange kernel, arbitrary decisions, and the finite examples by separately implemented computations. Table~\ref{tab:checks} reports counts from the archived outputs. These counts are \emph{comparisons or entries}, not independent physical experiments. Some classes of checks use the same cases; they must not be added to infer a sample size.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{.55\linewidth}rr}
+\toprule
+Check & Count & Discrepancies\\
+\midrule
+Native/Fourier verification, 272 Boolean functions ($n=2,3$) &80,768&0\\
+Bayes/Fourier verification on the same function corpus&80,768&0\\
+Multi-function deadline checks&91,136&0\\
+General-decision schedules, 180 parameter configurations&10,680&0\\
+Exchange-kernel entries, original implementation&8,192&0\\
+Independent exchange-kernel entries&160,000&0\\
+Independent Bayes values, arbitrary prior and signed utility&10,000&0\\
+Coordinator: uniform Boolean direct enumeration&57,344&0\\
+Coordinator: arbitrary correlated prior&2,800&0\\
+Coordinator: finite actions and real utilities&6,300&0\\
+\bottomrule
+\end{tabular}
+\caption{Archived synthetic numerical checks relevant to the retention result. The independent counter-expertise also examined unrelated memory models; its total of 820,814 checks must not be attributed to this paper. The coordinator observed maximum positive numerical excess $2.22\times 10^{-16}$ in direct comparisons. No physical error rates or energies were measured.}
+\label{tab:checks}
+\end{table}
+
+The original Boolean-function checks used all functions on two and three symbols, with discrete schedules through three time steps; the general-decision checks used arbitrary nonuniform and correlated priors and signed utilities. Independent checks of 10,000 admissible pair/rate settings evaluated the sixteen conditional entries of a two-bit channel after endpoint mixing and shared flips. The coordinator separately enumerated all 256 Boolean functions of three symbols across four rate pairs and $k=1,2$ using integer residences at $T=6$. Seeded nonuniform priors and decision problems with 2--6 actions were compared by evaluating \eqref{eq:value} directly, not by evaluating the exchange identity. The numerical work was in double precision, with documented tolerances; it cannot certify a mathematical result outside the actually proved domain. A restricted graph-placement corpus (1,094 nonempty graphs, 163,550 comparisons) also verified the quadratic identity; it is not an independent test of general memory architectures.
+
+The scripts and JSON outputs are versioned in the repository \texttt{Gilbert243/AgencityLab}, at
+\href{https://github.com/Gilbert243/AgencityLab/commit/73bac9828477ae6190f764a1677dfaf05b692526}{commit 73bac98}.
+In the directory
+\href{https://github.com/Gilbert243/AgencityLab/tree/73bac9828477ae6190f764a1677dfaf05b692526/research/systems-hybrids/organisation-memoire-physique}{the organization-of-physical-memory dossier},
+the corresponding programs are:
+\begin{itemize}
+\item \path{axe-organisation/verification-placement.js};\par Output: \path{verification-placement-resultats.json}.
+\item \path{contre-expertise/contre-expertise.js};\par Output: \path{contre-expertise-resultats.json}.
+\item \path{prepublications/verification-coordinateur.js};\par Output: \path{verification-coordinateur.json}.
+\end{itemize}
+The files contain the parameters and deterministic seeds where relevant. They are standalone JavaScript computations; each can be run with Node.js from its corresponding directory, and its output compared with the committed JSON. The original results were executed in a V8 environment. The present manuscript reports those archived results rather than claiming to have executed a new campaign. The companion figure generator reproduces Fig.~\ref{fig:bars} from its analytic formula.
+
+\section{Limitations, implications and outlook}
+\paragraph{What the argument identifies.}
+Given the contract, one can discard an entire dimension of terminal design: arbitrary time-varying placement. The reasoning does not require guessing which input distinctions matter before comparing channels. It provides a garbling valid for every input and only then draws the utility-specific static optimum. For separate known deadlines, the continuous timing within intervals can likewise be removed under the assumptions of Theorem~\ref{thm:deadlines}. In the analytic example the benefit of moving is attributable to the schedule of tasks, not to a generic increase in retention.
+
+\paragraph{What changes when physical costs enter.}
+If all constant placements incur the same baseline cost and only changes add a nonnegative penalty expressed compatibly with the objective, a freely selectable constant placement still suffices for a terminal scalar utility: a penalty cannot reverse the ordering established without it. This argument says nothing about unequal baseline costs, initial assignments fixed by a running system, costs dependent on particular cell identities, or the achievable noise model under relocation. In the multi-deadline example, 0.03 is a utility increment in mean probability, not an energy or time budget. A mitigation must compare that increment against relocation latency, power, error, and wear according to an actual application objective, rather than equate unlike units.
+
+\paragraph{What is outside the theorem.}
+Data-dependent allocation, feedback about faults, selection based on intermediate readings, refresh, redundancy, recoding, correlated or biased errors, destructive reads and adaptive deadlines require other analyses. The endpoint identity specifically uses the independent symmetric exponential-flip model and the exact fixed-size resource constraint. Multiple quality classes, nonuniform strong rates by location, asymmetric probability channels and multiple deadlines with retained histories are not covered merely by changing notation. Dynamic schedules may have genuine advantages in such settings. Nor does the theorem impose a general rule on systems whose organization changes their very capacity to measure, encode or correct errors.
+
+\paragraph{Possible physical qualification.}
+A future application to a measured device would first require verifying the retention law and conditional noise independence, calibrating the rate classes and recording the effects of actual reassignment on symbol identity and error. Initial preparation, rates, workload, observation time and decision protocol must be controlled across all comparators. Read/write, migration, cooling or other control costs should be measured separately; confidence intervals for decision outcomes should accompany any measured accuracy. The two-deadline separation should be tested independently of the terminal assertion. A device that violates the model has not falsified the mathematical theorem; it has exposed the limits of its applicability. No such device measurements are reported here.
+
+\paragraph{Position in the literature.}
+Classical statistical experiment comparison \cite{blackwell1951,blackwell1953,rauh2017} supplies the concept and decision consequences of stochastic post-processing. Pipage rounding \cite{ageev2004} supplies the endpoint methodology for exchange-convex objectives. Fourier prediction and known quadratic optimization explain restricted task-specific manifestations. Prior engineering establishes differentiated reliability and dynamic memory organization \cite{sun2011,kuan2019,sampson2013,kern2022}, but their richer operation contracts are not counterexamples to the idealized theorem. The distinguishing mathematical statement here is the explicit two-coordinate garbling and its extension to an arbitrary prescribed retention schedule, together with the contemporaneous-deadline reduction and separation. The targeted prior-art investigation inspected these specific mechanisms but was not exhaustive; a directly equivalent published theorem in the wider channel-order, reliability allocation or stochastic control literature has not been verified. Accordingly no global priority claim is made.
+
+\section{Conclusion}
+The freedom to change storage organization does not imply an advantage in the information available for a decision. For the model studied, a labeled mixture of static placements reproduces any terminal experiment from exogenous moving placement by an input-independent post-channel. For a specified scalar terminal utility there is therefore an optimal deterministic constant placement. The implication changes under multiple deadlines: a constant placement on each deadline interval suffices, but a change at a deadline can be strictly preferable to any constant assignment across the full horizon. Separate per-task guarantees provide a second boundary. These distinctions are mathematical statements about an explicit retention and decision contract. They invite careful comparison of adaptive memory designs without treating changes of organization, reductions of uncertainty and expenditure of physical resources as interchangeable.
+
+\begin{thebibliography}{99}
+\bibitem{blackwell1951} D. Blackwell. Comparison of experiments. \emph{Proceedings of the Second Berkeley Symposium on Mathematical Statistics and Probability}, 93--102, 1951. \href{https://digicoll.lib.berkeley.edu/record/112749/files/math_s2_article-08.pdf}{Primary text}.
+\bibitem{blackwell1953} D. Blackwell. Equivalent comparisons of experiments. \emph{Annals of Mathematical Statistics}, 24(2):265--272, 1953. \href{https://doi.org/10.1214/aoms/1177729032}{doi:10.1214/aoms/1177729032}.
+\bibitem{rauh2017} J. Rauh, P. K. Banerjee, E. Olbrich, J. Jost, N. Bertschinger, D. Wolpert. Coarse-graining and the Blackwell order. \emph{Entropy}, 19(10):527, 2017. \href{https://doi.org/10.3390/e19100527}{doi:10.3390/e19100527}.
+\bibitem{ageev2004} A. A. Ageev and M. I. Sviridenko. Pipage rounding: A new method of constructing algorithms with proven performance guarantee. \emph{Journal of Combinatorial Optimization}, 8:307--328, 2004. \href{https://doi.org/10.1023/B:JOCO.0000038913.96607.c2}{doi:10.1023/B:JOCO.0000038913.96607.c2}.
+\bibitem{odonnell2014} R. O'Donnell. \emph{Analysis of Boolean Functions}. Cambridge University Press, 2014. \href{https://arxiv.org/abs/2105.10386}{arXiv:2105.10386}.
+\bibitem{mossel2010} E. Mossel. Gaussian bounds for noise correlation of functions. \emph{Geometric and Functional Analysis}, 2010. \href{https://doi.org/10.1007/s00039-010-0047-x}{doi:10.1007/s00039-010-0047-x}.
+\bibitem{sun2011} Z. Sun et al. Multi retention level STT-RAM cache designs with a dynamic refresh scheme. \emph{Proceedings of MICRO}, 329--338, 2011. \href{https://doi.org/10.1145/2155620.2155659}{doi:10.1145/2155620.2155659}.
+\bibitem{kuan2019} K. Kuan and T. Adegbija. HALLS: An energy-efficient highly adaptable last level STT-RAM cache for multicore systems. \emph{IEEE Transactions on Computers}, 68(11), 2019. \href{https://doi.org/10.1109/TC.2019.2918153}{doi:10.1109/TC.2019.2918153}.
+\bibitem{sampson2013} A. Sampson et al. Approximate storage in solid-state memories. \emph{Proceedings of MICRO}, 2013. \href{https://www.cs.cornell.edu/~asampson/media/papers/approxstorage-micro2013.pdf}{Primary text}.
+\bibitem{kern2022} J. Kern, E. Dupraz, A. A\"issa-El-Bey, L. R. Varshney, F. Leduc-Primeau. Optimizing the energy efficiency of unreliable memories for quantized Kalman filtering. \emph{Sensors}, 22(3):853, 2022. \href{https://doi.org/10.3390/s22030853}{doi:10.3390/s22030853}.
+\bibitem{pferschy2013} U. Pferschy and J. Schauer. Approximation of the quadratic knapsack problem. \emph{Optimization Online}, 2013. \href{https://optimization-online.org/wp-content/uploads/2013/12/4167.pdf}{Primary manuscript}.
+\end{thebibliography}
+\end{document}
