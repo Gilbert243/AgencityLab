@@ -1,0 +1,7 @@
+{
+  "T_max": 16,
+  "selected_witness_checks": 5712,
+  "critical_continuous_checks": 5984,
+  "grid_wrong_sign_checks": 272,
+  "divergences": 0
+}
