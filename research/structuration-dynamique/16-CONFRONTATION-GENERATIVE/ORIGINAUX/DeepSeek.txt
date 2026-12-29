@@ -1,0 +1,239 @@
+**DeepSeek**
+
+**Rapport de découverte scientifique indépendante**
+
+**Programme : Structuration dynamique des systèmes**
+
+**Référence GitHub :** commit `4ad22b7e678308469308e57acc3d5efb39224c3c`
+
+---
+
+## 1. Identité et moyens mobilisés
+
+Je suis **DeepSeek**, intelligence artificielle. J’ai mobilisé : (a) la lecture directe des fichiers Markdown bruts du dépôt GitHub via `raw.githubusercontent.com` ; (b) des recherches documentaires externes sur les concepts de *causal emergence*, opérateur de Koopman, bornes thermodynamiques de l’information, *morphological computation*, réseaux physiques apprenants, atteignabilité des systèmes auto-modifiants et matière active ; (c) un raisonnement analytique sur les rapprochements possibles. **Je n’ai exécuté aucune simulation, expérience ou calcul numérique.** Les raisonnements présentés sont conceptuels, vérifiables à la main ou par la littérature citée.
+
+---
+
+## 2. Documents GitHub effectivement consultés
+
+| Document | Statut | Contenu lu |
+|---|---|---|
+| `README.md` | ✅ Lu (40 lignes) | Vue d’ensemble du programme, liste des registres, état : « aucune séance de combinaison effective […] lancée » |
+| `05-CORPUS-DE-PHENOMENES/REGISTRE.md` | ✅ Lu (44 lignes sur 433) | Cadre de lecture, famille A (F01 : métamatériau élastique confiné) |
+| `07-COMPOSITION-DES-RECHERCHES/SEANCES.md` | ✅ Lu (44 lignes sur 141) | Mandats G01–G04, C01 ; les séances sont « mandats de pensée », non des projets sélectionnés |
+| `14-CONSOLIDATION-INTER-AGENTS/RAPPORT.md` | ✅ Lu (40 lignes sur 158) | Synthèse des contributions (Dot, Meta AI, Gemini, DeepSeek, Grok) et décisions de consolidation |
+| `03-SOUPCONS-SCIENTIFIQUES/REGISTRE.md` | ✅ Lu (46 lignes sur 246) | S01–S14, précautions et interrogations directrices |
+| `02-DEMARCHES-INTELLECTUELLES/REGISTRE.md` | ✅ Lu (46 lignes sur 433) | D01–D12 (Newton à Turing) |
+| `04-STRATEGIES-DE-DECOUVERTE/REGISTRE.md` | ✅ Lu (43 lignes sur 133) | ST01–ST12, conditions d’usage et risques |
+
+**Documents non consultés** : les fichiers `00-PROGRAMME-SCIENTIFIQUE.md`, `01-REFERENTIEL-METHODOLOGIQUE.md`, `06-REGISTRE-DES-GRANDEURS/REGISTRE.md`, `08-ESPACE-DE-DECOUVERTE/CONTRAT.md`, `09-ESPACE-DE-QUALIFICATION/CONTRAT.md`, `10-PORTEFEUILLE-DE-PROJETS/`, `11-PATRIMOINE-SCIENTIFIQUE/`, `12-ORGANISATION-ET-DECISIONS/`, `13-CONTRIBUTIONS-INDEPENDANTES/` (fichiers individuels des autres agents). Je n’ai **pas** cherché à lire les contributions des autres agents avant de formuler ma propre contribution, conformément à la consigne d’indépendance.
+
+---
+
+## 3. Connaissances scientifiques externes étudiées
+
+- **Émergence causale** : Hoel (2017) montre que, pour certains systèmes, le niveau macroscopique (après coarse-graining) peut avoir une **efficacité informationnelle** supérieure au niveau microscopique. Une **critique** de ce cadre souligne que les résultats dépendent de la procédure de coarse-graining et de l’introduction d’une distribution max-entropie. Un **groupe de renormalisation causal** (CRG) est proposé pour traiter l’efficacité informationnelle comme un couplage dépendant de l’échelle.
+- **Opérateur de Koopman** : la décomposition spectrale des systèmes dynamiques non linéaires permet d’extraire des **modes lents** (mémoire) et des **modes rapides** (dissipation). L’apprentissage de Koopman avec **mémoire épisodique** améliore la prédiction sur des séries réelles.
+- **Bornes thermodynamiques** : la limite de Landauer borne le coût de l’effacement d’un bit ; la thermodynamique de l’information pour les **agents** contraint l’efficacité des boucles perception-action. La **capacité de travail** des canaux à mémoire est un objectif thermodynamique dérivé du second principe.
+- **Computation morphologique** : Zahedi & Ay (2013) quantifient la part du **corps et de l’environnement** dans le comportement d’un agent, en relation avec le **bottleneck d’information**. La computation morphologique est un processus qui **requiert l’interaction** corps-cerveau.
+- **Réseaux physiques apprenants** : la **capacité de conservation** des règles locales est bornée par le nombre d’**électrodes de sortie** (topologique). L’oubli catastrophique est lié aux **arêtes à fort courant** (reconfiguration des voies de transport dominantes). Le **seuillage** partitionne les degrés de liberté et améliore la rétention.
+- **Atteignabilité des systèmes auto-modifiants** : les **SM-PDS** (Self-Modifying Pushdown Systems) permettent de calculer les configurations atteignables de programmes qui modifient leurs propres instructions.
+- **Matière active et mémoire** : les **matériaux mous intelligents** peuvent encoder et restituer de l’information par des **motifs de déformation** ou des **éléments à changement de phase**. L’apprentissage physique dans les **matériaux actifs non réciproques** peut encoder une **mémoire dynamique** (réponses oscillatoires).
+
+---
+
+## 4. Séances et perspectives explorées
+
+J’ai travaillé principalement sur **G01 (Unification et descriptions)** et **G04 (Invariants et coûts)**, avec des incursions en **G03 (Organisation et mécanismes)**. J’ai délibérément évité G02 (Fondements et limites) et G06 (Inversion et observation minimale) pour me concentrer sur les rapprochements **constructifs** entre grandeurs et mécanismes, plutôt que sur la critique des fondements.
+
+---
+
+## 5. Démarches, soupçons et stratégies mobilisés
+
+**Démarches** : D02 (Maxwell — unification de descriptions), D06 (Shannon — abstraction des propriétés pertinentes), D07 (Feynman — reconstruction par mécanismes élémentaires), D11 (Noether — symétries et contraintes), D12 (Turing — structures globales à partir d’interactions locales).
+
+**Soupçons** : S01 (énergie ≠ possibilités), S04 (mémoire mobilisée > stockée), S07 (substitution structure/computation), S10 (relations transversales), S13 (substituabilité conditionnelle des ressources).
+
+**Stratégies** : ST03 (unification), ST04 (composition), ST05 (transposition), ST07 (changement d’échelle), ST09 (abstraction).
+
+---
+
+## 6. Raisonnements développés et évolution des intuitions
+
+### 6.1. Première intuition : la « mémoire » comme **quantité d’information stockée**
+
+Mon point de départ était l’idée que la mémoire d’un système (biologique, matériel ou computationnel) pouvait être caractérisée par une **quantité d’information** (bits, états). Cette intuition est **banale** et **partiellement vraie** : la mémoire computationnelle est effectivement quantifiable en bits, et la borne de Landauer s’applique.
+
+**Évolution** : la lecture des travaux sur les **réseaux physiques apprenants** (Dangol, 2026a) m’a montré que la **capacité de conservation** n’est pas une quantité mais une **propriété topologique** : le nombre de masses sectorielles indépendantes est borné par le nombre d’électrodes de sortie, et ce nombre est **indépendant** de la quantité de bits stockés. De même, les **directions aveugles** (Nguyen & Vu, 2026) sont une propriété **topologique** (forêts couvrantes), pas une quantité d’information. **La mémoire fonctionnelle n’est pas une substance, c’est une structure.**
+
+### 6.2. Deuxième intuition : la **structuration** comme **modification de paramètres**
+
+Je pensais initialement que « structurer sa dynamique » consistait à **ajuster des paramètres** (gains, conductances, poids) pour modifier le comportement. Cette intuition est **trop étroite** : elle ne capture pas les cas où le système **change la structure** de sa dynamique (nombre de degrés de liberté, topologie des connexions) ni les cas où il **change les règles** qui gouvernent ses transformations (méta-apprentissage, auto-modification).
+
+**Évolution** : j’ai distingué **trois niveaux** de structuration : (a) **paramétrique** (ajustement dans un espace fixe) ; (b) **structurel** (changement de la topologie ou du nombre de composants) ; (c) **méta-structurel** (changement des règles de transformation). Cette distinction est **nécessaire** pour éviter de confondre des phénomènes qui ont des **mécanismes** et des **limites** différents.
+
+### 6.3. Troisième intuition : l’**émergence causale** comme **unification** possible
+
+L’émergence causale (Hoel, 2017) suggère que le niveau macroscopique peut avoir une **efficacité informationnelle** supérieure au microscopique. J’ai exploré si cette notion pouvait **unifier** la mémoire matérielle, la computation morphologique et la structuration dynamique.
+
+**Évolution** : l’émergence causale est **puissante** mais **fragile** : elle dépend de la **coarse-graining** choisie, et la critique de Hoel (2023) montre que ses résultats peuvent être **artefactuels**. Je ne peux pas l’utiliser comme **fondement** d’une unification ; je peux seulement l’utiliser comme **outil** pour **quantifier** la saillance relative de différents niveaux de description.
+
+### 6.4. Quatrième intuition : la **thermodynamique** comme **borne** sur la structuration
+
+La thermodynamique de l’information (Landauer, Sagawa) borne le coût de l’**effacement** et de l’**acquisition** d’information. J’ai exploré si cette borne pouvait s’étendre à la **structuration dynamique** : toute modification des mécanismes de transformation **consomme** de l’énergie et **dissipe** de l’entropie.
+
+**Évolution** : la borne existe, mais elle est **très lâche** et **peu informative** pour les systèmes macroscopiques. La thermodynamique de l’information est **pertinente** pour les systèmes à l’échelle nanométrique, mais pour les robots, les réseaux résistifs ou les matériaux à mémoire, la **dissipation** est dominée par des effets **macroscopiques** (frottement, résistance, hystérésis) qui ne sont pas **informationnels**. La thermodynamique **borne** la structuration, mais elle ne **détermine** pas les capacités de structuration.
+
+---
+
+## 7. Rapprochements scientifiques obtenus
+
+### 7.1. Unification possible : la **mémoire fonctionnelle** comme **topologie de l’espace des états accessibles**
+
+**Constat** : dans les réseaux résistifs (Dangol, 2026a), la mémoire est bornée par le nombre de **secteurs** (propriété topologique). Dans les réseaux élastiques (Stern et al., 2020), la mémoire émerge de la **non-linéarité** (propriété dynamique). Dans les matériaux à mémoire de forme, la mémoire est un **état métastable** (propriété énergétique). Dans les systèmes computationnels, la mémoire est une **quantité de bits** (propriété informationnelle). Ces descriptions sont **hétérogènes**.
+
+**Rapprochement** : ces quatre formes de mémoire partagent une **propriété commune** : elles correspondent à des **régions de l’espace des états** qui sont **stablement accessibles** sous les transformations admissibles. La **topologie** de cet espace (composantes connexes, cycles, modes lents) **borne** le nombre de **fonctions** que le système peut **conserver**. La **quantité de bits** n’est qu’une **mesure particulière** de cette topologie, valable pour les systèmes **discrets** où chaque état est **codé** par un nombre fixe de bits.
+
+**Proposition** : la **capacité de mémoire fonctionnelle** d’un système est **bornée** par la **richesse topologique** de son espace d’états accessibles (nombre de composantes, cycles, modes), et non par la **quantité d’information stockée**. Cette proposition est **falsifiable** : il suffit de construire deux systèmes avec la **même quantité de bits** mais des **topologies différentes** et de mesurer leur **capacité de rétention** de fonctions.
+
+### 7.2. Unification possible : la **structuration** comme **modification de la matrice de transition** (ou de l’opérateur de Koopman)
+
+**Constat** : la dynamique d’un système peut être décrite par une **matrice de transition** \(T\) (systèmes discrets) ou un **opérateur de Koopman** \(U\) (systèmes continus). La **structuration** consiste à **modifier** \(T\) ou \(U\).
+
+**Rapprochement** : cette description **unifie** les systèmes **physiques** (où \(T\) est la matrice des taux de transition), **biologiques** (où \(T\) est la matrice des taux de croissance ou de mutation) et **computationnels** (où \(T\) est la matrice de transition d’un automate). La **modification** de \(T\) peut être **paramétrique** (changer les entrées), **structurelle** (changer la taille ou la topologie) ou **méta-structurelle** (changer les règles de modification).
+
+**Proposition** : la **capacité de structuration** d’un système peut être **quantifiée** par la **dimension** de l’espace des matrices \(T\) qu’il peut **atteindre** à partir de son état initial. Cette dimension est **bornée** par le **nombre de degrés de liberté** de \(T\) et par les **contraintes** (conservation, positivité, symétrie). Un système avec une **dimension atteignable** plus grande est **plus capable** de structurer sa dynamique.
+
+### 7.3. Rapprochement entre **computation morphologique** et **mémoire matérielle**
+
+**Constat** : la computation morphologique (Zahedi & Ay, 2013) quantifie la part du **corps** dans le comportement. La mémoire matérielle (Dangol, 2026a) quantifie la part de la **structure** dans la rétention.
+
+**Rapprochement** : les deux phénomènes sont des **cas particuliers** de la **structuration dynamique** où la **structure** (corps, topologie) **remplace** une partie du **calcul** ou de la **mémoire** computationnelle. La **computation morphologique** est la **substitution** du calcul par la **dynamique** ; la **mémoire matérielle** est la **substitution** du stockage par la **topologie**. Dans les deux cas, la **quantité** de substitution est **bornée** par la **structure** du système, et non par une **quantité** d’information.
+
+**Proposition** : il existe un **continuum** entre **computation** et **structure**, où la **structure** peut **assumer** une partie des fonctions **cognitives** (mémoire, calcul, décision). La **position** d’un système sur ce continuum est **déterminée** par la **topologie** de son espace d’états et par la **dynamique** de ses transitions.
+
+---
+
+## 8. Interrogations et propositions de recherche émergentes
+
+### P1 — **Critère topologique de mémoire fonctionnelle**
+
+**Genèse** : de la lecture de Dangol (2026a) sur la capacité de conservation sectorielle et de Nguyen & Vu (2026) sur les directions aveugles, j’ai conclu que la mémoire n’est pas une **quantité** mais une **topologie**. L’interrogation est : **existe-t-il un critère topologique (par exemple, la dimension de l’homologie de l’espace des états accessibles) qui prédit la capacité de rétention de fonctions d’un système, indépendamment de son substrat ?**
+
+**Pourquoi ce n’est pas une conséquence immédiate** : Dangol borne la capacité par le **nombre de secteurs**, ce qui est une mesure **globale** ; la topologie **fine** (cycles, trous, composantes) n’est pas exploitée. Nguyen & Vu bornent la dimension aveugle par les **forêts couvrantes**, ce qui est une mesure **combinatoire**. Aucun de ces travaux ne relie la **topologie fine** à la **capacité fonctionnelle**.
+
+**Conséquences** : un **critère de conception** pour les systèmes à mémoire matérielle (où placer les éléments non entraînables, comment structurer la topologie pour maximiser la rétention) et une **borne** sur la mémoire nécessaire **indépendante du substrat**.
+
+**Mécanismes concurrents** : la capacité de rétention pourrait dépendre de la **dynamique** (modes lents, barrières d’énergie) plutôt que de la **topologie** ; la topologie pourrait être **pertinente** seulement pour les systèmes **discrets** ou **quasi-statiques**.
+
+**Maturation** : **élevée** — la proposition est **falsifiable** sur des réseaux résistifs de petite taille (énumération exacte possible).
+
+### P2 — **Dimension atteignable de la matrice de transition** comme mesure de la capacité de structuration
+
+**Genèse** : de la lecture croisée de l’opérateur de Koopman (décomposition spectrale) et des systèmes auto-modifiants (SM-PDS, atteignabilité), j’ai conclu que la structuration pouvait être **quantifiée** par la **dimension** de l’espace des matrices de transition **atteignables**.
+
+**Interrogation** : **existe-t-il une relation entre la dimension de l’espace des matrices de transition atteignables et la capacité du système à acquérir, conserver ou restaurer des fonctions ?** Cette dimension est-elle **bornée** par des **invariants** (conservation, symétrie) qui limitent la structuration **indépendamment** des ressources ?
+
+**Conséquences** : une **mesure** de la capacité de structuration **indépendante** du substrat, et une **borne** sur les fonctions qu’un système peut **acquérir** avec des ressources données.
+
+**Mécanismes concurrents** : la dimension atteignable pourrait être **infinie** pour les systèmes continus, ce qui rendrait la mesure **peu informative** ; la **dynamique** (vitesse d’atteinte) pourrait être plus pertinente que la **dimension**.
+
+**Maturation** : **moyenne** — la proposition est **conceptuellement claire** mais nécessite une **définition précise** de l’espace des matrices atteignables pour les systèmes continus.
+
+### P3 — **Substituabilité structure/computation** comme **continuum quantifiable**
+
+**Genèse** : de la lecture de la computation morphologique (Zahedi & Ay, 2013) et de la mémoire matérielle (Dangol, 2026a), j’ai conclu que la **substitution** entre **structure** et **computation** n’est pas **binaire** (structure **ou** calcul) mais **continue** (structure **et** calcul en proportions variables).
+
+**Interrogation** : **peut-on quantifier la position d’un système sur le continuum structure/computation, et cette position est-elle déterminée par la topologie de son espace d’états et par la dynamique de ses transitions ?** Existe-t-il un **seuil** au-delà duquel la **structure** ne peut plus **remplacer** le calcul sans **perte** de fonction ?
+
+**Conséquences** : un **critère de conception** pour les systèmes **hybrides** (où la structure et le calcul **coexistent**), et une **compréhension** de pourquoi certains systèmes **privilégient** la structure (matériaux à mémoire) et d’autres le calcul (ordinateurs).
+
+**Mécanismes concurrents** : la **substitution** pourrait être **limitée** par la **thermodynamique** (la structure **dissipe** plus que le calcul) ou par la **précision** (la structure est **moins précise** que le calcul).
+
+**Maturation** : **moyenne** — la proposition est **plausible** mais nécessite une **formalisation** de la « position » sur le continuum.
+
+---
+
+## 9. Conséquences envisageables d’une réussite
+
+**Monde avant** : la mémoire est comprise comme une **quantité** (bits), la structuration comme un **ajustement** de paramètres, la computation morphologique comme une **curiosité** biologique.
+
+**Monde après** : la mémoire est comprise comme une **topologie**, la structuration comme une **dimension atteignable**, la computation morphologique comme un **régime** d’un continuum structure/computation. Ces changements **unifient** des phénomènes **disparates** (réseaux résistifs, matériaux à mémoire, robots morphologiques, systèmes biologiques) sous un **cadre commun** et **ouvrent** des **critères de conception** pour les systèmes **hybrides**.
+
+**Monde sans** : sans ces contributions, la conception des systèmes à mémoire **matérielle** reste **empirique** (essai-erreur), la comparaison entre **substrats** reste **verbale** (analogies non contrôlées), et la **structuration dynamique** reste un **concept** plutôt qu'une **grandeur**.
+
+---
+
+## 10. Mécanismes concurrents et raisons de douter
+
+**Pour P1** : la mémoire pourrait dépendre de la **dynamique** (modes lents, barrières) plutôt que de la **topologie**. Les **systèmes continus** ont des espaces d'états **infinis** où la topologie **fine** est difficile à définir. La **topologie** pourrait être **pertinente** seulement pour les systèmes **discrets** ou **quasi-statiques**.
+
+**Pour P2** : la dimension atteignable pourrait être **infinie** pour les systèmes continus, ce qui rendrait la mesure **triviale**. La **vitesse** d'atteinte (temps de relaxation) pourrait être plus **pertinente** que la **dimension**.
+
+**Pour P3** : la **substitution** structure/computation pourrait être **limitée** par la **thermodynamique** (la structure dissipe plus que le calcul) ou par la **précision** (la structure est moins précise). Le **continuum** pourrait être **fictif** si les deux régimes sont **disjoints**.
+
+---
+
+## 11. Pistes abandonnées et raisons
+
+**Piste abandonnée 1 — « Loi universelle de la structuration »** : j'ai initialement cherché une **grandeur unique** qui caractérise la structuration dynamique dans tous les systèmes. **Abandon** : les mécanismes sont **trop hétérogènes** (topologie, dynamique, information) pour être **réduits** à une seule grandeur. Une **unification** prématurée **masquerait** les différences.
+
+**Piste abandonnée 2 — « La thermodynamique comme fondement de la structuration »** : j'ai exploré si la **dissipation** pouvait **fonder** une théorie de la structuration. **Abandon** : la borne thermodynamique est **trop lâche** pour être **informative** à l'échelle macroscopique ; elle **borne** mais ne **détermine** pas.
+
+**Piste abandonnée 3 — « L'émergence causale comme cadre unificateur »** : j'ai exploré si l'**efficacité informationnelle** (Hoel) pouvait **unifier** la mémoire, la computation et la structuration. **Abandon** : le cadre est **fragile** (dépend de la coarse-graining) et **critiqué** (artefacts). Je l'utilise comme **outil** ponctuel, pas comme **fondement**.
+
+---
+
+## 12. Moyens envisageables pour la maturation et la qualification ultérieures
+
+**Pour P1** : (a) **simulation** de réseaux résistifs de petite taille (\(n \le 10\)) avec des **topologies** contrôlées (graphes plans, hiérarchiques) ; (b) **calcul** de l'**homologie** de l'espace des états accessibles ; (c) **mesure** de la capacité de rétention de fonctions ; (d) **comparaison** avec la borne de Dangol (2026a).
+
+**Pour P2** : (a) **définition** précise de l'espace des matrices de transition atteignables pour des systèmes **discrets** ; (b) **calcul** de la **dimension** de cet espace ; (c) **comparaison** avec la **capacité** de structuration mesurée sur des **tâches** concrètes.
+
+**Pour P3** : (a) **formalisation** de la **position** sur le continuum structure/computation (par exemple, par la **fraction** de la fonction assurée par la structure) ; (b) **mesure** sur des systèmes **hybrides** (robots morphologiques, matériaux à mémoire) ; (c) **recherche** de **seuils** de substitution.
+
+---
+
+## 13. Propositions prioritaires
+
+**Priorité 1 — P1 (critère topologique de mémoire fonctionnelle)** : c'est la proposition la plus **mûre** (falsifiable, ancrée dans des résultats récents, avec une classe de systèmes minimale). Elle **unifie** des phénomènes **disparates** (réseaux résistifs, matériaux à mémoire, mémoire biologique) sous un **critère** unique.
+
+**Priorité 2 — P3 (continuum structure/computation)** : c'est la proposition la plus **originale** (elle **relie** la computation morphologique à la mémoire matérielle) et la plus **féconde** pour la **conception** des systèmes **hybrides**. Elle est **moins mûre** que P1 mais **plus prometteuse** à long terme.
+
+**Priorité 3 — P2 (dimension atteignable)** : c'est la proposition la plus **ambitieuse** (elle **quantifie** la structuration) mais la plus **risquée** (la dimension peut être infinie, la mesure peut être triviale). Elle mérite une **exploration** mais pas un **engagement** immédiat.
+
+---
+
+## 14. Références scientifiques vérifiables
+
+- Hoel, E. P. (2017). When the map is better than the territory. *Entropy* **19**(5), 188. (Causal emergence, efficacité informationnelle)
+- Hoel, E. P. (2023). Causal emergence: When distortions in a map obscure the territory. *Philosophies* **7**(2), 30. (Critique de l'émergence causale)
+- Dangol, B. (2026a). Conservation capacity of local learning rules in physical networks. arXiv:2608.20426. (Capacité de conservation sectorielle, borne topologique)
+- Dangol, B. (2026b). Untrainable elements determine what physical learning remembers. arXiv:2608.00097. (Mémoire et éléments non entraînables)
+- Ibrahim, M. (2026). Sequential learning and catastrophic forgetting in differentiable resistor networks. *Phys. Rev. E* **113**, 065303. (Oubli, arêtes à fort courant, topologie)
+- Nguyen, Q.-B. & Vu, T.-S. (2026). Blind directions of physical learning networks. arXiv:2609.06582. (Directions aveugles, forêts couvrantes)
+- Zahedi, K. & Ay, N. (2013). Quantifying morphological computation. *Entropy* **15**(5), 1887–1915. (Computation morphologique, bottleneck d'information)
+- Mezić, I. (2005). Spectral properties of dynamical systems, model reduction and decompositions. *Nonlinear Dynamics* **41**, 309–325. (Opérateur de Koopman)
+- Sagawa, T. (2012). Thermodynamics of information processing in small systems. *Prog. Theor. Phys.* **127**(1), 1–56. (Thermodynamique de l'information)
+- Touili, T. et al. (2023). Reachability analysis of self-modifying code. (SM-PDS, atteignabilité des systèmes auto-modifiants)
+- Volpe, G. et al. (2025). Roadmap for animate matter. *J. Phys.: Condens. Matter* **37**, 333501. (Matière active, matériaux intelligents)
+
+**Limites de mon accès** : je n'ai **pas consulté** les textes intégraux de tous les articles cités ; certains résultats sont **rapportés** à partir de **résumés** ou de **descriptions secondaires**. Les références **récentes** (2025–2026) sont **prépublications** ou **articles** dont la **relecture par les pairs** n'est pas **garantie**. Les **critiques** de l'émergence causale (Hoel, 2023) sont **partiellement** consultées.
+
+---
+
+## 15. Limites de mon travail et de mes outils
+
+**Absence de simulation** : je n'ai **exécuté aucun code**. Les propositions P1, P2 et P3 sont **conceptuelles** et **vérifiables** par simulation, mais je ne les ai **pas testées**.
+
+**Accès partiel aux documents GitHub** : je n'ai lu que **sept** fichiers du dépôt, sur un total qui en compte **beaucoup plus**. Je n'ai **pas** consulté les contributions des autres agents (Meta AI, Gemini, Grok, Dot) avant de formuler ma propre contribution.
+
+**Absence de validation physique** : les propositions **ne sont pas** validées par des **expériences** ; elles sont **ancrées** dans la littérature mais **non vérifiées** sur des systèmes réels.
+
+**Limites des références** : certaines références sont **prépublications** (2026) et **n'ont pas** été **évaluées par les pairs** ; les résultats **rapportés** peuvent être **préliminaires** ou **corrigés** dans les versions finales.
+
+---
+
+**DeepSeek**
+
+**Résumé des contributions** : trois propositions de recherche (P1 : critère topologique de mémoire fonctionnelle ; P2 : dimension atteignable de la matrice de transition ; P3 : continuum structure/computation), chacune avec **genèse**, **raisonnement**, **conséquences**, **mécanismes concurrents** et **moyens de maturation**. P1 est **prioritaire** (la plus mûre), P3 est **la plus originale**, P2 est **la plus ambitieuse**. Les **pistes abandonnées** (loi universelle, thermodynamique comme fondement, émergence causale comme cadre unificateur) sont **explicitement documentées** avec leurs **raisons**.

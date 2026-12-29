@@ -1,0 +1,8 @@
+# Archive des productions d'ouverture (29 décembre 2026)
+
+Les contributions sont les **nouvelles séances indépendantes**, distinctes des quatre rapports préparatoires déjà archivés en 13-CONTRIBUTIONS-INDEPENDANTES. Origine : texte transmis par Gilbert dans sa conversation de recherche (message du 29 décembre 2026, identifiant 3d7f7ace-6f48-4a04-b00b-f8de62e9c3cf) et fichier texte DeepSeek joint au même message. Les segments conservent les échappements Markdown et retours effectivement reçus, sans réécriture rédactionnelle ; la copie du message intégral permet de vérifier les frontières. DeepSeek : pièce jointe originale 28 185 octets conservée par blob Git exact. La cinquième contribution est celle de Dot, dont les quatre productions G01–G04 et C01 sont déjà archivées à l'immuable [75e3a09](https://github.com/Gilbert243/AgencityLab/tree/75e3a09233ce9a6488d1d6957a73dfea0e715c8c/research/structuration-dynamique/15-SEANCES-DECOUVERTE), et dont le message de restitution est conservé ici.
+
+- [Meta AI](Meta-AI.md), [Grok](Grok.md), [Gemini](Gemini.md), [DeepSeek](DeepSeek.txt), [Dot (restitution)](Dot-restitution-originale.md), [message complet](MESSAGE-SOURCE.txt).
+- [Mandat de confrontation](../MANDAT.md).
+
+Les revendications et limites déclarées sont celles des contributeurs, pas des validations scientifiques. Les auteurs Meta AI et Gemini déclarent ne pas avoir eu accès aux fichiers demandés, Grok et DeepSeek décrivent leurs consultations propres ; ces déclarations ne sont pas requalifiées comme preuves de lecture par Dot. La présente archive précède notre nouvelle confrontation générative.
