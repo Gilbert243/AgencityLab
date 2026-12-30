@@ -1,0 +1,59 @@
+{
+  "parameters": {
+    "a": 1.2,
+    "tprep": 1,
+    "T": 0.7,
+    "U": 1.5,
+    "V": 0.8
+  },
+  "prepared_state": 0.8735072351097474,
+  "prepared_energy": 0.38150744489453775,
+  "max_error_RK4": 2.7755575615628914e-15,
+  "rows": [
+    {
+      "deg": 0,
+      "rho": 1,
+      "y_switch": 0.8735072351097474,
+      "E_hidden": 0,
+      "free_dissipation": 0.31040438550090665,
+      "paired_work_difference": 0.661873292561907,
+      "returned_port_y": 0.37710226568831723
+    },
+    {
+      "deg": 45,
+      "rho": 0.7071067811865476,
+      "y_switch": 0.6176628893616143,
+      "E_hidden": 0.19075372244726882,
+      "free_dissipation": 0.31040438550090665,
+      "paired_work_difference": 0.46801509345679215,
+      "returned_port_y": 0.37710226568831723
+    },
+    {
+      "deg": 90,
+      "rho": 6.123233995736766e-17,
+      "y_switch": 5.348689197546033e-17,
+      "E_hidden": 0.38150744489453775,
+      "free_dissipation": 0.31040438550090665,
+      "paired_work_difference": 4.163336342344337e-17,
+      "returned_port_y": 0.37710226568831723
+    },
+    {
+      "deg": 135,
+      "rho": -0.7071067811865475,
+      "y_switch": -0.6176628893616142,
+      "E_hidden": 0.19075372244726893,
+      "free_dissipation": 0.31040438550090665,
+      "paired_work_difference": -0.46801509345679204,
+      "returned_port_y": 0.37710226568831723
+    },
+    {
+      "deg": 180,
+      "rho": -1,
+      "y_switch": -0.8735072351097474,
+      "E_hidden": 0,
+      "free_dissipation": 0.31040438550090665,
+      "paired_work_difference": -0.661873292561907,
+      "returned_port_y": 0.37710226568831723
+    }
+  ]
+}

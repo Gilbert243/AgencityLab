@@ -1,0 +1,58 @@
+{
+  "parameters": {
+    "eta": 0.5,
+    "tau": 1,
+    "rho": 0.2,
+    "delta": 0.2,
+    "grid": 3600
+  },
+  "cases": {
+    "definie": {
+      "frob2": 8,
+      "min_scalar": 1.9999999999999996,
+      "max_scalar": 2.0000000000000004,
+      "fraction_safe": 1,
+      "min_vector": 1.9999999999999996,
+      "max_vector": 2.0000000000000004,
+      "two_orthogonal": [
+        2,
+        2
+      ],
+      "three_sum": 12,
+      "three_expected": 12
+    },
+    "indefinie": {
+      "frob2": 8,
+      "min_scalar": 4.440892098500626e-16,
+      "max_scalar": 2,
+      "fraction_safe": 0.6661111111111111,
+      "min_vector": 1.9999999999999996,
+      "max_vector": 2.0000000000000004,
+      "two_orthogonal": [
+        2,
+        -2
+      ],
+      "three_sum": 6,
+      "three_expected": 6
+    },
+    "indefinie_tournee": {
+      "frob2": 8,
+      "min_scalar": 0,
+      "max_scalar": 2,
+      "fraction_safe": 0.6661111111111111,
+      "min_vector": 1.9999999999999996,
+      "max_vector": 2.0000000000000004,
+      "two_orthogonal": [
+        0,
+        2.4492935982947064e-16
+      ],
+      "three_sum": 6,
+      "three_expected": 6
+    }
+  },
+  "fixed_amplitude": {
+    "A": 0.1,
+    "D_single": 0.020000000000000004,
+    "D_three": 0.18000000000000005
+  }
+}
