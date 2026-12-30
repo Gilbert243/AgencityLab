@@ -1,0 +1,893 @@
+{
+  "sources": {
+    "hu.xlsx": {
+      "sha256": "57bca2ca8634340d56c021edcf17b82a627f5f8bd87c707d148a6d3de7c56007",
+      "bytes": 30691316
+    },
+    "memory_fig1.xlsx": {
+      "sha256": "2fc3564c22514e5ea87586df9df96e1f898adfc410e6be54aac80b8d9327fa11",
+      "bytes": 46140
+    },
+    "memory_fig3.xlsx": {
+      "sha256": "72d1486e3d44f8b8854b90945f76d466b752b667ae33f4570c8a659b2c52eb01",
+      "bytes": 1002722
+    }
+  },
+  "hu": {
+    "Fig. 4b": {
+      "0": {
+        "n": 52896,
+        "first": [
+          0,
+          0.00061082839965998
+        ],
+        "last": [
+          88.6545358896255,
+          67.7631454467773
+        ],
+        "x_min": 0,
+        "x_max": 88.6545358896255,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 52894,
+        "signed_integral_raw_units": 1423.545759038858,
+        "labels": [
+          "Raw data of experimental displacement-force curves for designed metamaterials",
+          "CI Ring  (Full-length tension)",
+          "v = 0",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": 0.00061082839965998,
+            "force_hi": 1.2583066607827833,
+            "secant_slope": 0.25153916647662466,
+            "work_channel_raw_Nmm": 4.25794938819158,
+            "work_minus_initial_force_raw_Nmm": 4.25489524619328
+          },
+          "0:10": {
+            "force_lo": 0.00061082839965998,
+            "force_hi": 1.8794114922399745,
+            "secant_slope": 0.18788006638403146,
+            "work_channel_raw_Nmm": 11.94475206054034,
+            "work_minus_initial_force_raw_Nmm": 11.93864377654374
+          },
+          "0:15": {
+            "force_lo": 0.00061082839965998,
+            "force_hi": 2.8025694427156083,
+            "secant_slope": 0.18679724095439657,
+            "work_channel_raw_Nmm": 23.56781640501218,
+            "work_minus_initial_force_raw_Nmm": 23.55865397901728
+          },
+          "4:6": {
+            "force_lo": 1.152326190010433,
+            "force_hi": 1.3715078260378082,
+            "secant_slope": 0.10959081801368764,
+            "work_channel_raw_Nmm": 2.5213869449603568,
+            "work_minus_initial_force_raw_Nmm": 0.21673456493949095
+          },
+          "30:40": {
+            "force_lo": 6.6124660672495965,
+            "force_hi": 10.097834558664337,
+            "secant_slope": 0.34853684914147404,
+            "work_channel_raw_Nmm": 82.02683682581952,
+            "work_minus_initial_force_raw_Nmm": 15.902176153323552
+          },
+          "30:50": {
+            "force_lo": 6.6124660672495965,
+            "force_hi": 14.162002055020679,
+            "secant_slope": 0.3774767993885541,
+            "work_channel_raw_Nmm": 202.07681310875017,
+            "work_minus_initial_force_raw_Nmm": 69.82749176375825
+          }
+        }
+      },
+      "3": {
+        "n": 70453,
+        "first": [
+          0,
+          -3.9970716109965
+        ],
+        "last": [
+          118.07967376709,
+          48.2963104248047
+        ],
+        "x_min": 0,
+        "x_max": 118.07967376709,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 70452,
+        "signed_integral_raw_units": 2067.9151173955074,
+        "labels": [
+          null,
+          null,
+          "v = -1",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": -3.9970716109965,
+            "force_hi": 0.4979961555349623,
+            "secant_slope": 0.8990135533062924,
+            "work_channel_raw_Nmm": -3.0594600383813124,
+            "work_minus_initial_force_raw_Nmm": 16.925898016601188
+          },
+          "0:10": {
+            "force_lo": -3.9970716109965,
+            "force_hi": 2.1219769022357995,
+            "secant_slope": 0.6119048513232299,
+            "work_channel_raw_Nmm": 3.3870203132870063,
+            "work_minus_initial_force_raw_Nmm": 43.35773642325201
+          },
+          "0:15": {
+            "force_lo": -3.9970716109965,
+            "force_hi": 3.5436103716871328,
+            "secant_slope": 0.5027121321789089,
+            "work_channel_raw_Nmm": 17.93156288928141,
+            "work_minus_initial_force_raw_Nmm": 77.88763705422892
+          },
+          "4:6": {
+            "force_lo": 0.20177485344229193,
+            "force_hi": 0.7759098163565398,
+            "secant_slope": 0.2870674814571239,
+            "work_channel_raw_Nmm": 0.9889413824769526,
+            "work_minus_initial_force_raw_Nmm": 0.5853916755923687
+          },
+          "30:40": {
+            "force_lo": 6.519999581588853,
+            "force_hi": 8.846388685593944,
+            "secant_slope": 0.23263891040050905,
+            "work_channel_raw_Nmm": 76.05807869156239,
+            "work_minus_initial_force_raw_Nmm": 10.858082875673858
+          },
+          "30:50": {
+            "force_lo": 6.519999581588853,
+            "force_hi": 11.633792160326992,
+            "secant_slope": 0.25568962893690694,
+            "work_channel_raw_Nmm": 177.4978942164329,
+            "work_minus_initial_force_raw_Nmm": 47.097902584655856
+          }
+        }
+      },
+      "6": {
+        "n": 9867,
+        "first": [
+          0,
+          0.000795364379880148
+        ],
+        "last": [
+          33.0716543197632,
+          30.0534439086914
+        ],
+        "x_min": 0,
+        "x_max": 33.0716543197632,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 9864,
+        "signed_integral_raw_units": 288.1901929419585,
+        "labels": [
+          null,
+          "CII Ring (partial-length tension)",
+          "v = 0",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": 0.000795364379880148,
+            "force_hi": 2.3488351421122124,
+            "secant_slope": 0.46960795554646645,
+            "work_channel_raw_Nmm": 5.923371533860589,
+            "work_minus_initial_force_raw_Nmm": 5.919394711961188
+          },
+          "0:10": {
+            "force_lo": 0.000795364379880148,
+            "force_hi": 4.416241846515638,
+            "secant_slope": 0.4415446482135758,
+            "work_channel_raw_Nmm": 23.02562398022402,
+            "work_minus_initial_force_raw_Nmm": 23.01767033642522
+          },
+          "0:15": {
+            "force_lo": 0.000795364379880148,
+            "force_hi": 5.90028202782775,
+            "secant_slope": 0.39329911089652464,
+            "work_channel_raw_Nmm": 48.36090079036303,
+            "work_minus_initial_force_raw_Nmm": 48.34897032466483
+          },
+          "4:6": {
+            "force_lo": 1.8786752468970316,
+            "force_hi": 2.7366895211445676,
+            "secant_slope": 0.42900713712376803,
+            "work_channel_raw_Nmm": 4.668156344605389,
+            "work_minus_initial_force_raw_Nmm": 0.9108058508113261
+          }
+        }
+      },
+      "9": {
+        "n": 5482,
+        "first": [
+          0,
+          -0.000396728515603684
+        ],
+        "last": [
+          18.3728752136231,
+          19.8732490539551
+        ],
+        "x_min": 0,
+        "x_max": 18.3728752136231,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 5480,
+        "signed_integral_raw_units": 138.12958043805367,
+        "labels": [
+          null,
+          null,
+          "v = -1",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": -0.000396728515603684,
+            "force_hi": 3.2212925354204116,
+            "secant_slope": 0.644337852787203,
+            "work_channel_raw_Nmm": 8.523237066985136,
+            "work_minus_initial_force_raw_Nmm": 8.525220709563154
+          },
+          "0:10": {
+            "force_lo": -0.000396728515603684,
+            "force_hi": 6.9689214934197805,
+            "secant_slope": 0.6969318221935384,
+            "work_channel_raw_Nmm": 34.03360024329826,
+            "work_minus_initial_force_raw_Nmm": 34.0375675284543
+          },
+          "0:15": {
+            "force_lo": -0.000396728515603684,
+            "force_hi": 13.25940550975741,
+            "secant_slope": 0.8839868158848676,
+            "work_channel_raw_Nmm": 83.05274156744704,
+            "work_minus_initial_force_raw_Nmm": 83.0586924951811
+          },
+          "4:6": {
+            "force_lo": 2.6861748021874523,
+            "force_hi": 4.0020608804993465,
+            "secant_slope": 0.6579430391559471,
+            "work_channel_raw_Nmm": 6.621966011709574,
+            "work_minus_initial_force_raw_Nmm": 1.2496164073346696
+          }
+        }
+      },
+      "12": {
+        "n": 10613,
+        "first": [
+          0,
+          3.19137573199235e-05
+        ],
+        "last": [
+          35.5725483276367,
+          12.6255716934204
+        ],
+        "x_min": 0,
+        "x_max": 35.5725483276367,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 10612,
+        "signed_integral_raw_units": 164.65705791329722,
+        "labels": [
+          null,
+          "CII Ring (partial-length compression)",
+          "v = 0",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": 3.19137573199235e-05,
+            "force_hi": 1.1027668124345833,
+            "secant_slope": 0.22054697973545268,
+            "work_channel_raw_Nmm": 2.907527839516114,
+            "work_minus_initial_force_raw_Nmm": 2.9073682707295143
+          },
+          "0:10": {
+            "force_lo": 3.19137573199235e-05,
+            "force_hi": 2.1575986917741585,
+            "secant_slope": 0.21575667780168387,
+            "work_channel_raw_Nmm": 11.030412956135429,
+            "work_minus_initial_force_raw_Nmm": 11.03009381856223
+          },
+          "0:15": {
+            "force_lo": 3.19137573199235e-05,
+            "force_hi": 3.5353166803538016,
+            "secant_slope": 0.2356856511064321,
+            "work_channel_raw_Nmm": 24.774894774929137,
+            "work_minus_initial_force_raw_Nmm": 24.774416068569337
+          },
+          "4:6": {
+            "force_lo": 0.8886308017666074,
+            "force_hi": 1.3123459087230593,
+            "secant_slope": 0.211857553478226,
+            "work_channel_raw_Nmm": 2.2063511966535443,
+            "work_minus_initial_force_raw_Nmm": 0.42908959312032957
+          }
+        }
+      },
+      "15": {
+        "n": 10837,
+        "first": [
+          0,
+          0.000135421752929688
+        ],
+        "last": [
+          36.3234634399414,
+          10.7460298538208
+        ],
+        "x_min": 0,
+        "x_max": 36.3234634399414,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 10836,
+        "signed_integral_raw_units": 150.42046160422777,
+        "labels": [
+          null,
+          null,
+          "v = -1",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": 0.000135421752929688,
+            "force_hi": 0.7626427388929164,
+            "secant_slope": 0.15250146342799736,
+            "work_channel_raw_Nmm": 1.6351832260928898,
+            "work_minus_initial_force_raw_Nmm": 1.6345061173282414
+          },
+          "0:10": {
+            "force_lo": 0.000135421752929688,
+            "force_hi": 1.6686079421153124,
+            "secant_slope": 0.16684725203623826,
+            "work_channel_raw_Nmm": 7.607069590160342,
+            "work_minus_initial_force_raw_Nmm": 7.605715372631045
+          },
+          "0:15": {
+            "force_lo": 0.000135421752929688,
+            "force_hi": 2.8225926473789067,
+            "secant_slope": 0.1881638150417318,
+            "work_channel_raw_Nmm": 18.691965088543085,
+            "work_minus_initial_force_raw_Nmm": 18.68993376224914
+          },
+          "4:6": {
+            "force_lo": 0.5792508629053044,
+            "force_hi": 0.9255051095801626,
+            "secant_slope": 0.17312712333742913,
+            "work_channel_raw_Nmm": 1.5049637999963326,
+            "work_minus_initial_force_raw_Nmm": 0.34646207418572383
+          }
+        }
+      },
+      "18": {
+        "n": 23028,
+        "first": [
+          0,
+          0.00396060943599963
+        ],
+        "last": [
+          77.1887421607971,
+          40.9620056152344
+        ],
+        "x_min": 0,
+        "x_max": 77.1887421607971,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 23027,
+        "signed_integral_raw_units": 852.8552187454382,
+        "labels": [
+          null,
+          "CIII Ring   (Full-length compression)",
+          "v = 0",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": 0.00396060943599963,
+            "force_hi": 3.585965416018671,
+            "secant_slope": 0.7164009613165343,
+            "work_channel_raw_Nmm": 10.740515131177958,
+            "work_minus_initial_force_raw_Nmm": 10.72071208399796
+          },
+          "0:10": {
+            "force_lo": 0.00396060943599963,
+            "force_hi": 4.555650701012343,
+            "secant_slope": 0.45516900915763436,
+            "work_channel_raw_Nmm": 31.42935750746591,
+            "work_minus_initial_force_raw_Nmm": 31.389751413105913
+          },
+          "0:15": {
+            "force_lo": 0.00396060943599963,
+            "force_hi": 5.072900869723627,
+            "secant_slope": 0.33792935068584184,
+            "work_channel_raw_Nmm": 55.36954645603647,
+            "work_minus_initial_force_raw_Nmm": 55.31013731449647
+          },
+          "4:6": {
+            "force_lo": 3.158287976085056,
+            "force_hi": 3.8643969745811355,
+            "secant_slope": 0.3530544992480398,
+            "work_channel_raw_Nmm": 7.088605856741178,
+            "work_minus_initial_force_raw_Nmm": 0.7720299045710659
+          },
+          "30:40": {
+            "force_lo": 7.210734963960197,
+            "force_hi": 9.140057812875769,
+            "secant_slope": 0.19293228489155717,
+            "work_channel_raw_Nmm": 80.99413204219894,
+            "work_minus_initial_force_raw_Nmm": 8.886782402596964
+          },
+          "30:50": {
+            "force_lo": 7.210734963960197,
+            "force_hi": 11.255860943729017,
+            "secant_slope": 0.20225629898844097,
+            "work_channel_raw_Nmm": 183.09308724916272,
+            "work_minus_initial_force_raw_Nmm": 38.878387969958766
+          }
+        }
+      },
+      "21": {
+        "n": 22443,
+        "first": [
+          0,
+          -0.000394821166999293
+        ],
+        "last": [
+          75.2310247421265,
+          13.4106369018555
+        ],
+        "x_min": 0,
+        "x_max": 75.2310247421265,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 22442,
+        "signed_integral_raw_units": 495.60203503413396,
+        "labels": [
+          null,
+          null,
+          "v = -1",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "0:5": {
+            "force_lo": -0.000394821166999293,
+            "force_hi": 1.6255426292022623,
+            "secant_slope": 0.32518749007385234,
+            "work_channel_raw_Nmm": 4.675277485003352,
+            "work_minus_initial_force_raw_Nmm": 4.677251590838348
+          },
+          "0:10": {
+            "force_lo": -0.000394821166999293,
+            "force_hi": 2.8150238539388934,
+            "secant_slope": 0.2815418675105893,
+            "work_channel_raw_Nmm": 16.07640260028037,
+            "work_minus_initial_force_raw_Nmm": 16.080350811950364
+          },
+          "0:15": {
+            "force_lo": -0.000394821166999293,
+            "force_hi": 3.5539871695550773,
+            "secant_slope": 0.23695879938147177,
+            "work_channel_raw_Nmm": 32.043898219679626,
+            "work_minus_initial_force_raw_Nmm": 32.049820537184615
+          },
+          "4:6": {
+            "force_lo": 1.4155870233967764,
+            "force_hi": 1.907548268456593,
+            "secant_slope": 0.24598062252990827,
+            "work_channel_raw_Nmm": 3.2895707202502766,
+            "work_minus_initial_force_raw_Nmm": 0.45839667345672375
+          },
+          "30:40": {
+            "force_lo": 5.318764702037555,
+            "force_hi": 6.688905903096945,
+            "secant_slope": 0.137014120105939,
+            "work_channel_raw_Nmm": 59.99364848876901,
+            "work_minus_initial_force_raw_Nmm": 6.806001468393461
+          },
+          "30:50": {
+            "force_lo": 5.318764702037555,
+            "force_hi": 8.357309327640055,
+            "secant_slope": 0.15192723128012497,
+            "work_channel_raw_Nmm": 135.1403525720095,
+            "work_minus_initial_force_raw_Nmm": 28.765058531258404
+          }
+        }
+      },
+      "24": {
+        "n": 33318,
+        "first": [
+          10.1838397979736,
+          23.0288124084473
+        ],
+        "last": [
+          66.0245590209961,
+          15.2022180557251
+        ],
+        "x_min": 10.1838397979736,
+        "x_max": 66.0245590209961,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 33314,
+        "signed_integral_raw_units": 739.6725935851034,
+        "labels": [
+          null,
+          "R Ring (full-length compression with a static bifurcation behavior )",
+          "v = 0",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "30:40": {
+            "force_lo": 10.306522355376021,
+            "force_hi": 10.24065269123427,
+            "secant_slope": -0.006586966414175066,
+            "work_channel_raw_Nmm": 100.54600045216935,
+            "work_minus_initial_force_raw_Nmm": -2.5192231015908533
+          },
+          "30:50": {
+            "force_lo": 10.306522355376021,
+            "force_hi": 11.59254711295555,
+            "secant_slope": 0.06430123787897646,
+            "work_channel_raw_Nmm": 209.1947311737076,
+            "work_minus_initial_force_raw_Nmm": 3.0642840661871844
+          }
+        }
+      },
+      "27": {
+        "n": 37158,
+        "first": [
+          29.3082389831543,
+          18.3529239654541
+        ],
+        "last": [
+          91.5852508544922,
+          16.2182441711426
+        ],
+        "x_min": 29.3082389831543,
+        "x_max": 91.5852508544922,
+        "strictly_decreasing_steps": 1,
+        "strictly_increasing_steps": 37150,
+        "signed_integral_raw_units": 756.3085947994844,
+        "labels": [
+          null,
+          null,
+          "v = -1",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0.0016632080078053946,
+        "max_reverse_step_mm": 0.0016632080078053946,
+        "matched_intervals": {}
+      }
+    },
+    "Supplementary Fig. 25": {
+      "0": {
+        "n": 1432,
+        "first": [
+          2.200441,
+          4.97381
+        ],
+        "last": [
+          6.996274,
+          37.23831
+        ],
+        "x_min": 2.200441,
+        "x_max": 6.996274,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 1431,
+        "signed_integral_raw_units": 94.0159445731745,
+        "labels": [
+          "Raw anisotropic data of experimental displacement-force curves for designed elements",
+          "F1, F2",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "4:6": {
+            "force_lo": 14.4324028119403,
+            "force_hi": 29.231833103346165,
+            "secant_slope": 7.399715145702933,
+            "work_channel_raw_Nmm": 43.45232186560349,
+            "work_minus_initial_force_raw_Nmm": 14.587516241722888
+          }
+        }
+      },
+      "3": {
+        "n": 12311,
+        "first": [
+          3.698936,
+          6.081617
+        ],
+        "last": [
+          44.96335,
+          3.811811
+        ],
+        "x_min": 3.698936,
+        "x_max": 44.96335,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 12309,
+        "signed_integral_raw_units": 165.80114056462048,
+        "labels": [
+          null,
+          "F3",
+          "Displacement (mm)"
+        ],
+        "reverse_excursion_mm": 0,
+        "max_reverse_step_mm": 0,
+        "matched_intervals": {
+          "4:6": {
+            "force_lo": 5.625677174488568,
+            "force_hi": 5.650749859763682,
+            "secant_slope": 0.012536342637556874,
+            "work_channel_raw_Nmm": 11.12159931926188,
+            "work_minus_initial_force_raw_Nmm": -0.12975502971525543
+          },
+          "30:40": {
+            "force_lo": 3.3730929795918367,
+            "force_hi": 3.5570307573964497,
+            "secant_slope": 0.018393777780461296,
+            "work_channel_raw_Nmm": 34.09821581283136,
+            "work_minus_initial_force_raw_Nmm": 0.3672860169129919
+          }
+        }
+      }
+    }
+  },
+  "chen": {
+    "fig_1_d": {
+      "0": {
+        "n": 61,
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          0.251829255620638,
+          0.488541602559968
+        ],
+        "x_min": 0,
+        "x_max": 0.251829255620638,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 60,
+        "signed_integral_raw_units": 0.14367873052681615,
+        "labels": [
+          "Simulation",
+          "OFF",
+          "x"
+        ],
+        "peak_x_index": 60
+      },
+      "2": {
+        "n": 59,
+        "first": [
+          0.02,
+          0.01
+        ],
+        "last": [
+          0.251752530733744,
+          0.370540786338409
+        ],
+        "x_min": 0.02,
+        "x_max": 0.251752530733744,
+        "strictly_decreasing_steps": 0,
+        "strictly_increasing_steps": 58,
+        "signed_integral_raw_units": 0.030681311709095414,
+        "labels": [
+          null,
+          "ON",
+          "x"
+        ],
+        "peak_x_index": 58
+      },
+      "4": {
+        "n": 768,
+        "first": [
+          0.000762666666666667,
+          0.000891444444444443
+        ],
+        "last": [
+          -0.00182266666666634,
+          -0.0483163111111117
+        ],
+        "x_min": -0.00182266666666634,
+        "x_max": 0.254953333333333,
+        "strictly_decreasing_steps": 386,
+        "strictly_increasing_steps": 381,
+        "signed_integral_raw_units": 0.01686907515633353,
+        "labels": [
+          "Experimental",
+          "OFF",
+          "x"
+        ],
+        "peak_x_index": 381,
+        "matched_strain_intervals": {
+          "0.05": {
+            "loading_integral": 0.013584746044980717,
+            "unloading_integral": 0.008964073870025575,
+            "branch_area": 0.004620672174955142,
+            "loading_ordinate_at_end": 0.48374273787575134,
+            "unloading_ordinate_at_end": 0.37505276517546554
+          },
+          "0.1": {
+            "loading_integral": 0.04487109406081697,
+            "unloading_integral": 0.03543823643279437,
+            "branch_area": 0.009432857628022602,
+            "loading_ordinate_at_end": 0.733463401596807,
+            "unloading_ordinate_at_end": 0.6504136571428555
+          },
+          "0.15": {
+            "loading_integral": 0.0828336661134186,
+            "unloading_integral": 0.0699448575398684,
+            "branch_area": 0.012888808573550195,
+            "loading_ordinate_at_end": 0.7529544362643477,
+            "unloading_ordinate_at_end": 0.6978084140516267
+          },
+          "0.2": {
+            "loading_integral": 0.11794779779980435,
+            "unloading_integral": 0.10275632817169585,
+            "branch_area": 0.015191469628108509,
+            "loading_ordinate_at_end": 0.6348357442882626,
+            "unloading_ordinate_at_end": 0.5965081790533737
+          },
+          "0.25": {
+            "loading_integral": 0.14550210502750885,
+            "unloading_integral": 0.12900868462684306,
+            "branch_area": 0.016493420400665787,
+            "loading_ordinate_at_end": 0.47522953707040294,
+            "unloading_ordinate_at_end": 0.46126535981182704
+          }
+        }
+      },
+      "6": {
+        "n": 768,
+        "first": [
+          0.000751999999999999,
+          -0.00360047222222222
+        ],
+        "last": [
+          -0.00174333333333352,
+          -0.006910847222222
+        ],
+        "x_min": -0.00174333333333352,
+        "x_max": 0.254954666666666,
+        "strictly_decreasing_steps": 386,
+        "strictly_increasing_steps": 381,
+        "signed_integral_raw_units": 0.0025072117730878824,
+        "labels": [
+          null,
+          "ON",
+          "x"
+        ],
+        "peak_x_index": 381,
+        "matched_strain_intervals": {
+          "0.05": {
+            "loading_integral": 0.000787431404237335,
+            "unloading_integral": 0.0006218891914532166,
+            "branch_area": 0.00016554221278411842,
+            "loading_ordinate_at_end": 0.03310684833333331,
+            "unloading_ordinate_at_end": 0.029183606481481716
+          },
+          "0.1": {
+            "loading_integral": 0.003300988675473595,
+            "unloading_integral": 0.002770862646094816,
+            "branch_area": 0.000530126029378779,
+            "loading_ordinate_at_end": 0.06509956429166673,
+            "unloading_ordinate_at_end": 0.05496377074966549
+          },
+          "0.15": {
+            "loading_integral": 0.007238855742426393,
+            "unloading_integral": 0.0061923291627716225,
+            "branch_area": 0.0010465265796547702,
+            "loading_ordinate_at_end": 0.09775497512790633,
+            "unloading_ordinate_at_end": 0.0877512457534485
+          },
+          "0.2": {
+            "loading_integral": 0.014616560173477403,
+            "unloading_integral": 0.012934049175253507,
+            "branch_area": 0.0016825109982238958,
+            "loading_ordinate_at_end": 0.20574614570072705,
+            "unloading_ordinate_at_end": 0.19260394807005912
+          },
+          "0.25": {
+            "loading_integral": 0.02858388591059772,
+            "unloading_integral": 0.02616487254979214,
+            "branch_area": 0.0024190133608055775,
+            "loading_ordinate_at_end": 0.35289828077588203,
+            "unloading_ordinate_at_end": 0.3388271161971832
+          }
+        }
+      }
+    },
+    "programming_sheets": {
+      "fig_3_a": {
+        "rows": 502,
+        "columns": 4,
+        "header": [
+          [
+            "Simulation",
+            null,
+            "Experimental",
+            null
+          ],
+          [
+            "x",
+            "y",
+            "x",
+            "y"
+          ]
+        ]
+      },
+      "fig_3_b": {
+        "rows": 318,
+        "columns": 8,
+        "header": [
+          [
+            "Magnetic field",
+            null,
+            null,
+            null,
+            "Magnetid field gradient",
+            null,
+            null,
+            null
+          ],
+          [
+            "Measurements",
+            null,
+            "Analytical",
+            null,
+            "Measurements",
+            null,
+            "Analytical",
+            null
+          ]
+        ]
+      },
+      "fig_3_d": {
+        "rows": 24710,
+        "columns": 12,
+        "header": [
+          [
+            "Current (0 to 30 s)",
+            null,
+            null,
+            null,
+            "Current (10030 to 10060 s)",
+            null,
+            null,
+            null,
+            "Position (0 to 30 s)",
+            null,
+            "Position (10030 to 10060 s)",
+            null
+          ],
+          [
+            "Control",
+            null,
+            "Output",
+            null,
+            "Control",
+            null,
+            "Output",
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      }
+    }
+  },
+  "openpyxl": "3.1.5"
+}
