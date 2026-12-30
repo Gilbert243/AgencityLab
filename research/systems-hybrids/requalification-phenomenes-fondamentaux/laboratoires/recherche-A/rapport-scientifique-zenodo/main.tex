@@ -1,0 +1,164 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,array}
+\usepackage[margin=24mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\hypersetup{pdftitle={Acquisition and Preservation of Capabilities in Constrained Systems: A Computational Investigation and Its Limits},pdfauthor={Gilbert Bemwiz},pdfkeywords={cumulative acquisition, capability preservation, constrained reachability, robust optimization, causal information, physical learning, negative results}}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.35em}
+\newcommand{\R}{\mathbb{R}}
+\title{Acquisition and Preservation of Capabilities in Constrained Systems:\\A Computational Investigation and Its Limits}
+\author{Gilbert BEMWIZ}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A system may admit several functions simultaneously without permitting their cumulative acquisition. We investigate this distinction through four independently checked computational instruments: static compatibility, constrained reachability, the effect of acquisition rules, and causal information. Exact finite and affine examples separate incompatibility, lack of a preserving path, obstruction of a particular rule, and insufficient information before an action. Subsequent investigations combine uncertain actuation, coordination costs, observation costs and policy representation. They establish specific changes of feasibility under explicit contracts, including cases in which a coupled action remains advantageous despite taking longer than serial actions. A reanalysis of published mechanical learning data illustrates the difference between observed error reduction and verified joint satisfaction of preassigned tolerances. The results are explained by established robust optimization, reachability, planning and partially observed control. They do not establish a universal law, a physical energy advantage, or a new fundamental quantity. The residual question concerns prospective, lower-cost guarantees of compatible acquisition when the mechanism of transformation itself changes. The available evidence does not qualify that question as a demonstrated contribution; the experimental programme is suspended in its current classes. This report preserves the results, counterexamples, negative findings and conditions for reopening the investigation.
+\end{abstract}
+\noindent\textbf{Keywords:} cumulative acquisition; capability preservation; constrained reachability; robust optimization; causal information; physical learning; negative results.
+
+\section{The problem: possession of a function is not possession of its future}
+Consider a system that has learned to perform one function and is subsequently required to perform another. The existence of a configuration satisfying both functions is a property of the configurations. The ability to obtain such a configuration from the current one is a property of the allowed transformations. The ability to choose a safe transformation without complete knowledge is a property of the information available when the decision must be made. These are different assertions. A failure to distinguish them can turn a limitation of an acquisition rule into an apparent limit of the material, or a failure of a search into an alleged impossibility.
+
+This question is motivated by the accumulation of useful capacities in material, computational and hybrid systems. It does not assume intention, intelligence, consciousness, or a universal scalar measure of capability. In particular, retaining information about an old response does not imply that the response remains available during a transformation. Conversely, failure to express an old response does not by itself establish destruction of its physical substrate. This distinction is pertinent to the context-dependent expression of motor memory \cite{heald}. It is also essential to avoid identifying the acquisition of a new function with a change in the mechanism by which functions may be acquired.
+
+The present investigation (Research A) is distinct from Research B and M-SLAB. Its purpose is to report what the qualified instruments and successive campaigns actually established, why their strongest observations are not currently fundamental discoveries, and which residual question remains. The historical experiments were conducted on finite, affine, ideal resistive and symbolic models. No physical experiment was conducted for this project; the only physical observations reported below were obtained from published data. The programme preserves unsuccessful as well as successful cases.
+
+\section{Contract and discriminating questions}
+Let \(q\) denote a configuration, \(f_i(q)\) a specified response, and \(D_i\) its prescribed acceptable set. For already acquired responses \(i\in I\), define the safe set
+\[
+ S_I=\{q:f_i(q)\in D_i\ \forall i\in I\}.
+\]
+For a new response \(j\), the joint feasible set is \(S_I\cap S_{\{j\}}\). An allowed primitive \(a\) produces a transition \(q\to q'\), subject to the resource and state constraints of a given contract. A preserving path must stay in \(S_I\) at every required intermediate state; where a continuous realization is part of the contract, the entire admissible ramp must satisfy the constraint. A terminal-only path need not satisfy it between endpoints. Under uncertainty, the path or policy is required to satisfy the specified conditions for all worlds consistent with the observations. A finite computational cap limits certification, not necessarily physical possibility.
+
+These definitions distinguish four instruments:
+\begin{enumerate}
+\item A1: whether the joint feasible set is nonempty, in the continuum or a specified discrete representation, and with a specified margin.
+\item A2: whether a legal path from the initial state reaches that set, under budgets and preservation constraints.
+\item A3: whether a particular acquisition rule realizes a path when one exists, and whether any monotone improvement path exists in a specified graph.
+\item A4: whether a causal policy, given only its allowed observations and resources, can guarantee acquisition while preserving the old responses.
+\end{enumerate}
+The hierarchy is conditional on a common contract. A positive terminal feasibility result cannot establish preservation; a negative greedy result cannot establish infeasibility; clairvoyant paths in each hidden world cannot establish the existence of a single causal policy. The analysis separates these rather than assigning them interchangeable numerical scores.
+
+\section{Qualification of the instruments}
+The instrument qualification was completed on 28 December 2026 in the restricted classes described above. The historical programs were reexecuted in isolation (Node 24.24.0, Python 3.12.16, Linux x86\_64). Independent implementations used rational polygon clipping, explicit path enumeration, rational graph search, and action-history maps as appropriate. The historical qualification report states the following results; units of checks differ and must not be added.
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l X X@{}}
+\toprule
+Instrument & Native replay & Independent check or scope\\
+\midrule
+A1 & 535 cases, 8,177 oracle calls & 535 labels concordant; 7 injected mutations detected; compact rational affine and ideal DC cases\\
+A2 & 73 cases, 669 assertions & 803 cross-checked facts, 162 additional contract calls; 8 mutations detected; finite actions and modeled ramps\\
+A3 & 78 cases & 468 historical traces, 156 independent closures, 3,087 traces at explicit horizons; 9 mutations detected; ideal star network\\
+A4 & 590 tests, six outputs bit-identical & 8,626 oracle groups, 1,216 cap cases including 666 UNKNOWN; 9 mutations detected; finite deterministic worlds\\
+\bottomrule
+\end{tabularx}
+\caption{Selected results of instrument qualification (not independent observations of physical systems).}
+\end{table}
+A zero-discrepancy finite check is not a proof of coverage on all possible inputs. A1 independent checking detected a deliberately introduced restriction missed by the historical bench. Such failures are part of the evidence that the instruments can discriminate, not simply reproduce the intended result. The second ideal spring substrate was also checked analytically and numerically; the programme did not qualify real materials, arbitrary network architectures, full memory budgets or energy consumption.
+
+\section{Campaign I: separating the obstructions}
+\subsection{A1: compatibility and precision}
+The first survey comprised 1,260 combinations, 7,330 continuous-oracle calls and integer-grid comparisons; a separate refinement exercise comprised 500 contracts and 851,700 enumerated grid points. Two continuously feasible intersections remained absent on the grids with steps \(1,1/2,1/4,1/8\). One exact witness has
+\[
+4(x-y)\in[9,17],\quad4(x+2y)\in[19,27],
+\quad4(2x+y)\in[20,28],\quad (x,y)\in[0,4]^2.
+\]
+The first two expressions sum to the third. Their lower bounds sum to its upper bound, 28. Hence \(4(x-y)=9\) and \(4(x+2y)=19\); the unique solution is \((37/12,5/6)\). Neither coordinate pair can belong to a dyadic grid. A grid with denominator 12 admits it. The obstruction depends on the support and its representation, not on a general impossibility of joint realization. An intersection with nonempty interior eventually meets sufficiently fine nested dyadic grids, whereas exact lower-dimensional intersections need not. This is elementary rational geometry, consistent with the classical distinction between convex and lattice feasibility \cite{doignon}.
+
+\subsection{A2: compatibility and access}
+Among 1,134 contracts in the finite survey, ten exploratory zero-tolerance cases admitted terminal acquisition but lacked a preserving path; that difference did not recur in the corresponding 162 confirmatory contracts. No such gap was observed at the two studied positive tolerances; this does not prove their general sufficiency.
+
+A discriminating family used the initial state \((0,0)\), target \(x+y=4\) in \([0,2]^2\), and the existing requirement \(\lvert k(x-y)\rvert\leq\tau\). Each unit increment costs one write, and the horizon is four. For positive integer \(k\), if \(\tau<k\), either first increment violates the existing requirement. If \(\tau\ge k\), alternating increments reach \((2,2)\) while maintaining the band. Thus in this class the preservation condition is \(\tau\geq k\) together with at least four writes. The 60 archived contracts yielded 40 terminal-accessible and 20 preserving cases. The same endpoints are compatible even when the primitive moves cannot realize a safe path. This is constrained reachability, not a novel physical law.
+
+\subsection{A3: acquisition rule versus preserving path}
+In the ideal star network with positive conductances \(x,y\) and fixed branch \(f\), the two dimensionless responses in the witness are \(x/(x+y+f)\) and \(y/(x+y+f)\). For \(K=3,\ f=1\), starting at \((1,1)\), let the old response \(x/(x+y+1)\) remain within \(1/3\pm1/10\) and the new response \(y/(x+y+1)\) target \(2/5\) within \(1/30\). Only unit increments are allowed.
+\[
+(1,1)\longrightarrow(1,2)\longrightarrow(2,2).
+\]
+The old response is \(1/3,1/4,2/5\), within the band. The absolute new-response error is \(1/15,1/10,0\). The alternative first increment takes the old response to \(1/2\), outside its band. A strictly improving rule for the new response therefore cannot begin a preserving acquisition, although one exists. The proof concerns this graph and these unit increments, not arbitrary actuators or materials.
+
+The exhaustively specified diagnostic set contained 3,916 needs, 791 accessible under preservation, and 63 cases in which three investigated greedy rules failed despite an admissible path. An independently written rational breadth-first search verified these counts. The compared rules were not optimized implementations of all established physical learning algorithms. The failure of three rules is not a failure of all local rules, much less a physical impossibility.
+
+\subsection{A4: information at the time of action}
+The second finite population used 320 exploratory and 160 confirmatory models with a three-step horizon and a budget of six. Static, offline and causal tests used different information contracts.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Criterion & Exploration & Confirmation\\\midrule
+Static compatibility in all worlds &155&60\\
+Offline paths in all worlds &45&23\\
+Causal guarantee without additional information &26&12\\
+Full support diagnosis &45&21\\
+Perfect free feedback after action &39&18\\
+\bottomrule
+\end{tabular}
+\caption{Success counts in the 480-model population. The columns are synthetic populations, not estimates of real-world frequency.}
+\end{table}
+Two confirmatory cases admitted a feedback policy but not a separate full-support diagnosis within the original horizon and budget. Feedback was perfect and free in that contract, whereas diagnosis cost a step. Changing the costs or horizon changes the comparison. The observations therefore do not establish a universal information advantage. They motivate a comparison of sensing and acting under matched resource contracts.
+
+\section{Campaign II: robustness, coordination and the price of information}
+The second campaign retained the original populations where appropriate rather than regarding their variants as independent observations. A1 introduced explicit independent box perturbations and checked the implications of rounding. In the 500-contract refinement family, 125 were continuously feasible, 102 had positive margin and 23 had zero radius. A zero-margin mathematical solution may fail a robust certification without being physically impossible under correlated error. The two dyadic obstructions were recovered by a denominator-12 grid.
+
+A2 examined multicriteria fronts (time, write cost, peak deviation of the old function) for the 1,134 contracts. Serial action required temporary loss in ten cases; 24 had multiple nondominated vectors. Under the modeled coupled action, six formerly terminal-impossible cases became possible and ten additional cases became preserving. These counts overlap. The change pertains to the permitted primitive, not a free reduction of material cost. Independent exhaustive prefix checks agreed with the dynamic-programming fronts.
+
+A3 reexamined the same 3,916 needs. Of the 791 reachable under preservation, 97 admitted no path with nonincreasing new-response error; in 18 the minimal peak error exceeded the initial value. A nonmonotone beam search of width one recovered all 791 in the increasing family. This did not generalize: a separately generated stress set with reversible actions contained 297 accessible cases, of which width one recovered 291, width two recovered 297 with some nonoptimal paths, and width four recovered all 297. No universal completeness of beam search follows. Classical graph search, including A* \cite{astar}, and nonmonotone optimization \cite{grippo} explain the mechanism.
+
+A4 examined seven sensing contracts on the same 480 models. At horizon three and budget six, the confirmatory counts were 12 without observation, 21 with diagnosis, 18 with free feedback, 17 with feedback costing one additional unit, 16 at cost two, 16 with separate state observation and 22 with diagnosis plus paid feedback. The model assigns no measured Joules to any unit. The different timing, price and object of an observation matter; the ranking is conditional on those choices. Established partially observed control and sequential sensing are the appropriate comparators \cite{pomdp,sensing}.
+
+\section{Campaign III: interactions between mechanisms}
+Two interaction studies tested whether combinations remained informative after accounting for more of the costs. In the first, 111 selected configurations (63 earlier greedy-disagreement cases and 48 controls) produced 666 contracts and 1,332 exact fronts. The hybrid architecture retained serial actions and added a coordinated pair consuming two writes. Uncertainty, the maximum mismatch of progression and coordination time were explicit; old functions had to remain within their safe band over the ramp. Independent rational affine checks validated 721 certificates and 2,285 arcs.
+
+At ideal synchronization, 63 time advantages were found; 46 remained under a maximal mismatch corridor. With perturbation radius \(1/20\), mismatch \(1/4\), and one coordination tick, 44 frontier extensions included seven cases feasible only with the hybrid actions. These seven persisted even when the coupled action took longer than two serial writes, with the same maximal write budget and sufficient horizon. No gain remained at perturbation \(1/10\) and mismatch one. Computation was not free: in the first stated nonideal contract, 30,536 serial versus 48,248 hybrid ratio evaluations were recorded. A four-to-three-tick advantage would be eliminated by an additional one-tick setup, or by an evaluation cost of at least \(1/72\) tick in the specific simplified cost comparison. These are exact finite design contrasts, not measurements of actual coordination energy.
+
+The second study combined a hidden permutation of actuators, unknown support, observation, coordination and finite policy budgets. Of 5,184 factorial contracts there were 1,684 guaranteed policies, 3,339 NO and 161 UNKNOWN under the specified compiler cap. All 1,684 policies were replayed over 2,896 worlds; independent trace and witness checks agreed. A coupled action could replace a preliminary observation in certain worlds because observing after an unsafe action cannot repair an already violated requirement. Strict complementarity occurred in one exploratory quartet of 108; none was found among the confirmatory quartets (four undecided, 104 decided). Mandatory setup eliminated that witness and removed some other gains. In an expanded-cap comparison, the 161 UNKNOWN cases became 82 YES and 79 NO. This is a limit of computation under the first cap, not a physical impossibility.
+
+A directed acyclic policy representation shared equivalent subtrees. Of 1,756 controllers replayed on 3,098 worlds, 306 were strictly compacted; 12 of 72 examined tree-related refusals were recovered constructively. This does not establish an optimum over arbitrary programs. Policy length, interpreter storage, transient computation and knowledge of the model are distinct. Allowing an optional action cannot destroy an already admissible policy when all resources and other conditions are unchanged; a solver becoming UNKNOWN is not a loss of the underlying capacity.
+
+\section{Confrontation with material observations and existing knowledge}
+The reanalysis of Lee, Mulder and Hopkins' mechanical neural-network data \cite{lee} used ten archived settings, with the same 21 gain coordinates tested under two force cases, yielding 80 scalar displacements. The authors' files specify target and measured nodal positions. The mean squared Euclidean displacement error decreased from \(0.3097027494\) to \(0.06324422356\) square millimetres; the respective maximum component errors at the last setting were \(0.2263809004\) and \(0.2250431660\) mm. The archived sequence contains nonmonotone error changes. There was no independently specified acceptance tolerance in the material inspected; the contract A1 therefore remains UNKNOWN on these data. None of A2--A4 is validated by the sampled trajectories alone. This is reanalysis of third-party measurements, not a new physical experiment; the original article abstract and archived materials were consulted, not an asserted full-text reading.
+
+Existing scientific results make a generic claim about the changing potential for acquisition untenable. Zhu et al.\ \cite{zhu}, experimentally, report distinct subsequent responses of memristors at the same observed conductance after different stimulation histories (primary abstract consulted). Zohora et al.\ \cite{zohora} examine metaplastic consolidation and continued learning in networks, including a trade-off between old-task preservation and later acquisition; their estimates of update cost do not constitute a full-system physical energy measurement. Dillavou et al.\ \cite{dillavou} study learning networks in which drifting components can produce cycling even where a common solution exists; a fixed-bias and curvature model accounts for much of the effect and a change in the update protocol mitigates it. Their article is consequently a stringent comparator for any claim that acquisition transforms the mechanism itself. An observation of drift or a different future response does not alone establish a new phenomenon.
+
+Falk et al.\ \cite{falk} demonstrate in simulated adaptable materials how alternating tasks can select configurations with shorter paths to another function, including irreversible bond-removal cases. The reported advantage concerns switching between functions, not necessarily simultaneous preservation, and is expressed in changes of modeled parameters rather than measured energy. Thus even the idea of configurations with similar current performance but different future transformation costs has a direct antecedent. The present evidence does not overcome that comparator.
+
+The available mathematical explanations are equally strong: feasibility in a representation, robust constraints \cite{bental}, viability and reachability, multicriteria paths \cite{martins}, graph search, and policies under partial observation \cite{pomdp}. In the studied contracts, combining these descriptions suffices. No assumption that a new theory must be found was needed to make the investigations meaningful.
+
+\section{Verdict and residual question}
+The proposition that joint compatibility, a preserving trajectory, the performance of a rule and causal guarantee are different is useful for experimental design. The archived witnesses make these distinctions tangible and reproducible. They are not a discovery of a new fundamental law or of a universal measure of cumulative acquisition. The published experiments and exact controls delimit rather than generalize the claims. The comparative gain at equal declared write budget does not imply equal complete resources: actuators, their manufacture, sensing, calibration, coordination, computation and maintenance were not all measured. No new energy-efficiency or material impossibility is established.
+
+The remaining prospective question is narrower: when the physical mechanism of available transformations itself evolves, can one determine \emph{before acquisition} which additional functions can be obtained while preserving specified functions, at lower complete cost than identifying the mechanism or testing every possible acquisition? Classical metaplastic models, identification, geometry and constrained control are the baseline. A lower-cost certificate or a support-specific impossibility could be interesting, but neither is established.
+
+Reopening requires a class with independently measurable evolution of the means of transformation, a distinction from fixed drift or bias, new objectives withheld before calibration, a preassigned old-function tolerance and preservation interval, actual resource accounting including sensing and setup, and comparison against appropriate classical models. The previously examined physical datasets do not jointly supply these observations. Their synthetic combination would not constitute a new observed material phenomenon.
+
+Without this report the scientific literature loses no demonstrated fundamental law; the research programme would lose a set of diagnostic instruments, negative witnesses and constraints on a future experiment. It is on that basis that the investigation in its current classes is suspended. No prospective hypothesis has been promoted into an established result. A-P remains conditional; Research B and M-SLAB retain their independent verdicts.
+
+\section*{Availability and reproducibility}
+All original programs, protocols, traces, checksums, negative cases, and reports are preserved in the repository under the \texttt{research-A} laboratory directory at the following immutable references. The numerical evidence reported here was generated in the historical campaigns, not reexecuted for the present report.
+\begin{itemize}
+\item Instrument qualification: \href{https://github.com/Gilbert243/AgencityLab/commit/7e9befae01c45a5931b3e795927b6f88794c1f56}{7e9befae}; from the research-A directory, run the following in an isolated environment as specified there:\par\texttt{python3 consolidation/run\_all.py}.
+\item First campaign: \href{https://github.com/Gilbert243/AgencityLab/commit/88838a925840091cdd2db2e8833ecba915435445}{88838a9}; \path{observations/campagne-20261228}, scripts \texttt{run-campagne.mjs}, \texttt{analyse.mjs}, native manifests and raw files. The original report records byte-identical Node outputs.
+\item Campaign II, interaction studies and final maturation: \href{https://github.com/Gilbert243/AgencityLab/tree/344782d35c8abed8b87e51d8807327c9661717cc/research/systems-hybrids/requalification-phenomenes-fondamentaux/laboratoires/recherche-A}{344782d, research-A tree}; subdirectories:\par\texttt{observations/campagne-02-20261228};\par\texttt{observations/investigation-interactions-20261228};\par\texttt{programme-recherche}. Each script's precise inputs and reproduction command are stated in its archived report.
+\item External mechanical dataset: \href{https://github.com/Ryan-H-Lee/MechanicalNeuralNetworkData/tree/aa5a281aea741fd9da4dea46b9bcf4f9d6a47500/ExperimentalStudyPPS}{author data at aa5a281}; archived reanalysis in \path{observations/campagne-20261228/comparateur-lee}.
+\end{itemize}
+The data are synthetic except for the explicitly acknowledged published measurements. No claim about priority, external review or publication acceptance is made.
+
+\begin{thebibliography}{99}
+\bibitem{heald} J. B. Heald, M. Lengyel and D. M. Wolpert, Contextual inference underlies the learning of sensorimotor repertoires, Nature (2021). \url{https://doi.org/10.1038/s41586-021-04129-3}.
+\bibitem{doignon} J.-P. Doignon, Convexity in crystallographical lattices, 1973. \url{https://doi.org/10.1007/BF01949705}.
+\bibitem{astar} P. E. Hart, N. J. Nilsson and B. Raphael, A formal basis for the heuristic determination of minimum cost paths, 1968. \url{https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/astar.pdf}.
+\bibitem{grippo} L. Grippo, F. Lampariello and S. Lucidi, A nonmonotone line search technique for Newton's method, 1986. \url{https://doi.org/10.1137/0723046}.
+\bibitem{pomdp} L. P. Kaelbling, M. L. Littman and A. R. Cassandra, Planning and acting in partially observable stochastic domains, 1998.
+\bibitem{sensing} Greedy Algorithms for Sequential Sensing Decisions, IJCAI (2009). \url{https://ijcai.org/proceedings/2009/316}.
+\bibitem{lee} R. H. Lee, E. A. B. Mulder and J. B. Hopkins, Mechanical neural networks: Architected materials that learn behaviors, Science Robotics 7(71), eabq7278 (2022). \url{https://doi.org/10.1126/scirobotics.abq7278}.
+\bibitem{zhu} X. Zhu, C. Du, Y. Jeong and W. D. Lu, Emulation of synaptic metaplasticity in memristors, 2017. \url{https://doi.org/10.1039/C6NR08024C}.
+\bibitem{zohora} F. T. Zohora et al., Probabilistic metaplasticity for continual learning with memristors in spiking networks, 2024. \url{https://doi.org/10.1038/s41598-024-78290-w}.
+\bibitem{dillavou} S. Dillavou, M. Guzman, A. J. Liu and D. J. Durian, Understanding and embracing imperfection in physical learning networks, arXiv:2505.22887v2 (2026). \url{https://arxiv.org/html/2505.22887v2}.
+\bibitem{falk} M. J. Falk et al., Learning to learn by using nonequilibrium training protocols for adaptable materials, PNAS 120:e2219558120 (2023). \url{https://doi.org/10.1073/pnas.2219558120}.
+\bibitem{bental} A. Ben-Tal and A. Nemirovski, Robust solutions of uncertain linear programs, 1999. \url{https://doi.org/10.1016/S0167-6377(99)00016-4}.
+\bibitem{martins} E. Q. V. Martins, On a multicriteria shortest path problem, 1984. \url{https://doi.org/10.1016/0377-2217(84)90077-8}.
+\end{thebibliography}
+\end{document}
