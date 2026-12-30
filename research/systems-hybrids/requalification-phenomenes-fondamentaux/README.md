@@ -153,3 +153,13 @@ Le mandat suivant a distingué la sélection des véritables problèmes scientif
 
 ## Qualification internationale ciblée (28 décembre 2026)
 [Rapport autonome](qualification-internationale-ciblee/00-RAPPORT-QUALIFICATION-CIBLEE.md), [registre critique](qualification-internationale-ciblee/01-REGISTRE-CRITIQUE.md), [protocole recommandé et arbitrage](qualification-internationale-ciblee/02-PROGRAMME-ET-ARBITRAGE.md). Chen–Wei 2026 resserre I ; II reste la porte d'investigation la mieux documentée ; III sans lancement autonome, IV réserve spécialisée. Pas de nouveau calcul, expérience, publication ni reprise M-SLAB. Les acquis et la branche main restent intacts.
+
+## Actualisation bibliographique — 30 décembre 2026
+
+Les rapports autonomes des recherches A et B ont été déposés par Gilbert BEMWIZ dans Zenodo (accès ouvert, type Report, non évalués par les pairs). Les DOI et métadonnées ont été vérifiés auprès de Zenodo et DataCite; les fichiers publics ont été téléchargés et comparés aux PDF archivés. Pour citer une version précise, utiliser son DOI de version. Les publications ne changent aucun arbitrage scientifique ni les suspensions conditionnelles.
+
+- [Recherche A : acquisition et préservation de capacités](laboratoires/recherche-A/rapport-scientifique-zenodo/README.md) — [DOI version 10.5281/zenodo.25797713](https://doi.org/10.5281/zenodo.25797713), [DOI concept](https://doi.org/10.5281/zenodo.25797712).
+- [Recherche B : transformabilité future](laboratoires/recherche-B/rapport-zenodo-20261230/README.md) — [DOI version 10.5281/zenodo.25797941](https://doi.org/10.5281/zenodo.25797941), [DOI concept](https://doi.org/10.5281/zenodo.25797940).
+- [Catalogue bibliographique canonique sur main](https://github.com/Gilbert243/AgencityLab/blob/main/research/PUBLICATIONS.md).
+
+M-SLAB, Dynamic Memory Frontier et Heterogeneous Memory Adaptation conservent leurs manuscrits distincts, en attente de révision humaine; ils ne sont pas identifiés comme publications officielles. Les compléments prédictifs et de transposition sont des investigations scientifiques internes séparées.
