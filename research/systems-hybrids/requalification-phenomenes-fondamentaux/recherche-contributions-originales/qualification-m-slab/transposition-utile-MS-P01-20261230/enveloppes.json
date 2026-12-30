@@ -1,0 +1,245 @@
+{
+  "profiles": 7,
+  "exact_polygon_checks": 21,
+  "divergences": 0,
+  "cases": [
+    {
+      "index": 98,
+      "historical_bound": "1",
+      "final_bound": "1/10",
+      "comparators": {
+        "A": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 4,
+          "peak_vertices_after_initial_pair": 7,
+          "vertices_after_query": 3,
+          "archive_json_bytes": 430,
+          "vertex_json_bytes": 99
+        },
+        "B": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 4,
+          "peak_vertices_after_initial_pair": 6,
+          "vertices_after_query": 4,
+          "archive_json_bytes": 445,
+          "vertex_json_bytes": 93
+        },
+        "union": {
+          "historical_records": 46,
+          "raw_strip_inequalities": 92,
+          "vertices_before_query": 4,
+          "peak_vertices_after_initial_pair": 7,
+          "vertices_after_query": 0,
+          "archive_json_bytes": 874,
+          "vertex_json_bytes": 96
+        }
+      }
+    },
+    {
+      "index": 1617,
+      "historical_bound": "1",
+      "final_bound": "1/10",
+      "comparators": {
+        "A": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 5,
+          "peak_vertices_after_initial_pair": 7,
+          "vertices_after_query": 4,
+          "archive_json_bytes": 418,
+          "vertex_json_bytes": 111
+        },
+        "B": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 6,
+          "peak_vertices_after_initial_pair": 6,
+          "vertices_after_query": 5,
+          "archive_json_bytes": 428,
+          "vertex_json_bytes": 128
+        },
+        "union": {
+          "historical_records": 46,
+          "raw_strip_inequalities": 92,
+          "vertices_before_query": 4,
+          "peak_vertices_after_initial_pair": 7,
+          "vertices_after_query": 0,
+          "archive_json_bytes": 845,
+          "vertex_json_bytes": 88
+        }
+      }
+    },
+    {
+      "index": 2107,
+      "historical_bound": "1",
+      "final_bound": "1/10",
+      "comparators": {
+        "A": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 8,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 3,
+          "archive_json_bytes": 434,
+          "vertex_json_bytes": 176
+        },
+        "B": {
+          "historical_records": 24,
+          "raw_strip_inequalities": 48,
+          "vertices_before_query": 5,
+          "peak_vertices_after_initial_pair": 7,
+          "vertices_after_query": 3,
+          "archive_json_bytes": 437,
+          "vertex_json_bytes": 112
+        },
+        "union": {
+          "historical_records": 47,
+          "raw_strip_inequalities": 94,
+          "vertices_before_query": 5,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 0,
+          "archive_json_bytes": 870,
+          "vertex_json_bytes": 111
+        }
+      }
+    },
+    {
+      "index": 6125,
+      "historical_bound": "2",
+      "final_bound": "1/10",
+      "comparators": {
+        "A": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 8,
+          "peak_vertices_after_initial_pair": 10,
+          "vertices_after_query": 5,
+          "archive_json_bytes": 422,
+          "vertex_json_bytes": 176
+        },
+        "B": {
+          "historical_records": 22,
+          "raw_strip_inequalities": 44,
+          "vertices_before_query": 6,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 3,
+          "archive_json_bytes": 411,
+          "vertex_json_bytes": 139
+        },
+        "union": {
+          "historical_records": 45,
+          "raw_strip_inequalities": 90,
+          "vertices_before_query": 6,
+          "peak_vertices_after_initial_pair": 10,
+          "vertices_after_query": 0,
+          "archive_json_bytes": 832,
+          "vertex_json_bytes": 138
+        }
+      }
+    },
+    {
+      "index": 6125,
+      "historical_bound": "1",
+      "final_bound": "1",
+      "comparators": {
+        "A": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 8,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 7,
+          "archive_json_bytes": 422,
+          "vertex_json_bytes": 170
+        },
+        "B": {
+          "historical_records": 22,
+          "raw_strip_inequalities": 44,
+          "vertices_before_query": 4,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 3,
+          "archive_json_bytes": 411,
+          "vertex_json_bytes": 93
+        },
+        "union": {
+          "historical_records": 45,
+          "raw_strip_inequalities": 90,
+          "vertices_before_query": 4,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 0,
+          "archive_json_bytes": 832,
+          "vertex_json_bytes": 94
+        }
+      }
+    },
+    {
+      "index": 6223,
+      "historical_bound": "2",
+      "final_bound": "1/10",
+      "comparators": {
+        "A": {
+          "historical_records": 24,
+          "raw_strip_inequalities": 48,
+          "vertices_before_query": 7,
+          "peak_vertices_after_initial_pair": 7,
+          "vertices_after_query": 4,
+          "archive_json_bytes": 417,
+          "vertex_json_bytes": 147
+        },
+        "B": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 6,
+          "peak_vertices_after_initial_pair": 7,
+          "vertices_after_query": 3,
+          "archive_json_bytes": 444,
+          "vertex_json_bytes": 137
+        },
+        "union": {
+          "historical_records": 47,
+          "raw_strip_inequalities": 94,
+          "vertices_before_query": 7,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 0,
+          "archive_json_bytes": 860,
+          "vertex_json_bytes": 156
+        }
+      }
+    },
+    {
+      "index": 8673,
+      "historical_bound": "1",
+      "final_bound": "1/10",
+      "comparators": {
+        "A": {
+          "historical_records": 24,
+          "raw_strip_inequalities": 48,
+          "vertices_before_query": 7,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 3,
+          "archive_json_bytes": 448,
+          "vertex_json_bytes": 144
+        },
+        "B": {
+          "historical_records": 23,
+          "raw_strip_inequalities": 46,
+          "vertices_before_query": 4,
+          "peak_vertices_after_initial_pair": 6,
+          "vertices_after_query": 4,
+          "archive_json_bytes": 428,
+          "vertex_json_bytes": 99
+        },
+        "union": {
+          "historical_records": 47,
+          "raw_strip_inequalities": 94,
+          "vertices_before_query": 3,
+          "peak_vertices_after_initial_pair": 9,
+          "vertices_after_query": 0,
+          "archive_json_bytes": 875,
+          "vertex_json_bytes": 63
+        }
+      }
+    }
+  ]
+}
