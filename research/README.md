@@ -30,3 +30,7 @@ Ce dossier accueille les recherches concernant la théorie de l'Agencité, ses q
 La documentation existante reste normative pour le fonctionnement du logiciel : [validation](../docs/scientific_validation.md), [données de référence](../docs/reference_library.md), [correspondance théorique](../docs/theory_mapping.md), [biologie](../docs/biology.md). Une réussite des tests logiciels ne prouve pas la théorie physique. Une recherche exploratoire ne change ni l'API, ni l'état scientifique d'une extension.
 
 Cette initialisation ne lance aucune campagne et ne revendique aucune loi nouvelle.
+
+## Publications et statuts bibliographiques
+
+Le [catalogue canonique des publications](PUBLICATIONS.md) rattache les rapports officiellement déposés aux domaines, programmes, contributions et ressources scientifiques, avec DOI de version/concept vérifiés. Les manuscrits internes et les recherches suspendues restent explicitement distincts. Les archives historiques et sources restent dans leurs dossiers d'origine, liés par révision immuable.
