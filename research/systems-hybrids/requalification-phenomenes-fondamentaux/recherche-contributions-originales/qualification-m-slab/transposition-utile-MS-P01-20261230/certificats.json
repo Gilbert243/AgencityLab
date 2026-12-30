@@ -1,0 +1,833 @@
+{
+  "profiles": 7,
+  "exact_lp_certificates": 35,
+  "divergences": 0,
+  "cases": [
+    {
+      "index": 98,
+      "E_h": "1",
+      "E_q": "1/10",
+      "query": [
+        "237/500",
+        "16/5"
+      ],
+      "certificates": {
+        "old_union": {
+          "optimum": "1883/2064",
+          "decimal": 0.9123062015503876,
+          "primal": [
+            "925/129",
+            "1021/3440",
+            "1883/2064"
+          ],
+          "dual_active_inequality_zero_based": [
+            2,
+            25,
+            61
+          ],
+          "dual": [
+            "-1/2",
+            "-631/2064",
+            "-401/2064"
+          ],
+          "num_inequalities": 93,
+          "exact_checks": "PASS"
+        },
+        "A_query": {
+          "optimum": "4147/4415",
+          "decimal": 0.9392978482446206,
+          "primal": [
+            "7000/883",
+            "-4041/8830",
+            "4147/4415"
+          ],
+          "dual_active_inequality_zero_based": [
+            15,
+            25,
+            46
+          ],
+          "dual": [
+            "-487/883",
+            "-396/883",
+            "-1"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "B_query": {
+          "optimum": "3247/4830",
+          "decimal": 0.6722567287784679,
+          "primal": [
+            "2900/483",
+            "731/1610",
+            "3247/4830"
+          ],
+          "dual_active_inequality_zero_based": [
+            1,
+            15,
+            46
+          ],
+          "dual": [
+            "-545/966",
+            "-421/966",
+            "-1"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "union_query": {
+          "optimum": "6749/5160",
+          "decimal": 1.3079457364341085,
+          "primal": [
+            "925/129",
+            "-17/172",
+            "6749/5160"
+          ],
+          "dual_active_inequality_zero_based": [
+            25,
+            61,
+            92
+          ],
+          "dual": [
+            "-545/1032",
+            "-487/1032",
+            "-1"
+          ],
+          "num_inequalities": 95,
+          "exact_checks": "PASS"
+        },
+        "union_fix_history_min_query": {
+          "optimum": "421/1032",
+          "decimal": 0.40794573643410853,
+          "primal": [
+            "925/129",
+            "1079/5160",
+            "421/1032"
+          ],
+          "dual_active_inequality_zero_based": [
+            25,
+            61,
+            92
+          ],
+          "dual": [
+            "-545/1032",
+            "-487/1032",
+            "-1"
+          ],
+          "num_inequalities": 95,
+          "exact_checks": "PASS"
+        }
+      },
+      "extra_historical": "1589/5160",
+      "extra_final": "1589/5160"
+    },
+    {
+      "index": 1617,
+      "E_h": "1",
+      "E_q": "1/10",
+      "query": [
+        "-19/125",
+        "3/10"
+      ],
+      "certificates": {
+        "old_union": {
+          "optimum": "1699/1860",
+          "decimal": 0.9134408602150538,
+          "primal": [
+            "500/93",
+            "2941/1860",
+            "1699/1860"
+          ],
+          "dual_active_inequality_zero_based": [
+            33,
+            52,
+            55
+          ],
+          "dual": [
+            "-367/1302",
+            "-1/2",
+            "-142/651"
+          ],
+          "num_inequalities": 93,
+          "exact_checks": "PASS"
+        },
+        "A_query": {
+          "optimum": "1001/1615",
+          "decimal": 0.6198142414860681,
+          "primal": [
+            "2600/323",
+            "138/85",
+            "1001/1615"
+          ],
+          "dual_active_inequality_zero_based": [
+            1,
+            33,
+            46
+          ],
+          "dual": [
+            "-246/323",
+            "-77/323",
+            "-1"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "B_query": {
+          "optimum": "905/1122",
+          "decimal": 0.8065953654188949,
+          "primal": [
+            "3500/561",
+            "3221/2805",
+            "905/1122"
+          ],
+          "dual_active_inequality_zero_based": [
+            6,
+            31,
+            47
+          ],
+          "dual": [
+            "-296/561",
+            "-265/561",
+            "-31/561"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "union_query": {
+          "optimum": "4061/3880",
+          "decimal": 1.0466494845360825,
+          "primal": [
+            "1225/194",
+            "1319/970",
+            "4061/3880"
+          ],
+          "dual_active_inequality_zero_based": [
+            33,
+            52,
+            92
+          ],
+          "dual": [
+            "-265/388",
+            "-123/388",
+            "-71/194"
+          ],
+          "num_inequalities": 95,
+          "exact_checks": "PASS"
+        },
+        "union_fix_history_min_query": {
+          "optimum": "323/1420",
+          "decimal": 0.22746478873239437,
+          "primal": [
+            "425/71",
+            "2041/1420",
+            "323/1420"
+          ],
+          "dual_active_inequality_zero_based": [
+            33,
+            52,
+            92
+          ],
+          "dual": [
+            "-265/142",
+            "-123/142",
+            "-1"
+          ],
+          "num_inequalities": 95,
+          "exact_checks": "PASS"
+        }
+      },
+      "extra_historical": "181/3880",
+      "extra_final": "181/1420"
+    },
+    {
+      "index": 2107,
+      "E_h": "1",
+      "E_q": "1/10",
+      "query": [
+        "39/500",
+        "23/10"
+      ],
+      "certificates": {
+        "old_union": {
+          "optimum": "3791/5110",
+          "decimal": 0.7418786692759296,
+          "primal": [
+            "4300/511",
+            "5144/2555",
+            "3791/5110"
+          ],
+          "dual_active_inequality_zero_based": [
+            31,
+            59,
+            92
+          ],
+          "dual": [
+            "-97/1022",
+            "-207/511",
+            "-1/2"
+          ],
+          "num_inequalities": 95,
+          "exact_checks": "PASS"
+        },
+        "A_query": {
+          "optimum": "4237/4690",
+          "decimal": 0.9034115138592751,
+          "primal": [
+            "3800/469",
+            "4146/2345",
+            "4237/4690"
+          ],
+          "dual_active_inequality_zero_based": [
+            31,
+            37,
+            46
+          ],
+          "dual": [
+            "-123/469",
+            "-346/469",
+            "-1"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "B_query": {
+          "optimum": "4791/5090",
+          "decimal": 0.9412573673870334,
+          "primal": [
+            "4500/509",
+            "4353/2545",
+            "4791/5090"
+          ],
+          "dual_active_inequality_zero_based": [
+            13,
+            31,
+            48
+          ],
+          "dual": [
+            "-344/509",
+            "-165/509",
+            "-1"
+          ],
+          "num_inequalities": 51,
+          "exact_checks": "PASS"
+        },
+        "union_query": {
+          "optimum": "5169/5110",
+          "decimal": 1.011545988258317,
+          "primal": [
+            "4300/511",
+            "891/511",
+            "5169/5110"
+          ],
+          "dual_active_inequality_zero_based": [
+            31,
+            59,
+            94
+          ],
+          "dual": [
+            "-165/511",
+            "-346/511",
+            "-1"
+          ],
+          "num_inequalities": 97,
+          "exact_checks": "PASS"
+        },
+        "union_fix_history_min_query": {
+          "optimum": "57/511",
+          "decimal": 0.11154598825831702,
+          "primal": [
+            "4300/511",
+            "8969/5110",
+            "57/511"
+          ],
+          "dual_active_inequality_zero_based": [
+            31,
+            59,
+            94
+          ],
+          "dual": [
+            "-165/511",
+            "-346/511",
+            "-1"
+          ],
+          "num_inequalities": 97,
+          "exact_checks": "PASS"
+        }
+      },
+      "extra_historical": "59/5110",
+      "extra_final": "59/5110"
+    },
+    {
+      "index": 6125,
+      "E_h": "2",
+      "E_q": "1/10",
+      "query": [
+        "67/200",
+        "17/10"
+      ],
+      "certificates": {
+        "old_union": {
+          "optimum": "845/898",
+          "decimal": 0.9409799554565702,
+          "primal": [
+            "3200/449",
+            "1184/2245",
+            "845/898"
+          ],
+          "dual_active_inequality_zero_based": [
+            13,
+            62,
+            85
+          ],
+          "dual": [
+            "-213/1796",
+            "-1/2",
+            "-685/1796"
+          ],
+          "num_inequalities": 91,
+          "exact_checks": "PASS"
+        },
+        "A_query": {
+          "optimum": "1241/1350",
+          "decimal": 0.9192592592592592,
+          "primal": [
+            "40/27",
+            "176/135",
+            "1241/1350"
+          ],
+          "dual_active_inequality_zero_based": [
+            3,
+            12,
+            46
+          ],
+          "dual": [
+            "-527/675",
+            "-148/675",
+            "-379/675"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "B_query": {
+          "optimum": "3887/2090",
+          "decimal": 1.8598086124401914,
+          "primal": [
+            "1600/209",
+            "-799/1045",
+            "3887/2090"
+          ],
+          "dual_active_inequality_zero_based": [
+            9,
+            39,
+            44
+          ],
+          "dual": [
+            "-371/836",
+            "-465/836",
+            "-1"
+          ],
+          "num_inequalities": 47,
+          "exact_checks": "PASS"
+        },
+        "union_query": {
+          "optimum": "9231/4490",
+          "decimal": 2.055902004454343,
+          "primal": [
+            "3200/449",
+            "-1319/2245",
+            "9231/4490"
+          ],
+          "dual_active_inequality_zero_based": [
+            13,
+            85,
+            90
+          ],
+          "dual": [
+            "-371/898",
+            "-527/898",
+            "-1"
+          ],
+          "num_inequalities": 93,
+          "exact_checks": "PASS"
+        },
+        "union_fix_history_min_query": {
+          "optimum": "70/449",
+          "decimal": 0.155902004454343,
+          "primal": [
+            "3200/449",
+            "-2387/4490",
+            "70/449"
+          ],
+          "dual_active_inequality_zero_based": [
+            13,
+            85,
+            90
+          ],
+          "dual": [
+            "-371/898",
+            "-527/898",
+            "-1"
+          ],
+          "num_inequalities": 93,
+          "exact_checks": "PASS"
+        }
+      },
+      "extra_historical": "251/4490",
+      "extra_final": "251/4490"
+    },
+    {
+      "index": 6125,
+      "E_h": "1",
+      "E_q": "1",
+      "query": [
+        "67/200",
+        "17/10"
+      ],
+      "certificates": {
+        "old_union": {
+          "optimum": "845/898",
+          "decimal": 0.9409799554565702,
+          "primal": [
+            "3200/449",
+            "1184/2245",
+            "845/898"
+          ],
+          "dual_active_inequality_zero_based": [
+            13,
+            62,
+            85
+          ],
+          "dual": [
+            "-213/1796",
+            "-1/2",
+            "-685/1796"
+          ],
+          "num_inequalities": 91,
+          "exact_checks": "PASS"
+        },
+        "A_query": {
+          "optimum": "16/31",
+          "decimal": 0.5161290322580645,
+          "primal": [
+            "150/31",
+            "669/620",
+            "16/31"
+          ],
+          "dual_active_inequality_zero_based": [
+            3,
+            44,
+            46
+          ],
+          "dual": [
+            "-143/217",
+            "-74/217",
+            "-69/217"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "B_query": {
+          "optimum": "1003/1045",
+          "decimal": 0.9598086124401913,
+          "primal": [
+            "1600/209",
+            "283/2090",
+            "1003/1045"
+          ],
+          "dual_active_inequality_zero_based": [
+            9,
+            39,
+            44
+          ],
+          "dual": [
+            "-371/836",
+            "-465/836",
+            "-1"
+          ],
+          "num_inequalities": 47,
+          "exact_checks": "PASS"
+        },
+        "union_query": {
+          "optimum": "519/449",
+          "decimal": 1.1559020044543429,
+          "primal": [
+            "3200/449",
+            "1403/4490",
+            "519/449"
+          ],
+          "dual_active_inequality_zero_based": [
+            13,
+            85,
+            90
+          ],
+          "dual": [
+            "-371/898",
+            "-527/898",
+            "-1"
+          ],
+          "num_inequalities": 93,
+          "exact_checks": "PASS"
+        },
+        "union_fix_history_min_query": {
+          "optimum": "519/449",
+          "decimal": 1.1559020044543429,
+          "primal": [
+            "3200/449",
+            "2103/4490",
+            "519/449"
+          ],
+          "dual_active_inequality_zero_based": [
+            13,
+            85,
+            90
+          ],
+          "dual": [
+            "-371/898",
+            "-527/898",
+            "-1"
+          ],
+          "num_inequalities": 93,
+          "exact_checks": "PASS"
+        }
+      },
+      "extra_historical": "70/449",
+      "extra_final": "70/449"
+    },
+    {
+      "index": 6223,
+      "E_h": "2",
+      "E_q": "1/10",
+      "query": [
+        "531/1000",
+        "21/5"
+      ],
+      "certificates": {
+        "old_union": {
+          "optimum": "19453/17300",
+          "decimal": 1.124450867052023,
+          "primal": [
+            "1420/173",
+            "781/692",
+            "19453/17300"
+          ],
+          "dual_active_inequality_zero_based": [
+            3,
+            81,
+            92
+          ],
+          "dual": [
+            "-457/1730",
+            "-204/865",
+            "-1/2"
+          ],
+          "num_inequalities": 95,
+          "exact_checks": "PASS"
+        },
+        "A_query": {
+          "optimum": "251/214",
+          "decimal": 1.1728971962616823,
+          "primal": [
+            "1000/321",
+            "2831/1070",
+            "251/214"
+          ],
+          "dual_active_inequality_zero_based": [
+            17,
+            44,
+            48
+          ],
+          "dual": [
+            "-71/107",
+            "-36/107",
+            "-35/107"
+          ],
+          "num_inequalities": 51,
+          "exact_checks": "PASS"
+        },
+        "B_query": {
+          "optimum": "18667/9740",
+          "decimal": 1.91652977412731,
+          "primal": [
+            "4450/487",
+            "-5377/9740",
+            "18667/9740"
+          ],
+          "dual_active_inequality_zero_based": [
+            7,
+            33,
+            46
+          ],
+          "dual": [
+            "-425/974",
+            "-549/974",
+            "-1"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "union_query": {
+          "optimum": "3999/1730",
+          "decimal": 2.3115606936416184,
+          "primal": [
+            "1420/173",
+            "-253/4325",
+            "3999/1730"
+          ],
+          "dual_active_inequality_zero_based": [
+            3,
+            81,
+            94
+          ],
+          "dual": [
+            "-85/173",
+            "-88/173",
+            "-1"
+          ],
+          "num_inequalities": 97,
+          "exact_checks": "PASS"
+        },
+        "union_fix_history_min_query": {
+          "optimum": "356/865",
+          "decimal": 0.4115606936416185,
+          "primal": [
+            "1420/173",
+            "2189/8650",
+            "356/865"
+          ],
+          "dual_active_inequality_zero_based": [
+            3,
+            81,
+            94
+          ],
+          "dual": [
+            "-85/173",
+            "-88/173",
+            "-1"
+          ],
+          "num_inequalities": 97,
+          "exact_checks": "PASS"
+        }
+      },
+      "extra_historical": "539/1730",
+      "extra_final": "539/1730"
+    },
+    {
+      "index": 8673,
+      "E_h": "1",
+      "E_q": "1/10",
+      "query": [
+        "-63/1000",
+        "4/5"
+      ],
+      "certificates": {
+        "old_union": {
+          "optimum": "1207/1255",
+          "decimal": 0.9617529880478087,
+          "primal": [
+            "2000/251",
+            "2304/1255",
+            "1207/1255"
+          ],
+          "dual_active_inequality_zero_based": [
+            35,
+            56,
+            88
+          ],
+          "dual": [
+            "-1/2",
+            "-55/251",
+            "-141/502"
+          ],
+          "num_inequalities": 95,
+          "exact_checks": "PASS"
+        },
+        "A_query": {
+          "optimum": "2507/2860",
+          "decimal": 0.8765734265734266,
+          "primal": [
+            "1450/143",
+            "4401/2860",
+            "2507/2860"
+          ],
+          "dual_active_inequality_zero_based": [
+            21,
+            35,
+            48
+          ],
+          "dual": [
+            "-239/286",
+            "-47/286",
+            "-1"
+          ],
+          "num_inequalities": 51,
+          "exact_checks": "PASS"
+        },
+        "B_query": {
+          "optimum": "191/220",
+          "decimal": 0.8681818181818182,
+          "primal": [
+            "195/22",
+            "6417/4400",
+            "191/220"
+          ],
+          "dual_active_inequality_zero_based": [
+            8,
+            25,
+            46
+          ],
+          "dual": [
+            "-3/22",
+            "-19/22",
+            "-8/11"
+          ],
+          "num_inequalities": 49,
+          "exact_checks": "PASS"
+        },
+        "union_query": {
+          "optimum": "1313/1238",
+          "decimal": 1.0605815831987075,
+          "primal": [
+            "5800/619",
+            "1845/1238",
+            "1313/1238"
+          ],
+          "dual_active_inequality_zero_based": [
+            35,
+            56,
+            94
+          ],
+          "dual": [
+            "-380/619",
+            "-239/619",
+            "-141/619"
+          ],
+          "num_inequalities": 97,
+          "exact_checks": "PASS"
+        },
+        "union_fix_history_min_query": {
+          "optimum": "86/235",
+          "decimal": 0.3659574468085106,
+          "primal": [
+            "400/47",
+            "80/47",
+            "86/235"
+          ],
+          "dual_active_inequality_zero_based": [
+            35,
+            56,
+            94
+          ],
+          "dual": [
+            "-380/141",
+            "-239/141",
+            "-1"
+          ],
+          "num_inequalities": 97,
+          "exact_checks": "PASS"
+        }
+      },
+      "extra_historical": "75/1238",
+      "extra_final": "25/94"
+    }
+  ]
+}
