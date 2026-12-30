@@ -31,3 +31,7 @@ Ce programme étudie comment des systèmes matériels, vivants, computationnels 
 ## Actualisation après confrontation générative C02
 
 [Confrontation des cinq productions](16-CONFRONTATION-GENERATIVE/README.md) achevée. [Portefeuille révisé proposé à la maturation](10-PORTEFEUILLE-DE-PROJETS/PORTEFEUILLE-APRES-C02.md) prévaut pour l'arbitrage actuel : quatre projets conditionnels SD-P04 (central), SD-P01 et SD-P03 (complémentaires), SD-P02 (collectif) ; variété transversale. C01 reste historique. Aucune maturation propre ni expérimentation lancée.
+
+## Exécution ouverte — 30 décembre 2026
+
+La direction scientifique a approuvé le lancement simultané des quatre projets et rectifié leur objet : étudier comment la capacité à structurer sa dynamique intervient dans les relations entre grandeurs gouvernant transformations, comportements et possibilités, non l'organisation pour elle-même. Voir l'actualisation du [programme directeur](00-PROGRAMME-SCIENTIFIQUE.md#rectification-et-engagement-décision-de-la-direction-scientifique-30-décembre-2026). Les rapports déjà déposés dans [17-MATURATION](17-MATURATION/) constituent des travaux intellectuels, avec leurs limites et attributions ; aucun de ces rapports n'est en soi une mesure matérielle ou une priorité internationale certifiée. SD-P04 central, SD-P01 et SD-P03 priorité élevée, SD-P02 complémentaire, tous actifs indépendamment. A/B/M-SLAB inchangés. Les formulations précédentes sont historiques.
