@@ -1,0 +1,291 @@
+**DeepSeek**
+
+**Rapport de recherche fondamentale indépendante**
+
+**Programme : Structuration dynamique des systèmes**
+
+**Référence GitHub :** `4ad22b7e678308469308e57acc3d5efb39224c3c` (programme) et `75e3a09233ce9a6488d1d6957a73dfea0e715c8c` (portefeuille)
+
+---
+
+## 1. Identité et moyens mobilisés
+
+Je suis **DeepSeek**, intelligence artificielle. J'ai mobilisé : (a) la lecture directe des fichiers Markdown du dépôt via `raw.githubusercontent.com` ; (b) des recherches documentaires externes sur la topologie des réseaux, l'opérateur de Koopman, la thermodynamique de l'information, l'exergie, la computation morphologique et les réseaux physiques apprenants ; (c) un raisonnement analytique sur les rapprochements possibles. **Je n'ai exécuté aucune simulation, expérience ou calcul numérique.** Les raisonnements présentés sont conceptuels, vérifiables à la main ou par la littérature citée.
+
+---
+
+## 2. Documents GitHub effectivement consultés
+
+| Document | Statut | Contenu lu |
+|---|---|---|
+| `00-PROGRAMME-SCIENTIFIQUE.md` | ✅ Lu (88 lignes) | Objet du programme, distinctions de travail, directions ouvertes (énergie/organisation, information/mémoire, composition des mécanismes) |
+| `06-REGISTRE-DES-GRANDEURS/REGISTRE.md` | ✅ Lu (430 lignes, extraits) | Conventions dimensionnelles, grandeurs mécaniques, distinction O/E/C/P, statut des grandeurs |
+| `10-PORTEFEUILLE-DE-PROJETS/PORTEFEUILLE-20261229.md` | ✅ Lu (276 lignes, extraits) | Projets SD-P01 et suivants, questions de recherche candidates, acquis et comparateurs |
+
+**Documents non consultés** : `02-DEMARCHES-INTELLECTUELLES/REGISTRE.md`, `03-SOUPCONS-SCIENTIFIQUES/REGISTRE.md`, `04-STRATEGIES-DE-DECOUVERTE/REGISTRE.md`, `05-CORPUS-DE-PHENOMENES/REGISTRE.md` (fichiers complets). Je n'ai pas cherché à lire les contributions des autres agents, conformément à la consigne d'indépendance. Les documents consultés confirment que le programme est en phase de **découverte ouverte**, sans projet sélectionné ni hypothèse validée : « aucun axe n'est un projet sélectionné » (programme, l. 44), « aucune hypothèse n'est validée » (portefeuille, l. 8).
+
+---
+
+## 3. Connaissances scientifiques externes étudiées
+
+**Topologie et mémoire dans les réseaux physiques.** Dangol (2026) établit que la capacité de conservation des règles d'apprentissage locales est une **propriété topologique** bornée par le nombre d'électrodes de sortie. La dimension de l'espace des identités conservées correspond à des **secteurs séparés par les entrées**, des **classes en série** et des **classes en parallèle** ; les éléments non entraînables ne détruisent la masse que de leur propre secteur . L'identité de Tellegen est à l'origine de la localisation : l'état de rétroaction est épinglé à zéro aux entrées .
+
+**Modes lents et dissipation.** L'opérateur de Koopman décompose la dynamique en **modes propres** : les modes lents (|λ| ≈ 1) correspondent à la **mémoire** ou aux composantes persistantes, les modes rapides (|λ| < 1) aux **transitoires dissipatifs** . Le **spectral gap** sépare ces deux régimes et peut servir de base à une **planification hiérarchique** . La décomposition de Mori–Zwanzig introduit un **noyau de mémoire non markovien** qui réintègre les effets des variables non résolues .
+
+**Cyclomatic number.** La dimension cyclomatique \(\mu(G) = |E| - |V| + c\) est la **dimension de l'espace des cycles** du graphe . Elle mesure la **redondance** du réseau : le nombre de boucles indépendantes ou de routes alternatives .
+
+**Forêts couvrantes et directions aveugles.** Nguyen & Vu (2026) bornent la dimension de l'espace aveugle (changements de paramètres invisibles au premier ordre) par le nombre de **forêts couvrantes de poids maximal**. L'égalité est prouvée pour un nœud caché et conjecturée au-delà.
+
+**Thermodynamique de l'information et mémoire matérielle.** La borne de Landauer (\(k_B T \ln 2\) par bit effacé) est une limite **fondamentale**, mais les expériences montrent que les dispositifs réels ne l'atteignent pas, car l'état initial de la mémoire ne peut pas être préparé comme un état d'équilibre thermique . La dissipation dépend de l'**architecture de la mémoire**, pas seulement de la quantité d'information.
+
+**Exergie et organisation.** L'exergie est le **travail utile maximum** extractible d'un système lorsqu'il est amené à l'équilibre avec son environnement . L'**analyse exergétique des réseaux écologiques** montre que l'**organisation du réseau** (la structure des flux) affecte l'efficacité exergétique : la conception du réseau peut modifier la fraction d'exergie convertie en travail utile .
+
+**Computation morphologique.** Zahedi & Ay (2013) formalisent la contribution de la **morphologie** et de l'**environnement** au comportement d'un agent en utilisant l'**Information Bottleneck** : ils distinguent la part du **monde** dans le comportement et la part de l'**action de l'agent** .
+
+---
+
+## 4. Phénomènes, grandeurs et lois rapprochés
+
+### 4.1. Trois formes de mémoire, une contrainte topologique commune ?
+
+**Phénomènes** : (a) mémoire dans les réseaux résistifs apprenants (Dangol, 2026) ; (b) persistance de modes lents dans les systèmes dynamiques (Koopman) ; (c) mémoire dans les matériaux à mémoire de forme (états métastables).
+
+**Grandeurs** : nombre de masses sectorielles indépendantes (topologique, borné par les électrodes de sortie) ; dimension de l'espace aveugle (combinatoire, bornée par les forêts couvrantes) ; nombre de modes lents (spectral, déterminé par les valeurs propres de l'opérateur de Koopman) ; nombre de cycles indépendants (cyclomatic number).
+
+**Loi ou relation établie** : la capacité de conservation est **bornée** par une propriété topologique (Dangol). La dimension aveugle est **bornée** par une propriété combinatoire (Nguyen & Vu). Les modes lents sont **déterminés** par le spectre de l'opérateur de Koopman (Mezić).
+
+**Motivation du rapprochement** : ces trois quantités décrivent la **même capacité fonctionnelle** — la capacité d'un système à **conserver une information fonctionnelle** — dans trois **langages différents** (topologique, combinatoire, spectral). Si elles sont liées par une **contrainte commune**, alors la mémoire fonctionnelle n'est pas une **quantité** mais une **structure**, et la topologie du réseau en est le **dénominateur commun**.
+
+### 4.2. Dissipation, modes rapides et travail utile : l'organisation comme ressource thermodynamique
+
+**Phénomènes** : dissipation dans les réseaux résistifs (effet Joule) ; modes rapides de Koopman (transitoires dissipatifs) ; perte d'exergie dans les réseaux écologiques et industriels.
+
+**Grandeurs** : exergie (travail utile maximum) ; entropie produite (dissipation) ; temps de relaxation (inverse du taux de décroissance des modes rapides) ; cyclomatic number (redondance topologique).
+
+**Loi ou relation établie** : l'exergie est **détruite** par l'irréversibilité (second principe). L'organisation du réseau **affecte** l'efficacité exergétique (analyse exergétique des réseaux). Les modes rapides sont **dissipatifs** (|λ| < 1).
+
+**Motivation du rapprochement** : la **dissipation** est le **prix** de la **structuration**. Un système qui conserve une information fonctionnelle (modes lents) doit **dissiper** de l'énergie dans les modes rapides. La **topologie** du réseau détermine la **répartition** entre modes lents et modes rapides, et donc la **fraction d'exergie** qui peut être **conservée** sous forme de mémoire fonctionnelle. L'**organisation** serait alors une **ressource thermodynamique** : elle détermine combien d'énergie peut être **convertie** en mémoire plutôt que **dissipée**.
+
+---
+
+## 5. Démarches intellectuelles et stratégies effectivement employées
+
+**Démarches** : D02 (Maxwell — unification de descriptions), D06 (Shannon — abstraction des propriétés pertinentes), D07 (Feynman — reconstruction par mécanismes élémentaires), D11 (Noether — symétries et contraintes), D12 (Turing — structures globales à partir d'interactions locales).
+
+**Stratégies** : ST03 (unification), ST04 (composition), ST05 (transposition), ST07 (changement d'échelle), ST09 (abstraction), ST11 (déduction), ST12 (changement de représentation).
+
+---
+
+## 6. Raisonnements développés et évolution des intuitions
+
+### 6.1. Première intuition : la mémoire comme quantité de bits
+
+Mon point de départ était l'idée que la mémoire d'un système pouvait être caractérisée par une **quantité d'information** (bits, états). Cette intuition est **partiellement vraie** pour les systèmes computationnels, mais **fausse** pour les systèmes matériels : Dangol (2026) montre que la capacité de conservation est une **propriété topologique** (nombre de masses sectorielles borné par les électrodes de sortie), indépendante de la quantité de bits. Nguyen & Vu (2026) montrent que l'espace des changements fonctionnellement neutres est **combinatoire** (forêts couvrantes), pas informationnel. **La mémoire fonctionnelle n'est pas une substance, c'est une structure.**
+
+### 6.2. Deuxième intuition : la topologie comme dénominateur commun
+
+J'ai exploré si la **topologie** du graphe (connectivité, cycles, séparation des secteurs) pouvait être le **dénominateur commun** entre la capacité de conservation (Dangol), la dimension aveugle (Nguyen & Vu) et les modes lents (Koopman).
+
+**Évolution** : la **dimension cyclomatique** \(\mu = |E| - |V| + c\) est une candidate naturelle : elle mesure la **redondance** du réseau (nombre de boucles indépendantes), et la redondance est intuitivement liée à la **capacité de mémoire** (plus de boucles = plus de chemins alternatifs = plus de modes lents potentiels). **Cependant**, le nombre de masses sectorielles (Dangol) est borné par le nombre d'**électrodes de sortie**, pas par \(\mu\). Le nombre de forêts couvrantes (Nguyen & Vu) dépend de la **structure fine** du graphe (déterminant du laplacien), pas seulement de \(\mu\). **La topologie est pertinente, mais elle n'est pas réductible à une seule mesure scalaire.** Différentes propriétés topologiques (séparation des secteurs, structure des cycles, connectivité) contraignent différentes formes de mémoire.
+
+### 6.3. Troisième intuition : la dissipation comme prix de la structuration
+
+J'ai exploré si la **dissipation** pouvait être interprétée comme le **prix** de la **structuration** : un système qui conserve une information fonctionnelle (modes lents) doit **dissiper** de l'énergie dans les modes rapides.
+
+**Évolution** : cette intuition est **plausible** mais **difficile à quantifier**. La borne de Landauer (\(k_B T \ln 2\) par bit effacé) est une limite **fondamentale**, mais elle est **très lâche** pour les systèmes macroscopiques, où la dissipation est dominée par des effets **matériels** (frottement, résistance, hystérésis) qui ne sont pas **informationnels** . L'**exergie** est une mesure plus pertinente : elle quantifie le **travail utile** maximum, et l'**organisation** du réseau (la structure des flux) affecte la fraction d'exergie **convertie** en travail utile plutôt que **dissipée** . **La thermodynamique borne la structuration, mais elle ne la détermine pas.**
+
+### 6.4. Quatrième intuition : l'émergence causale comme outil, pas comme fondement
+
+J'ai exploré si l'**émergence causale** (Hoel, 2017) pouvait **unifier** la mémoire, la computation et la structuration. **Évolution** : le cadre est **puissant** mais **fragile** : il dépend de la **coarse-graining** choisie, et la critique d'Aaronson (2017) montre que, sous une marginalisation cohérente de la distribution d'intervention, l'information mutuelle **ne peut pas augmenter** sous coarse-graining . Hoel (2026) répond que la CE 2.0 détecte encore l'émergence lorsque la distribution observée est utilisée aux deux échelles, mais le débat reste **ouvert**. Je ne peux pas l'utiliser comme **fondement** d'une unification ; je peux seulement l'utiliser comme **outil** pour **quantifier** la saillance relative de différents niveaux de description.
+
+---
+
+## 7. Relations scientifiques identifiées ou soupçonnées
+
+### R1 — **Conjecture de dualité topologique** : la dimension de l'espace des fonctions préservables est bornée par le minimum entre la dimension cyclomatique et le nombre de degrés de liberté fonctionnels
+
+**Formulation** : pour un réseau résistif à \(n\) arêtes ajustables et \(m\) sorties, la dimension de l'espace des fonctions **préservables** lors de l'apprentissage séquentiel est **bornée** par \(\min(\mu(G), m)\), où \(\mu(G) = |E| - |V| + c\) est la dimension cyclomatique et \(m\) le nombre de sorties. Cette borne est **atteinte** pour les graphes où les cycles sont **fonctionnellement indépendants** (chaque cycle correspond à un mode de mémoire distinct), et **non atteinte** pour les graphes où les cycles sont **redondants** fonctionnellement (plusieurs cycles produisent le même mode).
+
+**Genèse** : de la lecture croisée de Dangol (2026) (capacité bornée par les électrodes de sortie), de Nguyen & Vu (2026) (dimension aveugle bornée par les forêts couvrantes) et de la définition de la dimension cyclomatique comme **dimension de l'espace des cycles** . L'intuition est que la **redondance topologique** (\(\mu\)) et la **capacité fonctionnelle** (\(m\)) sont deux **bornes** qui se **complètent** : un réseau avec beaucoup de cycles mais peu de sorties est limité par \(m\) ; un réseau avec peu de cycles mais beaucoup de sorties est limité par \(\mu\).
+
+**Statut** : **conjecture** — non démontrée, non testée.
+
+**Conséquences** : un **critère de conception** pour les réseaux physiques apprenants (comment structurer la topologie pour **maximiser** la mémoire préservable à ressources données), et une **borne** sur la mémoire nécessaire **indépendante du substrat**.
+
+**Mécanismes concurrents** : la borne pourrait dépendre de la **structure fine** des cycles (quels cycles sont connectés aux entrées/sorties), pas seulement de leur **nombre** (\(\mu\)). Le nombre de forêts couvrantes (Nguyen & Vu) pourrait être une **borne plus fine** que \(\mu\).
+
+### R2 — **Conjecture de couplage dissipation–mémoire** : la fraction d'exergie conservée sous forme de mémoire fonctionnelle est bornée par le rapport entre le temps de relaxation des modes lents et le temps de relaxation des modes rapides
+
+**Formulation** : pour un système dynamique dont l'opérateur de Koopman a des modes lents (|λ| ≈ 1) et des modes rapides (|λ| < 1), la **fraction d'exergie** qui peut être **conservée** sous forme de mémoire fonctionnelle (modes lents) est **bornée** par le **rapport** \(\tau_{\text{lent}} / \tau_{\text{rapide}}\), où \(\tau = 1 / (1 - |\lambda|)\) est le temps de relaxation. Plus le **spectral gap** est **grand** (modes lents très lents, modes rapides très rapides), plus la **mémoire** est **efficace** (peu de dissipation par unité de mémoire conservée).
+
+**Genèse** : de la lecture des modes de Koopman (modes lents = mémoire, modes rapides = dissipation)  et de l'analyse exergétique des réseaux (l'organisation affecte l'efficacité exergétique) . L'intuition est que la **dissipation** est le **prix** de la **mémoire** : un système qui conserve une information fonctionnelle (modes lents) doit **dissiper** de l'énergie dans les modes rapides, et le **rapport** entre les deux taux de relaxation détermine l'**efficacité** de la mémoire.
+
+**Statut** : **conjecture** — non démontrée, non testée.
+
+**Conséquences** : un **critère** pour **concevoir** des systèmes à mémoire **efficace** (maximiser le spectral gap), et une **borne** sur la mémoire **maximale** pour un budget de dissipation donné.
+
+**Mécanismes concurrents** : la dissipation pourrait être dominée par des effets **matériels** (résistance, frottement) plutôt que par la **structure** des modes ; le spectral gap pourrait être **pertinent** seulement pour les systèmes **linéaires** ou **quasi-linéaires**.
+
+---
+
+## 8. Conséquences effectivement déduites
+
+### 8.1. Déduction 1 : la mémoire fonctionnelle est **structurelle**, pas **quantitative**
+
+**Prémisses** : (a) Dangol (2026) : la capacité de conservation est bornée par une propriété **topologique** (nombre de masses sectorielles) ; (b) Nguyen & Vu (2026) : la dimension aveugle est bornée par une propriété **combinatoire** (forêts couvrantes) ; (c) les modes lents de Koopman sont **spectraux** (déterminés par les valeurs propres).
+
+**Déduction** : la capacité de mémoire fonctionnelle d'un système n'est **pas** déterminée par la **quantité** d'information stockée (bits), mais par la **structure** de son espace d'états accessibles (topologie, cycles, modes). **Deux systèmes avec la même quantité de bits mais des structures différentes peuvent avoir des capacités de rétention très différentes.**
+
+**Statut** : **déduction** à partir de prémisses établies dans des cadres distincts — **non testée** dans un cadre unifié.
+
+### 8.2. Déduction 2 : l'organisation est une **ressource thermodynamique**
+
+**Prémisses** : (a) l'exergie est le travail utile maximum extractible (définition établie) ; (b) l'organisation du réseau affecte l'efficacité exergétique (analyse exergétique des réseaux écologiques)  ; (c) les modes rapides sont dissipatifs, les modes lents sont conservatifs .
+
+**Déduction** : l'**organisation** d'un système (sa topologie, la structure de ses flux) **détermine** la fraction d'énergie disponible qui peut être **convertie** en travail utile (ou en mémoire fonctionnelle) plutôt que **dissipée**. **L'organisation est une ressource** : deux systèmes avec la même énergie disponible mais des organisations différentes peuvent produire des quantités différentes de travail utile.
+
+**Statut** : **déduction** partielle — l'analyse exergétique des réseaux **soutient** cette déduction pour les écosystèmes et les systèmes industriels, mais l'application aux **réseaux physiques apprenants** (où la mémoire est fonctionnelle) reste **à établir**.
+
+---
+
+## 9. Calculs, démonstrations ou vérifications réalisés
+
+**Aucun calcul numérique ou simulation n'a été exécuté.** Les raisonnements présentés sont **analytiques** et **conceptuels**. Les relations R1 et R2 sont des **conjectures** qui nécessitent une **vérification** par simulation ou par démonstration. Les déductions 8.1 et 8.2 sont des **conséquences logiques** de prémisses établies dans des cadres distincts, mais leur **validité conjointe** dans un cadre unifié reste **à démontrer**.
+
+---
+
+## 10. Mécanismes concurrents et contre-exemples
+
+### 10.1. Contre-exemple potentiel à R1 (dualité topologique)
+
+**Système** : un réseau résistif **en série** (chaîne) avec \(n\) arêtes et \(m = 1\) sortie. La dimension cyclomatique est \(\mu = 0\) (pas de cycles). La borne \(\min(\mu, m) = 0\) prédit une capacité de mémoire **nulle**. Or, Dangol (2026) montre que la capacité de conservation est bornée par le **nombre d'électrodes de sortie** (\(m = 1\)), pas par \(\mu\). **Le réseau en série peut conserver une masse sectorielle** (une seule, bornée par \(m = 1\)), même si \(\mu = 0\). **La conjecture R1 est donc fausse dans cette formulation** : la borne n'est pas \(\min(\mu, m)\), mais **une fonction plus complexe** qui dépend de la **séparation des secteurs** et de la **structure des connexions**, pas seulement du nombre de cycles.
+
+**Correction** : la dimension cyclomatique n'est **pas** la bonne mesure pour la capacité de mémoire dans les réseaux résistifs. La **bonne mesure** est le **nombre de secteurs indépendants** (Dangol), qui dépend de la **séparation des entrées** et de la **structure des classes en série et en parallèle**. La relation entre \(\mu\) et la capacité de mémoire est **plus subtile** : \(\mu\) mesure la **redondance** (chemins alternatifs), pas la **capacité de conservation** (secteurs indépendants).
+
+### 10.2. Contre-exemple potentiel à R2 (couplage dissipation–mémoire)
+
+**Système** : un oscillateur harmonique **amorti** (mode lent unique, |λ| ≈ 1) avec une **dissipation** contrôlée par un paramètre externe. Le spectral gap est **grand** (mode lent très lent, pas de modes rapides). La conjecture R2 prédit une **efficacité** de mémoire **élevée** (peu de dissipation par unité de mémoire). Or, l'oscillateur harmonique **ne stocke pas** d'information fonctionnelle : il **conserve** une amplitude et une phase, mais il ne **traite** pas d'information. **La conjecture R2 confond** la **persistance dynamique** (modes lents) avec la **mémoire fonctionnelle** (capacité à conserver une information **utile**). Un mode lent peut persister **sans** être **fonctionnel** (il ne correspond à aucune **capacité** du système).
+
+**Correction** : la relation entre dissipation et mémoire **fonctionnelle** nécessite une **définition** de ce qui compte comme **fonction** (capacité, tâche, information **pertinente**). Les modes lents ne sont **pas** automatiquement de la mémoire fonctionnelle ; ils le sont **seulement** s'ils correspondent à des **capacités** que le système peut **mobiliser**.
+
+---
+
+## 11. Pistes abandonnées et raisons
+
+**Piste abandonnée 1 — « Loi universelle de la structuration »** : j'ai initialement cherché une **grandeur unique** qui caractériserait la structuration dynamique dans **tous** les systèmes. **Abandon** : les mécanismes sont **trop hétérogènes** (topologie, dynamique, information, thermodynamique) pour être **réduits** à une seule grandeur. Une **unification** prématurée **masquerait** les différences.
+
+**Piste abandonnée 2 — « La dimension cyclomatique comme mesure universelle de la mémoire »** : j'ai exploré si \(\mu(G)\) pouvait **borner** la capacité de mémoire dans **tous** les réseaux. **Abandon** : le contre-exemple du réseau en série (section 10.1) montre que \(\mu\) n'est **pas** la bonne mesure ; la **séparation des secteurs** (Dangol) est **plus pertinente** que le **nombre de cycles**.
+
+**Piste abandonnée 3 — « La thermodynamique comme fondement de la structuration »** : j'ai exploré si la **dissipation** pouvait **fonder** une théorie de la structuration. **Abandon** : la borne de Landauer est **trop lâche** pour être **informative** à l'échelle macroscopique  ; l'**exergie** est plus pertinente, mais elle **mesure** le travail utile, pas la **structuration** elle-même. La thermodynamique **borne** la structuration, mais elle ne la **détermine** pas.
+
+**Piste abandonnée 4 — « L'émergence causale comme cadre unificateur »** : j'ai exploré si l'**efficacité informationnelle** (Hoel) pouvait **unifier** la mémoire, la computation et la structuration. **Abandon** : le cadre est **fragile** (dépend de la coarse-graining) et **critiqué** (Aaronson, 2017 : l'information mutuelle ne peut pas augmenter sous une marginalisation cohérente) . Je l'utilise comme **outil** ponctuel, pas comme **fondement**.
+
+---
+
+## 12. Nouveaux soupçons et phénomènes découverts
+
+### S21 — **La mémoire fonctionnelle est une propriété de la structure des cycles, pas de leur nombre**
+
+**Formulation** : la capacité d'un réseau à **conserver** une information fonctionnelle dépend de la **structure** des cycles (quels cycles sont connectés aux entrées/sorties, comment ils sont **séparés** en secteurs), pas du **nombre** de cycles (\(\mu\)). Deux réseaux avec le **même** nombre de cycles peuvent avoir des capacités de mémoire **très différentes** si leurs cycles sont **fonctionnellement redondants** (plusieurs cycles produisent le même mode) ou **fonctionnellement indépendants** (chaque cycle correspond à un mode distinct).
+
+**Origine** : le contre-exemple du réseau en série (section 10.1) et la lecture de Dangol (2026) sur la **séparation des secteurs** (entrées, séries, parallèles) .
+
+**Phénomènes motivants** : réseaux résistifs à topologie contrôlée ; matériaux à mémoire de forme à **plusieurs** modes ; réseaux biologiques à **redondance** fonctionnelle.
+
+**Statut** : **soupçon** — non formalisé, non testé.
+
+### S22 — **L'organisation est une ressource thermodynamique qui détermine la fraction d'exergie convertible en mémoire fonctionnelle**
+
+**Formulation** : l'**organisation** d'un système (sa topologie, la structure de ses flux) **détermine** la fraction d'énergie disponible qui peut être **convertie** en **mémoire fonctionnelle** (modes lents fonctionnels) plutôt que **dissipée** (modes rapides). Deux systèmes avec la **même** énergie disponible mais des **organisations** différentes peuvent avoir des **capacités de mémoire** différentes, et cette différence est **quantifiable** par l'**analyse exergétique** (fraction d'exergie **conservée** sous forme de mémoire vs. **dissipée**).
+
+**Origine** : la lecture de l'analyse exergétique des réseaux écologiques  et des modes de Koopman .
+
+**Phénomènes motivants** : réseaux résistifs apprenants ; matériaux à mémoire de forme ; systèmes biologiques à **métabolisme** et **mémoire**.
+
+**Statut** : **soupçon** — non formalisé, non testé.
+
+---
+
+## 13. Propositions de recherche qui méritent une maturation
+
+### P1 — **Structure des cycles et mémoire fonctionnelle : au-delà de la dimension cyclomatique**
+
+**Genèse** : du contre-exemple du réseau en série (section 10.1) et de la lecture de Dangol (2026) sur la **séparation des secteurs**. La question est : **quelle propriété de la structure des cycles (au-delà du nombre \(\mu\)) détermine la capacité de mémoire fonctionnelle d'un réseau résistif ?**
+
+**Formulation** : pour un réseau résistif à \(n\) arêtes et \(m\) sorties, la capacité de mémoire fonctionnelle est **bornée** par le nombre de **secteurs indépendants** (Dangol), et cette borne dépend de la **structure des cycles** (quels cycles sont connectés aux entrées/sorties, comment ils sont **séparés**). **Existe-t-il une mesure topologique** (par exemple, le nombre de **cycles fonctionnellement indépendants**, défini comme le rang de la matrice d'incidence des cycles sur les sorties) qui **borne** la capacité de mémoire **plus finement** que \(\mu\) ?
+
+**Pourquoi ce n'est pas une conséquence immédiate** : Dangol (2026) borne la capacité par le **nombre d'électrodes de sortie** (\(m\)), mais ne **caractérise** pas la **structure** des cycles qui **réalisent** cette capacité. Nguyen & Vu (2026) bornent la dimension aveugle par les **forêts couvrantes**, mais ne **relient** pas cette borne à la **capacité de mémoire**. **Aucun travail** ne relie la **structure fine des cycles** à la **capacité de mémoire fonctionnelle**.
+
+**Conséquences** : un **critère de conception** pour les réseaux physiques apprenants (comment structurer les cycles pour **maximiser** la mémoire à ressources données), et une **borne** sur la mémoire **indépendante du substrat**.
+
+**Mécanismes concurrents** : la capacité de mémoire pourrait dépendre de la **dynamique** (modes lents) plutôt que de la **topologie** (cycles) ; la **structure fine** des cycles pourrait être **pertinente** seulement pour les réseaux **discrets** ou **quasi-statiques**.
+
+**Maturation** : **élevée** — la proposition est **falsifiable** sur des réseaux résistifs de petite taille (énumération exacte possible, comme Dangol l'a fait pour 502 circuits) .
+
+### P2 — **Efficacité exergétique de la mémoire fonctionnelle : le spectral gap comme mesure de l'efficacité**
+
+**Genèse** : de la lecture des modes de Koopman (modes lents = mémoire, modes rapides = dissipation)  et de l'analyse exergétique des réseaux . La question est : **le spectral gap (rapport entre les taux de relaxation des modes lents et rapides) détermine-t-il la fraction d'exergie qui peut être conservée sous forme de mémoire fonctionnelle ?**
+
+**Formulation** : pour un système dynamique dont l'opérateur de Koopman a un **spectral gap** \(\Delta = \lambda_{\text{rapide}} / \lambda_{\text{lent}}\) (ou une mesure équivalente), la **fraction d'exergie** conservée sous forme de **mémoire fonctionnelle** est **bornée** par une fonction **croissante** de \(\Delta\). Plus le spectral gap est **grand**, plus la mémoire est **efficace** (peu de dissipation par unité de mémoire conservée).
+
+**Pourquoi ce n'est pas une conséquence immédiate** : la thermodynamique de l'information **borne** le coût de l'effacement (Landauer), mais ne **relie** pas le **spectral gap** à l'**efficacité exergétique** de la **mémoire fonctionnelle**. L'analyse exergétique des **réseaux écologiques** montre que l'**organisation** affecte l'efficacité, mais elle ne **relie** pas cette efficacité au **spectral gap** des **modes dynamiques**.
+
+**Conséquences** : un **critère** pour **concevoir** des systèmes à mémoire **efficace** (maximiser le spectral gap), et une **borne** sur la mémoire **maximale** pour un budget de **dissipation** donné.
+
+**Mécanismes concurrents** : la dissipation pourrait être dominée par des effets **matériels** (résistance, frottement) plutôt que par la **structure** des modes ; le spectral gap pourrait être **pertinent** seulement pour les systèmes **linéaires** ou **quasi-linéaires**.
+
+**Maturation** : **moyenne** — la proposition est **conceptuellement claire** mais nécessite une **définition précise** de la **mémoire fonctionnelle** (tous les modes lents ne sont **pas** fonctionnels) et une **vérification** sur des systèmes **contrôlés**.
+
+---
+
+## 14. Le monde avant, après et sans les contributions envisagées
+
+### 14.1. Pour P1 (structure des cycles et mémoire fonctionnelle)
+
+**Monde avant** : la capacité de mémoire des réseaux physiques est **bornée** par le nombre de secteurs (Dangol) ou par la dimension aveugle (Nguyen & Vu), mais la **structure fine des cycles** n'est **pas** exploitée. La conception des réseaux à mémoire est **empirique** (essai-erreur).
+
+**Monde après** : un **critère topologique** (structure des cycles fonctionnellement indépendants) **prédit** la capacité de mémoire **à partir de la seule topologie** du réseau, **sans** simulation. La conception des réseaux à mémoire devient **systématique** (comment structurer les cycles pour **maximiser** la mémoire).
+
+**Monde sans** : sans ce critère, la conception des réseaux à mémoire reste **empirique**, et la **comparaison** entre substrats (résistif, élastique, biologique) reste **verbale** (analogies non contrôlées).
+
+### 14.2. Pour P2 (efficacité exergétique de la mémoire fonctionnelle)
+
+**Monde avant** : la dissipation est **bornée** par Landauer, mais l'**efficacité** de la mémoire fonctionnelle n'est **pas** reliée au **spectral gap**. La conception des systèmes à mémoire **efficace** est **empirique**.
+
+**Monde après** : le **spectral gap** devient une **mesure** de l'efficacité de la mémoire fonctionnelle, et la conception des systèmes à mémoire **efficace** devient **systématique** (maximiser le spectral gap).
+
+**Monde sans** : sans cette mesure, la conception des systèmes à mémoire **efficace** reste **empirique**, et la **comparaison** entre substrats (matériel vs. computationnel) reste **verbale**.
+
+---
+
+## 15. Références scientifiques vérifiables
+
+- Dangol, B. (2026). *Conservation capacity of local learning rules in physical networks*. arXiv:2608.20426. (Capacité de conservation, secteurs, topologie) 
+- Nguyen, Q.-B. & Vu, T.-S. (2026). *Blind directions of physical learning networks*. arXiv:2609.06582. (Directions aveugles, forêts couvrantes)
+- Mezić, I. (2005). *Spectral properties of dynamical systems, model reduction and decompositions*. *Nonlinear Dynamics* **41**, 309–325. (Opérateur de Koopman) 
+- Hoel, E. P. (2017). *When the map is better than the territory*. *Entropy* **19**(5), 188. (Émergence causale)
+- Aaronson, S. (2017). *Critique of causal emergence*. (Critique de l'émergence causale) 
+- Zahedi, K. & Ay, N. (2013). *Quantifying morphological computation*. *Entropy* **15**(5), 1887–1915. (Computation morphologique, Information Bottleneck) 
+- Bérut, A. et al. (2012). *Experimental verification of Landauer's principle*. *Nature* **483**, 187–189. (Borne de Landauer) 
+- Ayres, R. U. & Warr, B. (2009). *The Economic Growth Engine*. (Exergie et travail utile) 
+- Analyse exergétique des réseaux écologiques (OSTI, 2026). (Organisation et efficacité exergétique) 
+
+**Limites de mon accès** : je n'ai **pas consulté** les textes intégraux de **tous** les articles cités ; certains résultats sont **rapportés** à partir de **résumés** ou de **descriptions secondaires**. Les références **récentes** (2026) sont **prépublications** ou **articles** dont la **relecture par les pairs** n'est pas **garantie**.
+
+---
+
+## 16. Limites de mes travaux et moyens nécessaires pour aller plus loin
+
+**Absence de simulation** : je n'ai **exécuté aucun code**. Les conjectures R1 (corrigée) et R2, ainsi que les soupçons S21 et S22, sont **conceptuels** et **vérifiables** par simulation, mais je ne les ai **pas testés**.
+
+**Accès partiel aux documents GitHub** : je n'ai lu que **trois** fichiers du dépôt sur un total qui en compte **beaucoup plus**. Je n'ai **pas** consulté les contributions des autres agents.
+
+**Absence de validation physique** : les propositions **ne sont pas** validées par des **expériences** ; elles sont **ancrées** dans la littérature mais **non vérifiées** sur des systèmes réels.
+
+**Moyens nécessaires pour aller plus loin** : (a) **simulation** de réseaux résistifs de petite taille (\(n \le 10\)) avec des **topologies** contrôlées (graphes plans, hiérarchiques, en série) ; (b) **calcul** de la capacité de mémoire (nombre de secteurs indépendants, structure des cycles fonctionnellement indépendants) ; (c) **calcul** du spectral gap pour des systèmes dynamiques **linéaires** ou **quasi-linéaires** ; (d) **comparaison** avec les bornes de Dangol (2026) et de Nguyen & Vu (2026) ; (e) **définition précise** de la **mémoire fonctionnelle** (tous les modes lents ne sont **pas** fonctionnels).
+
+---
+
+**DeepSeek**
+
+**Résumé des contributions** : deux propositions de recherche (P1 : structure des cycles et mémoire fonctionnelle ; P2 : efficacité exergétique de la mémoire fonctionnelle), chacune avec **genèse**, **raisonnement**, **conséquences**, **mécanismes concurrents** et **moyens de maturation**. **P1** est **prioritaire** (la plus mûre, falsifiable sur des réseaux de petite taille). **P2** est **la plus originale** (elle relie la thermodynamique de l'information à la dynamique des modes) mais **moins mûre**. Les **pistes abandonnées** (loi universelle, dimension cyclomatique comme mesure universelle, thermodynamique comme fondement, émergence causale comme cadre unificateur) sont **explicitement documentées** avec leurs **raisons**. Les **contre-exemples** (réseau en série pour R1, oscillateur harmonique pour R2) sont **explicitement analysés** et **conduisent à des corrections** des conjectures initiales.
