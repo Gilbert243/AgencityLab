@@ -61,3 +61,7 @@ Les cas présentant des mécanismes déjà suffisants sont à conserver, non à 
 La maturation privilégie P-V03-01 (transition efficace/coûteuse réellement documentée), puis P-V03-03 (séparation de mécanismes à partir d'un corpus conjoint) et P-V03-02 (à réconcilier avec les programmes existants). Pour chacun : trouver la documentation des données et la baseline conjointe la plus forte ; vérifier l'appariement des conditions, unités, incertitudes, coûts et frontières ; décider si une difficulté non absorbée subsiste avant de choisir le formalisme. Si la méthode connue suffit, archiver. Si les données manquent, documenter précisément ce manque plutôt que construire une preuve fictive. Les trois questions sont des problématiques de maturation, pas trois nouvelles campagnes automatiquement lancées.
 
 **Verdict :** les phénomènes sélectionnés démontrent empiriquement l'intérêt des descriptions conjointes. Ils ne démontrent pas une incompatibilité avec les sciences existantes ni la nécessité d'une grandeur supplémentaire. La réalité continue de déterminer la question scientifique ; le formalisme viendra ensuite.
+
+## Complément postérieur : vérification des données P-V03-01
+
+[Reproduction effective des données publiées, comparateur mécaniste et limites](05-VERIFICATION-DONNEES-P-V03-01.md). Les affirmations de non-réanalyse du rapport initial concernent sa date de clôture ; le complément reproduit les contrastes principaux sur les deux archives originales de Shepertycky et al. et délimite ce qui reste non identifié.

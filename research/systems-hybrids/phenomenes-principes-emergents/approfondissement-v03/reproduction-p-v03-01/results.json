@@ -1,0 +1,311 @@
+{
+  "source_sha256": {
+    "s004.zip": "8da83c18be6d9f7ec28d6b7343bbb54e0b1c6b2a20857457c11aac3789db06e9",
+    "s005.zip": "353a6d2864fae83e5eb885b8ec4dc12209d840c6e5c3e8bd8e3a8668e83a43bb"
+  },
+  "n_paired": 12,
+  "n_mod_below_normal_and_high_above_normal": 9,
+  "conditions_metabolic": [
+    "Normal",
+    "Weighted",
+    "Low",
+    "Mod",
+    "High"
+  ],
+  "conditions_power": [
+    "Low",
+    "Mod",
+    "High"
+  ],
+  "workbook_sheets": [
+    "Net Metabolic Rate",
+    "Stride Length",
+    "Stride Period",
+    "Stance Period",
+    "Contact time ",
+    "HAMS",
+    "BF",
+    "ST",
+    "QUADS",
+    "RF",
+    "VL",
+    "VM",
+    "Impulse",
+    "Elec Power",
+    "Mech Power",
+    "Efficiency",
+    "Peak Applied Moment Time %",
+    "Average Muscle Knee Moment",
+    "Ankle Angles",
+    "Knee Angles",
+    "Hip Angles",
+    "Ankle Moment",
+    "Knee Moment ",
+    "Hip Moment",
+    "Ankle Power",
+    "Knee Power",
+    "Hip Power",
+    "COH & TCOH"
+  ],
+  "net_metabolic_rate_W_kg": {
+    "mean": [
+      3.3665,
+      3.413,
+      3.3671666666666673,
+      3.2624166666666667,
+      3.5438333333333336
+    ],
+    "sem": [
+      0.1691574710144367,
+      0.18295263503613896,
+      0.19235840259917178,
+      0.18270772563044643,
+      0.15891773330750714
+    ]
+  },
+  "change_pct_normal": {
+    "mean": [
+      -0.3249901725119212,
+      -3.38912952476803,
+      5.669097211321007
+    ],
+    "sem": [
+      0.8559123770446581,
+      0.9578054198702889,
+      1.3797417919543704
+    ]
+  },
+  "change_pct_weighted": {
+    "mean": [
+      -1.5116360678633411,
+      -4.541452781912952,
+      4.407073471175523
+    ],
+    "sem": [
+      1.0958280705970527,
+      1.1469001015875895,
+      1.5465429127472823
+    ]
+  },
+  "electrical_W": {
+    "mean": [
+      0.23126368498674665,
+      0.2893476753594758,
+      0.2982068991605867
+    ],
+    "sem": [
+      0.031583674817728086,
+      0.028527148282243717,
+      0.03091776312359332
+    ]
+  },
+  "mechanical_removed_W": {
+    "mean": [
+      1.1445181865606517,
+      2.0840705783860427,
+      2.9608782971099625
+    ],
+    "sem": [
+      0.08328653184296357,
+      0.2115943614978825,
+      0.2262812950846804
+    ]
+  },
+  "efficiency_pct": {
+    "mean": [
+      20.566544305284086,
+      15.052372512346722,
+      10.572568548247661
+    ],
+    "sem": [
+      2.8715020854212656,
+      1.6710133618114618,
+      1.1967012191818738
+    ]
+  },
+  "published_COH_TCOH_values": {
+    "mean": [
+      -14.984666772523019,
+      -44.159198517270006,
+      35.20149012134766,
+      5.079799608561179,
+      -30.26931239534838,
+      48.091079580812654
+    ],
+    "sem": [
+      9.411516875486424,
+      10.665949214932796,
+      12.602478997906,
+      11.638113977055541,
+      9.661445799462918,
+      11.763162286436884
+    ]
+  },
+  "cost_ratio_check": {
+    "max_abs_cross_product_residual": 0.054820690102344694,
+    "sign_agreement_COH": 36,
+    "sign_agreement_TCOH": 36
+  },
+  "mechanical_minus_load_electrical_W": {
+    "mean": [
+      0.913254501573905,
+      1.7947229030265663,
+      2.662671397949376
+    ],
+    "sem": [
+      0.08046928809149628,
+      0.2171960815045699,
+      0.22791829897051713
+    ]
+  },
+  "hamstrings_mod_change_pct_normal": {
+    "mean": -8.928341883887981,
+    "sem": 2.26976989587095
+  },
+  "anova": {
+    "metabolic": {
+      "F": 14.032383094408853,
+      "df": [
+        4,
+        44
+      ],
+      "p_uncorrected": 1.8556799430666223e-07
+    },
+    "electrical": {
+      "F": 11.72093621296954,
+      "df": [
+        2,
+        22
+      ],
+      "p_uncorrected": 0.00034247674705187775
+    },
+    "mechanical": {
+      "F": 84.77078675060497,
+      "df": [
+        2,
+        22
+      ],
+      "p_uncorrected": 4.589400200276336e-11
+    },
+    "hamstrings": {
+      "F": 7.580022016589786,
+      "df": [
+        4,
+        44
+      ],
+      "p_uncorrected": 9.784671738736212e-05
+    }
+  },
+  "paired": {
+    "mod_minus_normal_metabolic": {
+      "difference_mean": -0.10408333333333337,
+      "sem": 0.029329749695006204,
+      "ci95_unadjusted": [
+        -0.16863767716124428,
+        -0.039528989505422454
+      ],
+      "p_unadjusted": 0.004562234770766251,
+      "p_sidak": 0.04469702284749116,
+      "n_positive": 2,
+      "n_negative": 10,
+      "n_zero": 0
+    },
+    "high_minus_normal_metabolic": {
+      "difference_mean": 0.17733333333333332,
+      "sem": 0.03812068819797025,
+      "ci95_unadjusted": [
+        0.09343026431712032,
+        0.2612364023495463
+      ],
+      "p_unadjusted": 0.000702916594677699,
+      "p_sidak": 0.007006973443929236,
+      "n_positive": 10,
+      "n_negative": 2,
+      "n_zero": 0
+    },
+    "mod_minus_weighted_metabolic": {
+      "difference_mean": -0.15058333333333332,
+      "sem": 0.035124984273334825,
+      "ci95_unadjusted": [
+        -0.22789290246739546,
+        -0.07327376419927117
+      ],
+      "p_unadjusted": 0.001283430196420413,
+      "p_sidak": 0.012760431394069405,
+      "n_positive": 1,
+      "n_negative": 11,
+      "n_zero": 0
+    },
+    "high_minus_weighted_metabolic": {
+      "difference_mean": 0.13083333333333336,
+      "sem": 0.04649858800940826,
+      "ci95_unadjusted": [
+        0.028490631159410765,
+        0.23317603550725596
+      ],
+      "p_unadjusted": 0.01685640843024082,
+      "p_sidak": 0.15633598202299281,
+      "n_positive": 10,
+      "n_negative": 2,
+      "n_zero": 0
+    },
+    "high_minus_mod_metabolic": {
+      "difference_mean": 0.2814166666666667,
+      "sem": 0.054792509211173804,
+      "ci95_unadjusted": [
+        0.16081916700868873,
+        0.4020141663246447
+      ],
+      "p_unadjusted": 0.0003252335216491137,
+      "p_sidak": 0.003247579384441268,
+      "n_positive": 11,
+      "n_negative": 1,
+      "n_zero": 0
+    },
+    "high_minus_mod_load_electrical": {
+      "difference_mean": 0.008859223801110915,
+      "sem": 0.011840596395258102,
+      "ci95_unadjusted": [
+        -0.01720175315148672,
+        0.03492020075370855
+      ],
+      "p_unadjusted": 0.47002998301273546,
+      "p_sidak": 0.8511482652554793,
+      "n_positive": 7,
+      "n_negative": 5,
+      "n_zero": 0
+    },
+    "high_minus_mod_mechanical": {
+      "difference_mean": 0.8768077187239198,
+      "sem": 0.1110123238159469,
+      "ci95_unadjusted": [
+        0.6324712414177331,
+        1.1211441960301065
+      ],
+      "p_unadjusted": 7.375730644706091e-06,
+      "p_sidak": 2.2127028730311895e-05,
+      "n_positive": 11,
+      "n_negative": 1,
+      "n_zero": 0
+    },
+    "high_minus_mod_quads_late": {
+      "difference_mean": 0.00674428061534271,
+      "sem": 0.0018590890705540498,
+      "ci95_unadjusted": [
+        0.0026524531597646884,
+        0.010836108070920732
+      ],
+      "p_unadjusted": 0.003972358286680318,
+      "p_sidak": 0.03902096934127042,
+      "n_positive": 11,
+      "n_negative": 1,
+      "n_zero": 0
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "scipy": "1.17.0"
+  }
+}
