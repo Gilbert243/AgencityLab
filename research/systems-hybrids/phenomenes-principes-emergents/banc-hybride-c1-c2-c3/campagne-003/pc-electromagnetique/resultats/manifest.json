@@ -1,0 +1,69 @@
+{
+  "parent": "50b7a1e64f87fb8face8c7bd7caff311e7d925ad",
+  "pc_em_W": 40.0,
+  "scope": "positive source-port envelope, simulation only",
+  "w_seconds": 2.5,
+  "dt": 0.1,
+  "tau_Q_s": 5,
+  "tau_i_s": 0.04166666666666667,
+  "checks": [
+    {
+      "program": "open",
+      "rows": 4201,
+      "valid": 4152,
+      "source_sha256": "9c23b4e74eb7fce90e2b3b785fac4975e03175daa63d2fe9a4da371ae0b45568"
+    },
+    {
+      "program": "balanced",
+      "rows": 4201,
+      "valid": 4152,
+      "source_sha256": "1978f841211bedb0736fde4b0420d6b0da9e16871b3da5cb99ef3a8066b146e1"
+    },
+    {
+      "program": "mechanical_first",
+      "rows": 4201,
+      "valid": 4152,
+      "source_sha256": "bf295cf42dc9bdc8df84f4f64910d8a1fa89e59bc1159d1047e437304e849171"
+    },
+    {
+      "program": "thermal_first",
+      "rows": 4201,
+      "valid": 4152,
+      "source_sha256": "a55af3b5b7e7f68431e5e77a44c14afb400e9ba8b302ec6b25e8c63974a7be11"
+    },
+    {
+      "program": "electrical_first",
+      "rows": 4201,
+      "valid": 4152,
+      "source_sha256": "bd5da5b867e2b54bf5e094bb643ed044184cbd708be44e7a4e4d313f665c6340"
+    },
+    {
+      "program": "balanced_gain",
+      "rows": 4201,
+      "valid": 4152,
+      "source_sha256": "775f86be6dd5a25fc0c14c93c9b43bfe06da35d5a56240ea48d3fb774fe72415"
+    }
+  ],
+  "generated_hashes": {
+    "open.csv.gz": "ac09c4d1854be86d7576eda011ada2f2597d9cdaf1ada5bf80399b49b35348cf",
+    "balanced.csv.gz": "544aee814192111449210b2701d40cdd13a6e611ba9e309602304aefef632931",
+    "mechanical_first.csv.gz": "5b5b3f1c7069c55baa89e4411a81d8c84fca32fe88d27df4824e4c33f891aa70",
+    "thermal_first.csv.gz": "031c1da9744154b89fd551d7f078e73befe29e952e57e4680187ab10fad10c14",
+    "electrical_first.csv.gz": "0fa55aa298236102ffc16fc3f9df2460c96bdaae6c42aa81f62f5b24038d01a4",
+    "balanced_gain.csv.gz": "8aa7b83e4ace41ddb8ae675cd84cf11eac9771fe3eab9e38b30f31c6a75b02ca"
+  },
+  "equilibrium": {
+    "T_K": 319.81666666666666,
+    "R_ohm": 1.3248,
+    "i_A": 3.8854367010013076,
+    "u_V": 5.147426541486532,
+    "F_external_N": -13.987572123604705,
+    "v_m_s": 0,
+    "cap_V": 6,
+    "cap_i_A": 0,
+    "heater_W": 0,
+    "source_W": 40.0
+  },
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}
