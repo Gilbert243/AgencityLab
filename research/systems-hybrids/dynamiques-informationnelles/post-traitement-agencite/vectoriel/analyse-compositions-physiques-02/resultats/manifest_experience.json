@@ -1,0 +1,17 @@
+{
+  "settings": 13,
+  "trajectories": 65,
+  "equal_energy_history_pairs": 130,
+  "max_pointwise_diff": 0.0,
+  "max_quadrature_balance_abs_J": 4.405364961712621e-13,
+  "reference_pipeline_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "params": {
+    "tau_s": 1.0,
+    "w_s": 2.5,
+    "Aref_m": 1.0,
+    "E0_J_kg": 0.5,
+    "T0_K": 293.15
+  },
+  "inverse_same_b_exact": true,
+  "scope": "ideal prescribed point mass; full scalar mechanical energy/power plus isothermal viscous heat/entropy histories, not all vector forces or microscopic states"
+}
