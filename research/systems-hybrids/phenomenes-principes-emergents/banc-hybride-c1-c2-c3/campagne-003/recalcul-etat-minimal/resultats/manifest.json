@@ -1,0 +1,89 @@
+{
+  "parameters": {
+    "q": [
+      1,
+      1,
+      6
+    ],
+    "v": [
+      1,
+      1,
+      6
+    ],
+    "T": [
+      120,
+      1,
+      1.5
+    ],
+    "U": [
+      120,
+      180,
+      1.5
+    ],
+    "Sth": [
+      120,
+      0.6140201262152483,
+      1.5
+    ],
+    "Q": [
+      5,
+      10,
+      1
+    ],
+    "i": [
+      0.04166666666666667,
+      1,
+      1.2
+    ]
+  },
+  "windows": {
+    "m": 0.5,
+    "th": 0.5,
+    "em": 0.5
+  },
+  "grid": [
+    0.5,
+    0.6,
+    0.8,
+    1,
+    1.2,
+    1.5,
+    2,
+    2.5,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    15,
+    20,
+    30
+  ],
+  "dt": 0.1,
+  "source_hashes": {
+    "open": "125587bcd5e2d78f9d96b1949a67d26a77c060057e782db66314a2822a7e1e5d",
+    "balanced": "07528c61aeb62429e4ea69930537b42e5feb4dde5a4d80ff50492bad3ed55ed9",
+    "mechanical_first": "4b235f29d3a4e2f5bde3a3767196525e8a5e14f7eac1914cdc237a914f696e8f",
+    "thermal_first": "a635e40dc0fc0e75db6d424b0d7811d5e2c18af60834bcae8f6177e5449d63d6",
+    "electrical_first": "7a04aa4dcd73d542ce93d2c3c5b10e0d48d1174287b2bc1b1a8fe1082a4b981b",
+    "balanced_gain": "2411ce4927cba35658c6ec0f6c470333b184024e857924c1d51c996adb2f6e64"
+  },
+  "decimal_checks": 900,
+  "decimal_max_error": 2.168404344971009e-19,
+  "exact_translation_tests": 60,
+  "longdouble_eps": "1.084202172485504434e-19",
+  "output_hashes": {
+    "candidats.csv": "923385534834e6bab38858bc8971b8b386784795e16d7e315c3bff2555a39836",
+    "stabilite.csv": "6eae552a908b325effc167bc0fd11f9df52dbc033c7261d27dadc758631f1241",
+    "synthese.csv": "da71fd83c5844b7daf265fa640d03c710bdde8eeb52268d271a12843373eb910",
+    "balanced_gain.csv.gz": "5eabce3532b5a30f7e75f814e18991f4ba5b3115cc5a9bff3c47f9a33460d213",
+    "electrical_first.csv.gz": "cdae0f6c765c0ede0974ad2796a157e6b8bd70095f82d8c7f6a962f765a47f6b",
+    "thermal_first.csv.gz": "3e3922b5e7da197b56286c29f857d109ac2086e8ae66c89d22d644e1a17a7c98",
+    "mechanical_first.csv.gz": "e0b0a1227ab08e8e063888628cdd0fa1d668718858ad3251b0c9e880a0255faf",
+    "balanced.csv.gz": "26bf7310fddde9dcb57e9f7fa740ec3dc2179bc82d16caff26a7b735d1774a4a",
+    "open.csv.gz": "141396844220ffa6f9b8e9d7df85460af436500353bfbdf2a40a75bc4a5d9bec",
+    "fenetres.csv": "8a12206f39b0d2beec7c4a023797b1e02ad140db54a7d2a7eaa71fc91e5e9a8a",
+    "comparaison.csv": "65745d46a90a224fbbf8d1920e0b303ce9f01c1aeb4514ef495d1d45e437dee6"
+  }
+}
