@@ -156,7 +156,7 @@ def stress(w,out):
   if T==10:
    for robot in sorted(h.robot.unique()):
     tasks.append((T,'cross_campaign_and_robot_'+robot,a[a.robot!=robot],b[b.robot==robot]))
- rows=[];preds=[];gauges=[]; selected={}
+ rows=[];preds=[];gauges=[]; symbolic=[]; selected={}
  raw_dir=out/'predictions';raw_dir.mkdir(exist_ok=True)
  # Avoid repeating a model-selection exercise across all tasks. A fixed K baseline and
  # strongest univariate selected by blocked train-only CV for five main 10s tests.
@@ -174,6 +174,12 @@ def stress(w,out):
    for name,cols in models.items():
     p=np.stack([fit(train,test,cols[k],kind,k) for k in TARGET],axis=1)
     projected=enforce(p)
+    if name=='triplet' and kind=='ridge' and T==10:
+     rawcols=FEATURES['triplet'];assert train[rawcols].notna().all().all() and test[rawcols].notna().all().all()
+     for yname in TARGET:
+      fitm=estimator('ridge');fitm.fit(train[rawcols],train[yname]);scale=fitm.named_steps['standardscaler'];ridge=fitm.named_steps['ridge'];aa=ridge.coef_/scale.scale_;cc=float(ridge.intercept_-aa@scale.mean_);predlin=test[rawcols].to_numpy()@aa+cc
+      assert np.max(abs(predlin-fitm.predict(test[rawcols])))<1e-10
+      symbolic.append(dict(task=label,target=yname,intercept=cc,K_norm=aa[0],Pm_norm=aa[1],TS_norm=aa[2],test_MAE_W_nat=PC*float(np.mean(abs(test[yname].to_numpy()-predlin)))))
     for subset,mask in [('all',np.ones(len(test),bool)),('active',test.active.to_numpy(bool)),('stable_active',(test.active.astype(bool)&test.stable_bound_10pct).to_numpy())]:
      if mask.sum()<5:continue
      ee=complex_error(y,p); pe=complex_error(y,projected);ae=abs(y[:,2]-p[:,2]); ce=complex_error(y,null);ne=abs(y[:,2]-null[:,2]);
@@ -190,7 +196,7 @@ def stress(w,out):
     task_preds.append(v)
    pd.concat(task_preds,ignore_index=True).to_parquet(raw_dir/f'reconstruction_{T}_{label}_{kind}.parquet',index=False,compression='zstd')
   print('RECONSTRUCTION',T,label,len(train),len(test),flush=True)
- r=pd.DataFrame(rows); keys=['window','task','model','subset'];b=r[r.candidate=='single'][keys+['complex_mae','module_mae']].rename(columns={'complex_mae':'single_complex','module_mae':'single_module'});r=r.merge(b,on=keys,validate='many_to_one');r['gain_complex_pct']=100*(1-r.complex_mae/r.single_complex);r['gain_module_pct']=100*(1-r.module_mae/r.single_module);r.to_csv(out/'reconstruction.csv',index=False);pd.DataFrame(gauges).to_csv(out/'gauge_stress.csv',index=False);(out/'selection_single.json').write_text(json.dumps(selected,indent=2))
+ r=pd.DataFrame(rows); keys=['window','task','model','subset'];b=r[r.candidate=='single'][keys+['complex_mae','module_mae']].rename(columns={'complex_mae':'single_complex','module_mae':'single_module'});r=r.merge(b,on=keys,validate='many_to_one');r['gain_complex_pct']=100*(1-r.complex_mae/r.single_complex);r['gain_module_pct']=100*(1-r.module_mae/r.single_module);r.to_csv(out/'reconstruction.csv',index=False);pd.DataFrame(gauges).to_csv(out/'gauge_stress.csv',index=False);(out/'selection_single.json').write_text(json.dumps(selected,indent=2));pd.DataFrame(symbolic).to_csv(out/'coefs_triplet_ridge_10s.csv',index=False)
  # Strict prospectively previous-window compositions; all features used by decision time, compare persistence.
  causal=[]; causal_preds=[]
  for T in [10,30]:
@@ -217,12 +223,7 @@ def stress(w,out):
  # Comparison on all held-out 10s tasks; each task equal weight, not iid observation.
  s=r[(r.window==10)&(r.model=='nonlinear')&(r.subset=='all')];ss=s.groupby('candidate')[['gain_complex_pct','gain_module_pct','triangle_violation']].median().reset_index();ss.to_csv(out/'synthese_10s.csv',index=False)
  print('SYNTHESIS',ss.to_string(index=False),flush=True);print('PROSPECTIVE',c.groupby('candidate')[['gain_complex_persistence_pct','gain_module_persistence_pct']].median().to_string(),flush=True)
- fig,axs=plt.subplots(1,2,figsize=(12,5),sharey=True);s=ss.set_index('candidate');
- for ax,k in zip(axs,['gain_complex_pct','gain_module_pct']):s[k].sort_values().plot.barh(ax=ax,color='#396e89');ax.axvline(0,color='black',lw=.8);ax.set_xlabel('Gain MAE médian (%) vs univariée');ax.set_title(k)
- fig.tight_layout();fig.savefig(out/'03_reconstruction.png',dpi=150);plt.close(fig)
- fig,axs=plt.subplots(1,2,figsize=(11,4));g=c.groupby('candidate')[['gain_complex_persistence_pct','gain_module_persistence_pct']].median();
- for ax,k in zip(axs,g.columns):g[k].sort_values().plot.barh(ax=ax,color='#ba6b45');ax.axvline(0,color='black',lw=.8);ax.set_xlabel('gain médian (%) vs persistance');ax.set_title(k)
- fig.tight_layout();fig.savefig(out/'04_prospectif.png',dpi=150);plt.close(fig)
+ # Final figures are rendered from the saved tables by figures.py.
 
 def bound_results(w,out):
  b=w.mean_b_abs_W_nat;upper=w.bound_point_mean;coarse=w.bound_macro;sharp=w.bound_macro_rms;L=w.bound_conditional_mean
@@ -233,9 +234,11 @@ def bound_results(w,out):
    b=h.mean_b_abs_W_nat; TS=T0*h.entropie_produite_J_K/h.duration_s; e=h.bound_point_mean; k=h.bound_macro
    rows.append(dict(campagne=c,window_s=T,subset=name,n=len(h),mean_b_W_nat=float(b.mean()),mean_point_upper=float(e.mean()),mean_macro_upper=float(k.mean()),mean_macro_rms_upper=float(h.bound_macro_rms.mean()),median_b_over_macro_rms=float((b/h.bound_macro_rms).median()),median_b_over_point=float((b/e.where(e>0)).median()),median_b_over_macro=float((b/k.where(k>0)).median()),thermal_proxy_exceeds_b=int((TS>b+1e-9).sum()),thermal_proxy_median=float(TS.median()),triangle_violation_max=float((h.B_net_abs_J_nat-h.B_abs_J_nat).max())))
  rr=pd.DataFrame(rows);rr.to_csv(out/'bornes_fenetres.csv',index=False);print('BOUNDS',rr.to_string(index=False),flush=True)
- fig,ax=plt.subplots(figsize=(7,5));q=w[w.window_s==10];ax.scatter(q.bound_point_mean,q.mean_b_abs_W_nat,s=9,alpha=.35,c=q.campagne.map({'001':'#597d9b','002':'#c27b52'}));lim=max(q.bound_point_mean.max(),q.mean_b_abs_W_nat.max());ax.plot([0,lim],[0,lim],color='black',ls='--',label='borne');ax.set(xlabel='borne de |b| moyenne (W nat)',ylabel='|b| moyenne (W nat)');ax.legend();fig.tight_layout();fig.savefig(out/'05_borne.png',dpi=150);plt.close(fig)
+
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--parquet',type=Path,required=True);p.add_argument('--windows',type=Path,required=True);p.add_argument('--out',type=Path,default=HERE/'resultats');p.add_argument('--reuse-prepared',action='store_true');a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
  with threadpool_limits(limits=1):
   w=pd.read_csv(a.out/'fenetres_energie_qualifiees.csv.gz',dtype={'campagne':str}) if a.reuse_prepared else prepare(a.parquet,a.windows,a.out)
   bound_results(w,a.out);stress(w,a.out)
+  from figures import generate
+  generate(a.out)

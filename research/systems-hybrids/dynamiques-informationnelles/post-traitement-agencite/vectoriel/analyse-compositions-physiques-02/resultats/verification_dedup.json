@@ -1,0 +1,26 @@
+{
+  "verified_duplicates": 17,
+  "columns_checked": [
+    "t_s",
+    "x_m",
+    "y_m",
+    "z_m",
+    "kinetic_translation_J",
+    "kinetic_rotation_J",
+    "kinetic_wheels_J",
+    "potential_J",
+    "battery_J",
+    "internal_delta_J",
+    "gross_draw_J",
+    "regenerated_J",
+    "motor_work_J",
+    "joule_loss_J",
+    "entropy_production_J_K",
+    "mass_kg",
+    "b_re_W_nat",
+    "b_im_W_nat",
+    "b_abs_W_nat"
+  ],
+  "method": "exact DataFrame equality including matching NaNs (not hash alone)",
+  "count_groups": 38
+}

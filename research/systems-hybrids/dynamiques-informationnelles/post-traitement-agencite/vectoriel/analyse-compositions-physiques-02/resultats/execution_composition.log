@@ -1,0 +1,110 @@
+DATA {
+  "source_parquet_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "source_windows_sha256": "39b37f89534332877fdbf922d06d33abf7e4e40c15d0271f7acee4d0f03aab03",
+  "rows_source": 194472,
+  "windows_rebuilt": 6395,
+  "max_rebuild_numeric_abs": 5.820766091346741e-11,
+  "max_time_key_serialization_abs_s": 4.547473508864641e-13,
+  "replayed_b_trajectories": 6,
+  "replayed_b_max": 0.0,
+  "discrete_interior_rows": 194328,
+  "discrete_history_rows": 191352,
+  "max_D_energy_identity_error": 8.881784197001252e-16,
+  "max_b_upper_violation": 0.0,
+  "conditional_lower_max_violation": 0.0,
+  "physical_proxy_upper_miss": 1227,
+  "physical_proxy_lower_miss": 860,
+  "physical_D_mae_weighted": 0.02783570990994231,
+  "trajectories_before": 55,
+  "trajectories_distinct": 38,
+  "windows_distinct": 6004,
+  "parameters": {
+    "Pc": 6.0,
+    "tau": 1.0,
+    "Aref": 1.0,
+    "w": 2.5
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5"
+}
+DATA {
+  "source_parquet_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "source_windows_sha256": "39b37f89534332877fdbf922d06d33abf7e4e40c15d0271f7acee4d0f03aab03",
+  "rows_source": 194472,
+  "windows_rebuilt": 6395,
+  "max_rebuild_numeric_abs": 5.820766091346741e-11,
+  "max_time_key_serialization_abs_s": 4.547473508864641e-13,
+  "replayed_b_trajectories": 6,
+  "replayed_b_max": 0.0,
+  "discrete_interior_rows": 194328,
+  "discrete_history_rows": 191352,
+  "max_D_energy_identity_error": 8.881784197001252e-16,
+  "max_b_upper_violation": 0.0,
+  "conditional_lower_max_violation": 0.0,
+  "physical_proxy_upper_miss": 1227,
+  "physical_proxy_lower_miss": 860,
+  "physical_D_mae_weighted": 0.02783570990994231,
+  "trajectories_before": 55,
+  "trajectories_distinct": 38,
+  "windows_distinct": 6004,
+  "parameters": {
+    "Pc": 6.0,
+    "tau": 1.0,
+    "Aref": 1.0,
+    "w": 2.5
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5"
+}
+BOUNDS campagne  window_s subset    n  mean_b_W_nat  mean_point_upper  mean_macro_upper  mean_macro_rms_upper  median_b_over_macro_rms  median_b_over_point  median_b_over_macro  thermal_proxy_exceeds_b  thermal_proxy_median  triangle_violation_max
+     001        10    all  448      0.518441          2.282992          4.016501              3.067641                 0.168501             0.218575             0.123448                      447             11.770787                0.000000
+     001        10 stable  321      0.451016          2.407580          3.909538              3.050661                 0.124886             0.176157             0.088315                      321             10.945073                0.000000
+     001        30    all  140      0.545883          2.273281          4.177023              3.113494                 0.178498             0.270133             0.126218                      140             13.487331                0.000000
+     001        30 stable   78      0.469909          2.417705          3.967036              3.058212                 0.144930             0.201676             0.102491                       78             11.947702                0.000000
+     001        60    all   56      0.632962          2.244619          4.539609              3.236728                 0.204426             0.289520             0.144619                       56             22.449657               -2.484752
+     001        60 stable   26      0.617021          2.394099          4.563859              3.252785                 0.213992             0.309613             0.151667                       26             25.020119               -8.532205
+     002        10    all 3580      0.800753          2.602207          5.032611              3.600881                 0.217612             0.312278             0.154948                     3580             20.241060                0.000000
+     002        10 stable 2057      0.978501          2.817248          5.210183              3.739820                 0.249175             0.339638             0.177757                     2057             22.370742                0.000000
+     002        30    all 1190      0.800956          2.602474          5.096106              3.626480                 0.216704             0.314111             0.154016                     1190             21.462956                0.000000
+     002        30 stable  542      1.043807          2.917903          5.390512              3.844174                 0.272829             0.368962             0.193396                      542             24.930995                0.000000
+     002        60    all  590      0.799775          2.600905          5.127151              3.637853                 0.218980             0.313334             0.155380                      590             24.052188               -0.615181
+     002        60 stable  289      1.016398          2.859508          5.405476              3.837240                 0.266141             0.360679             0.189173                      289             26.431200               -4.505161
+RECONSTRUCTION 10 001_geometry_scale_initial 272 176
+RECONSTRUCTION 10 002_901 1790 1790
+RECONSTRUCTION 10 002_1901 1790 1790
+RECONSTRUCTION 10 001_to_002 448 3580
+RECONSTRUCTION 10 002_to_001 3580 448
+RECONSTRUCTION 10 cross_campaign_and_robot_Erratique 304 716
+RECONSTRUCTION 10 cross_campaign_and_robot_Explorer 336 716
+RECONSTRUCTION 10 cross_campaign_and_robot_JERPAT-9 368 716
+RECONSTRUCTION 10 cross_campaign_and_robot_Safe 352 716
+RECONSTRUCTION 10 cross_campaign_and_robot_Short 432 716
+RECONSTRUCTION 30 001_geometry_scale_initial 85 55
+RECONSTRUCTION 30 002_901 595 595
+RECONSTRUCTION 30 002_1901 595 595
+RECONSTRUCTION 30 001_to_002 140 1190
+RECONSTRUCTION 30 002_to_001 1190 140
+RECONSTRUCTION 60 001_geometry_scale_initial 34 22
+RECONSTRUCTION 60 002_901 295 295
+RECONSTRUCTION 60 002_1901 295 295
+RECONSTRUCTION 60 001_to_002 56 590
+RECONSTRUCTION 60 002_to_001 590 56
+SYNTHESIS             candidate  gain_complex_pct  gain_module_pct  triangle_violation
+               K_phys          0.000000         0.000000            0.000000
+          dissipation        -38.343784        13.867435            0.011313
+    energie_puissance          2.574980         1.101767            0.002933
+energie_puissance_log          2.964393        -3.590636            0.001954
+   ratios_conversions        -47.570555        11.901246            0.005307
+               single          0.000000         0.000000            0.020670
+ stock_flux_invariant         -0.177541         8.613907            0.020112
+   stock_flux_origine         -0.151169         7.838339            0.034497
+              triplet          2.789525         4.219929            0.025330
+PROSPECTIVE                       gain_complex_persistence_pct  gain_module_persistence_pct
+candidate                                                                      
+K_phys                                   12.012980                     4.721710
+energie_puissance                        10.313524                     2.938739
+mean                                      1.420363                    -7.128084
+persistance                               0.000000                     0.000000
+ratios_conversions                        0.873738                    -1.567165
+stock_flux_invariant                     13.424593                     5.849712
+triplet                                  11.377680                     4.743531

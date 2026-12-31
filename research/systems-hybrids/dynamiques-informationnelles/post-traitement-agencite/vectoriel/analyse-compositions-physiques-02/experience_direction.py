@@ -63,7 +63,7 @@ def series(dt,period,amplitudes,directions,mass=12.,gamma=0.):
     return values,arrays,p,b,t,I,sc,mask
 
 def run(out):
-    out.mkdir(parents=True,exist_ok=True); rows=[]; checks=[]; examples={}
+    out.mkdir(parents=True,exist_ok=True); rows=[]; checks=[]; examples={}; raw=[]
     # Fixed w,tau; sampling, active sequence duration & scale, material damping, and mass vary independently.
     settings=[(.1,2.5,[10]*6,12.,0.),(.05,2.5,[10]*6,12.,0.),(.025,2.5,[10]*6,12.,0.),(.0125,2.5,[10]*6,12.,0.),
       (.05,2.5,[5,15,10,20,5,15],12.,0.),(.05,1.,[10]*6,12.,0.),(.05,5.,[10]*6,12.,0.),
@@ -82,6 +82,10 @@ def run(out):
             vals.update(setting=j,dt_s=dt,period_s=period,amplitudes=';'.join(map(str,amps)),mass_kg=mass,gamma_kg_s=gamma,orientation=name,
                         max_energy_trace_diff=0.,b_L1_diff=integrate(abs(b-refb),t,m),b_sup_diff=float(np.max(abs(b-refb)[m])))
             rows.append(vals);results[name]=vals
+            # Preserve each exact grid: integer coordinates / fixed denominator, plus the physical scalar histories and b.
+            z=pd.DataFrame(dict(setting=j,orientation=name,t_s=t,x_numerateur=I[:,0].astype(np.int64),y_numerateur=I[:,1].astype(np.int64),z_numerateur=I[:,2].astype(np.int64),position_denominateur=np.int64(sc),b_re=b.real,b_im=b.imag,b_abs=abs(b),included=m))
+            for k,value in arr.items():z[k]=value
+            raw.append(z)
             if j==2 and name in ['parallel','alternate','orthogonal']:
                 examples[name]=(t,np.asarray(I,dtype=float)/float(sc),b,arr,m)
         # Bounds for any deterministic estimator on exactly equal scalar histories: half pairwise target distance.
@@ -93,6 +97,7 @@ def run(out):
     # Inverse: same prescribed mechanical position and Pc, different dissipation gamma.
     inv=df[(df.setting.isin([1,9,10]))&(df.orientation=='alternate')].copy()
     for c in ['B_re','B_im','B_abs']: assert np.all(inv[c].to_numpy()==inv[c].iloc[0])
+    pd.concat(raw,ignore_index=True).to_parquet(out/'trajectoires_synthetiques.parquet',index=False,compression='zstd')
     df.to_csv(out/'experience_direction.csv',index=False);pairs.to_csv(out/'bornes_identifiabilite.csv',index=False);inv.to_csv(out/'inverse_dissipation.csv',index=False)
     # Independent grid stress retains exact physical equality, tests persistence of observed distinction.
     fig,axs=plt.subplots(3,1,figsize=(10,8),sharex=True)
@@ -105,7 +110,7 @@ def run(out):
     for name,(t,x,b,arr,m) in examples.items():
         z=pd.DataFrame(dict(orientation=name,t_s=t,x_m=x[:,0],y_m=x[:,1],z_m=x[:,2],K_J=arr['K'],Pnet_W=arr['Pnet'],b_re=b.real,b_im=b.imag,b_abs=abs(b),included=m));tr.append(z)
     pd.concat(tr,ignore_index=True).to_csv(out/'trajectoires_exemple.csv.gz',index=False,compression={'method':'gzip','mtime':0})
-    result={'settings':len(settings),'trajectories':len(rows),'equal_energy_history_pairs':len(checks),'max_pointwise_diff':0.,'max_quadrature_balance_abs_J':float(df.residual_J.abs().max()),
+    result={'settings':len(settings),'trajectories':len(rows),'raw_sample_rows':sum(len(z) for z in raw),'equal_energy_history_pairs':len(checks),'max_pointwise_diff':0.,'max_quadrature_balance_abs_J':float(df.residual_J.abs().max()),
       'reference_pipeline_sha256':hashlib.sha256(Path(SPEC.origin).read_bytes()).hexdigest(),'params':{'tau_s':TAU,'w_s':W,'Aref_m':AREF,'E0_J_kg':E0,'T0_K':T0},'inverse_same_b_exact':True,
       'scope':'ideal prescribed point mass; full scalar mechanical energy/power plus isothermal viscous heat/entropy histories, not all vector forces or microscopic states'}
     (out/'manifest_experience.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2));print(df[df.setting.isin([0,1,2,3,9,10])][['setting','orientation','B_re','B_im','B_abs','mean_K','work','heat']].to_string(index=False));print(inv[['gamma_kg_s','B_abs','work','heat','entropy']].to_string(index=False))

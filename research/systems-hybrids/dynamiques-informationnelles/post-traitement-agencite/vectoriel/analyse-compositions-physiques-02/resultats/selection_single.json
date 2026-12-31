@@ -1,0 +1,52 @@
+{
+  "10:001_geometry_scale_initial:ridge": {
+    "re": "Pj",
+    "im": "dK",
+    "abs": "dyn_log"
+  },
+  "10:001_geometry_scale_initial:nonlinear": {
+    "re": "Kc",
+    "im": "K",
+    "abs": "dyn_log"
+  },
+  "10:002_901:ridge": {
+    "re": "Kc",
+    "im": "K",
+    "abs": "Pk_abs"
+  },
+  "10:002_901:nonlinear": {
+    "re": "dyn_log",
+    "im": "K",
+    "abs": "Pk_abs"
+  },
+  "10:002_1901:ridge": {
+    "re": "Kc",
+    "im": "K",
+    "abs": "Pk_abs"
+  },
+  "10:002_1901:nonlinear": {
+    "re": "dyn_log",
+    "im": "K",
+    "abs": "Pk_abs"
+  },
+  "10:001_to_002:ridge": {
+    "re": "Pj",
+    "im": "dK",
+    "abs": "Pd"
+  },
+  "10:001_to_002:nonlinear": {
+    "re": "K",
+    "im": "K",
+    "abs": "K"
+  },
+  "10:002_to_001:ridge": {
+    "re": "Kc",
+    "im": "K",
+    "abs": "Pk_abs"
+  },
+  "10:002_to_001:nonlinear": {
+    "re": "dyn_log",
+    "im": "K",
+    "abs": "Pk_abs"
+  }
+}

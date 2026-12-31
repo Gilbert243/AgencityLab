@@ -1,6 +1,7 @@
 {
   "settings": 13,
   "trajectories": 65,
+  "raw_sample_rows": 45215,
   "equal_energy_history_pairs": 130,
   "max_pointwise_diff": 0.0,
   "max_quadrature_balance_abs_J": 4.405364961712621e-13,

@@ -1,0 +1,29 @@
+{
+  "source_parquet_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "source_windows_sha256": "39b37f89534332877fdbf922d06d33abf7e4e40c15d0271f7acee4d0f03aab03",
+  "rows_source": 194472,
+  "windows_rebuilt": 6395,
+  "max_rebuild_numeric_abs": 5.820766091346741e-11,
+  "max_time_key_serialization_abs_s": 4.547473508864641e-13,
+  "replayed_b_trajectories": 6,
+  "replayed_b_max": 0.0,
+  "discrete_interior_rows": 194328,
+  "discrete_history_rows": 191352,
+  "max_D_energy_identity_error": 8.881784197001252e-16,
+  "max_b_upper_violation": 0.0,
+  "conditional_lower_max_violation": 0.0,
+  "physical_proxy_upper_miss": 1227,
+  "physical_proxy_lower_miss": 860,
+  "physical_D_mae_weighted": 0.02783570990994231,
+  "trajectories_before": 55,
+  "trajectories_distinct": 38,
+  "windows_distinct": 6004,
+  "parameters": {
+    "Pc": 6.0,
+    "tau": 1.0,
+    "Aref": 1.0,
+    "w": 2.5
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5"
+}
