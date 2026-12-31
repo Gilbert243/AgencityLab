@@ -1,0 +1,133 @@
+{
+  "w_s": 2.5,
+  "period_control_s": 0.1,
+  "integration_s": [
+    0.0025,
+    0.00125
+  ],
+  "observations_s": [
+    0.1,
+    0.02,
+    0.01,
+    0.005,
+    0.0025
+  ],
+  "parameters": {
+    "q": [
+      1,
+      1,
+      6
+    ],
+    "v": [
+      1,
+      1,
+      6
+    ],
+    "T": [
+      120,
+      1,
+      1.5
+    ],
+    "U": [
+      120,
+      180,
+      1.5
+    ],
+    "Sth": [
+      120,
+      0.6140201262152483,
+      1.5
+    ],
+    "Q": [
+      5,
+      10,
+      40
+    ],
+    "i": [
+      0.04166666666666667,
+      1,
+      40
+    ],
+    "V": [
+      120,
+      7.407407407407407e-05,
+      1.5
+    ],
+    "n": [
+      120,
+      7.41247575633984,
+      1.5
+    ]
+  },
+  "checks": [
+    {
+      "program": "open",
+      "translation_tests": 9,
+      "decimal_comparisons": 54,
+      "max_decimal_error": 5.421010862427522e-20
+    },
+    {
+      "program": "balanced",
+      "translation_tests": 9,
+      "decimal_comparisons": 54,
+      "max_decimal_error": 1.0842021724855044e-19
+    },
+    {
+      "program": "mechanical_first",
+      "translation_tests": 9,
+      "decimal_comparisons": 54,
+      "max_decimal_error": 1.0842021724855044e-19
+    },
+    {
+      "program": "thermal_first",
+      "translation_tests": 9,
+      "decimal_comparisons": 54,
+      "max_decimal_error": 1.0842021724855044e-19
+    },
+    {
+      "program": "electrical_first",
+      "translation_tests": 9,
+      "decimal_comparisons": 54,
+      "max_decimal_error": 1.0842021724855044e-19
+    },
+    {
+      "program": "balanced_gain",
+      "translation_tests": 9,
+      "decimal_comparisons": 54,
+      "max_decimal_error": 1.0842021724855044e-19
+    }
+  ],
+  "source_hashes": {
+    "fine_0.csv": "1bb74d996cb5bf96cf95080dc3b76c8a3921b35e8bf95dba9f6183cc7aaf7f53",
+    "coarse_0.csv": "e567ec57ef1a5398c5e1201d7de690bb59b3c47eba40bf3b3c73c01e6f2cad9f",
+    "fine_1.csv": "a1b6fb8c99d37d429c9eed036dcb4263d55c65f567d17bed416f6fc759ce0a15",
+    "coarse_1.csv": "d212948164e16ab775991fa9a7514ac6de94078e6aa47597c71e9ce1d31fd1aa",
+    "fine_2.csv": "b966485be0cc2c25839a323254a18a639cab1d3107450c67c2f5751715236020",
+    "coarse_2.csv": "b51068701b8f5e47ed1239e228601cd53643bf56b6727c35742c09e1a81c47a0",
+    "fine_3.csv": "65048a2170fd18f93625192d706c1a29741da095e7ff41352936be646c90d013",
+    "coarse_3.csv": "981c12b92b17b22666c242b6f85394f3890c7450d4ecb03501e8f3f0ce0afeff",
+    "fine_4.csv": "52cfbf96e4b8f65507d584da1ca751220da733caf1186f173b8d866b17c68f6f",
+    "coarse_4.csv": "ceed610584d191d191e1ff4e4d5d77843244c56b1c1ba427fac8e809031ed768",
+    "fine_5.csv": "948817bba902a48b5e361438f095166c5b90f9728df90728824721e8f25daa2c",
+    "coarse_5.csv": "4a842cb3453ccc5bb63cf596e1c0ec23262966b1a89f1cecad7951525c97c5f9"
+  },
+  "output_hashes": {
+    "C1.csv": "5672b37388976a53e9ab22d44ada44223b5a37b7e1b37586d4135d9db686ec99",
+    "C2.csv": "12c7fce63e8743374c7854f10be1517854d2946dc8925e34462241aff8fccb32",
+    "C3.csv": "c9ca0e332baae85d860a653ba07d3fbc15ccb5da41f905ec904954c5e9434abf",
+    "C3_redistribution.csv": "2c55a6767d7604b03b81c2af448777e5e658b2bcc832c2cf03ecf381b5553c38",
+    "balanced.csv.gz": "3d2fe71c7ad69681c8c14fe0030a90f73226db2c0093d43e58f2c4e6c0c62be3",
+    "balanced_gain.csv.gz": "91748f4f2b67915e736ac4511b1e391247c310ed8164a1e76a9771ca714993ca",
+    "convergence.csv": "b38b448c49756c3ca7ddd4c1bc8a9b6a7f9273f1989e0c701946da4a3f4fa88e",
+    "electrical_first.csv.gz": "9caa1b65693e112d913f9d5483315ec35622ba2954d18cb5a9f5596cede81a45",
+    "essais_isoles.csv": "05eb1dd798537d1f6cf913392b493e13e869a877c7bd98a518f865b6abeea6ee",
+    "mechanical_first.csv.gz": "40065c34da151c31cef4e2443a134fa616c221aa40ce3367f64cbefc085d5d11",
+    "open.csv.gz": "a368e698235220f0a79e9aa583817da85bff211d60f88a43aa6440a1315d6114",
+    "physique.csv": "220198b052562eb94b674d2830d600165775e5a5dc140da706b6336df3c4bd09",
+    "synthese.csv": "8c94a9d2592d1695a5302edff907de419c16fbb9ea599346a5dd04991c1d6d8f",
+    "thermal_first.csv.gz": "a15c069b54478ba7c35411b0c67b64dbaf9077230addc09a5f5da0287dddba50"
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}
