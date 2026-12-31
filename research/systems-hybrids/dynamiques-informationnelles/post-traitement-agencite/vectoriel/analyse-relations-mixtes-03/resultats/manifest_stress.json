@@ -1,0 +1,9 @@
+{
+  "rows": 146182,
+  "exact_interval_midpoint_mae": 0.08970860334189167,
+  "zero_baseline_mae": 0.7189862265646549,
+  "proxy_incompatible_total": 59421,
+  "proxy_domain_invalid": 18031,
+  "robust_all_contain": true,
+  "warning": "Point-estimate interval derived from exact observable convention; stress bounded illustrative errors, not a measured sensor uncertainty."
+}

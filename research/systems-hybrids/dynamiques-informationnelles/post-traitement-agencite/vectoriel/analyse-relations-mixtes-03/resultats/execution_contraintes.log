@@ -1,0 +1,102 @@
+001 A01 Erratique 1278
+001 A01 Explorer 819
+001 A01 JERPAT-9 819
+001 A01 Long 819
+001 A01 Safe 1069
+001 A01 Short 819
+001 B01 Erratique 1284
+001 B01 Explorer 846
+001 B01 JERPAT-9 846
+001 B01 Long 846
+001 B01 Safe 1098
+001 B01 Short 846
+001 C01 Erratique 1321
+001 C01 Explorer 854
+001 C01 JERPAT-9 856
+001 C01 Long 854
+001 C01 Safe 1105
+001 C01 Short 854
+001 D01 Erratique 1686
+001 D01 Explorer 1031
+001 D01 JERPAT-9 856
+001 D01 Long 1031
+001 D01 Safe 1168
+001 D01 Short 1031
+001 E01 Erratique 1518
+001 E01 Explorer 1031
+001 E01 JERPAT-9 854
+001 E01 Long 1031
+001 E01 Safe 1168
+001 E01 Short 1031
+001 F01_repetition Erratique 1518
+001 F01_repetition Explorer 1031
+001 F01_repetition JERPAT-9 854
+001 F01_repetition Long 1031
+001 F01_repetition Safe 1168
+001 F01_repetition Short 1031
+001 F02_graine Erratique 1600
+001 F02_graine Explorer 1031
+001 F02_graine JERPAT-9 854
+001 F02_graine Long 1031
+001 F02_graine Safe 1168
+001 F02_graine Short 1031
+001 F03_geometrie Erratique 1391
+001 F03_geometrie Explorer 1355
+001 F03_geometrie JERPAT-9 854
+001 F03_geometrie Long 1132
+001 F03_geometrie Safe 1168
+001 F03_geometrie Short 1132
+001 F04_echelle Erratique 1554
+001 F04_echelle Explorer 1275
+001 F04_echelle JERPAT-9 1030
+001 F04_echelle Long 1275
+001 F04_echelle Safe 1432
+001 F04_echelle Short 1275
+001 F05_depart Erratique 1180
+001 F05_depart Explorer 957
+001 F05_depart JERPAT-9 860
+001 F05_depart Long 957
+001 F05_depart Safe 1124
+001 F05_depart Short 957
+002 graine_1901 Erratique 6432
+002 graine_1901 Explorer 6825
+002 graine_1901 JERPAT-9 6985
+002 graine_1901 Long 6803
+002 graine_1901 Safe 7007
+002 graine_1901 Short 6803
+002 graine_901 Erratique 6490
+002 graine_901 Explorer 6928
+002 graine_901 JERPAT-9 6964
+002 graine_901 Long 6470
+002 graine_901 Safe 7080
+002 graine_901 Short 6470
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "stable_source_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "observations": 194472,
+  "history_interior": 191352,
+  "nondegenerate_with_direction": 146182,
+  "rank_regular": 145951,
+  "b_replay_max": 0.0,
+  "physical_D_max_error": 1.734723475976807e-18,
+  "S_inverse_max_error": 1.0842021724855044e-18,
+  "determinant_min": -1.1926223897340549e-18,
+  "max_D_interval_violation": 3.195848428817131e-16,
+  "max_rho_interval_violation": 4.113817057729667e-10,
+  "max_power_square_violation": 1.3877787807814457e-17,
+  "max_power_interval_roundoff_W": 1.726743306413453e-08,
+  "parameters": {
+    "Pc_W": 6,
+    "tau_s": 1,
+    "w_s": 2.5,
+    "Aref_m": 1
+  },
+  "rank_tol_diagnostic_only": 1e-12,
+  "conditions": "all three nonzero centered vectors, S>0; no sufficiency claim for trajectories"
+}
+  subset      n  D_width_med  signed_only_width_med  theta_only_width_med  abs_only_envelope_med  median_absolute_width_reduction_vs_sign  median_fraction_reduction_vs_sign  median_fraction_reduction_rho_vs_theta  rho_inverse_width_med  rho_inverse_width_lt_half  P_upper_mean  P_upper_without_rho_mean  wrong_arg_miss  negative
+     all 146182     1.302663               1.453858              1.302665               1.857314                                 0.148824                           0.110720                            5.091131e-05               0.026367                     126710      4.692458                 11.059883           11300     54568
+ regular 145951     1.302663               1.453858              1.302665               1.857314                                 0.148858                           0.110720                            5.204982e-05               0.026115                     126648      4.674457                 11.051960           11227     54478
+negative  54568     0.888699               1.014020              0.894847               1.857318                                 0.132407                           0.169230                            3.776945e-07               0.001202                      50200      1.104937                  6.249028           11300     54568
+     001  64925     1.204403               1.455548              1.254666               1.695477                                 0.162189                           0.123835                            4.833054e-05               0.032468                      56441      4.289709                 10.548174            6046     28014
+     002  81257     1.323759               1.453858              1.323800               1.916047                                 0.130070                           0.089600                            5.261098e-05               0.022340                      70269      5.014258                 11.468742            5254     26554

@@ -1,0 +1,24 @@
+{
+  "rows": 146182,
+  "exact_interval_midpoint_mae": 0.08970860334189167,
+  "zero_baseline_mae": 0.7189862265646549,
+  "proxy_incompatible_total": 59421,
+  "proxy_domain_invalid": 18031,
+  "robust_all_contain": true,
+  "warning": "Point-estimate interval derived from exact observable convention; stress bounded illustrative errors, not a measured sensor uncertainty."
+}
+   scope      n  width_median  width_p90  midpoint_mae  midpoint_median_abs_error  zero_baseline_mae  zero_baseline_median_abs_error  midpoint_error_lt_0_05  width_lt_0_1  width_lt_0_5
+     all 146182      0.026367   1.041593      0.089709                   0.006278           0.718986                        0.763110                  108531         84371        126710
+ regular 145951      0.026115   1.033208      0.089096                   0.006243           0.718541                        0.763110                  108475         84315        126648
+negative  54568      0.001202   0.354906      0.042651                   0.000477           0.666552                        0.762652                   43061         33907         50200
+     001  64925      0.032468   1.363513      0.082844                   0.006363           0.673559                        0.762632                   50333         35838         56441
+     002  81257      0.022340   0.945263      0.095194                   0.006167           0.755283                        0.810959                   58198         48533         70269
+          strict_incompatible  robust_width_median  robust_width_p90
+eps                                                                 
+0.000001         36024.000000             0.026676          1.041617
+0.001000         44681.000000             0.170855          1.063200
+0.010000         59755.333333             0.528674          1.218851
+0.050000         67937.333333             1.161298          1.711208
+campagne     n  proxy_incompatible  proxy_domain_invalid
+     001 64925               23445                  2295
+     002 81257               35976                 15736

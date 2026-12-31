@@ -1,0 +1,11 @@
+{
+  "beta_re": 0.1414213562373095,
+  "beta_im": 0.1414213562373095,
+  "theta": 0.7853981633974483,
+  "D": 1.823237852437672,
+  "rho": -0.8,
+  "Gram_determinant": -1.44,
+  "square_admissible": true,
+  "mixed_admissible": false,
+  "interpretation": "abstract algebraically forbidden triple; not asserted to be a physically realizable trajectory"
+}

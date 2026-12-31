@@ -1,0 +1,18 @@
+{
+  "prediction_rows": 2040840,
+  "metric_rows_checked": 780,
+  "metric_errors_max": {
+    "metric": 9.094947017729282e-13,
+    "test_n": 0.0,
+    "test_trajectories": 0.0
+  },
+  "mixed_rows": 146182,
+  "max_D_violation_serialized": 3.1958484278477787e-16,
+  "max_classical_rho_violation_serialized": 4.113817064776981e-10,
+  "features_rows": 16188,
+  "unique_trajectories": 38,
+  "lossless_split_original_files": 12,
+  "split_rows_integrity_checked": 1326557,
+  "utility_assessments": 12,
+  "strong_utility_pass": 0
+}

@@ -1,0 +1,24 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "stable_source_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "observations": 194472,
+  "history_interior": 191352,
+  "nondegenerate_with_direction": 146182,
+  "rank_regular": 145951,
+  "b_replay_max": 0.0,
+  "physical_D_max_error": 1.734723475976807e-18,
+  "S_inverse_max_error": 1.0842021724855044e-18,
+  "determinant_min": -1.1926223897340549e-18,
+  "max_D_interval_violation": 3.195848428817131e-16,
+  "max_rho_interval_violation": 4.113817057729667e-10,
+  "max_power_square_violation": 1.3877787807814457e-17,
+  "max_power_interval_roundoff_W": 1.726743306413453e-08,
+  "parameters": {
+    "Pc_W": 6,
+    "tau_s": 1,
+    "w_s": 2.5,
+    "Aref_m": 1
+  },
+  "rank_tol_diagnostic_only": 1e-12,
+  "conditions": "all three nonzero centered vectors, S>0; no sufficiency claim for trajectories"
+}

@@ -1,0 +1,9 @@
+{
+  "source_experience_sha256": "0e9667f1161926386b01095aa866b130782b9c67c508901e79edcee3afdfab2e",
+  "source_raw_sha256": "177e3f3e07260831962dbd6653f4132f13642d02b6349c7e64b602db6f2e8661",
+  "settings": 13,
+  "rank3_count": 12,
+  "rank_tolerance": 1e-10,
+  "min_sigma3_full_rank": 0.009453560424905794,
+  "limits": "fixed coefficients on integrated Re b, Im b and modulus, arbitrary function of declared identical scalar histories; numerical rank, not universal nonlinear exclusion"
+}
