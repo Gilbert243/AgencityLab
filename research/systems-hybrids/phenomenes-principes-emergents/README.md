@@ -16,3 +16,7 @@ python coordination/verify.py > coordination/verification.json : OU par covarian
 
 Avant : ingrédients classiques, phénomènes documentés. Après : cas limites reproductibles dont le seuil de coût et de signe de B constitue la meilleure piste. Sans A et C le programme perd essentiellement des diagnostics ; sans B un contrôle de dimensionnement conditionnel. Aucun résultat ne justifie une revendication de priorité mondiale. Aucun besoin démontré d'introduire b. Tout indicateur déterministe construit sur observations aliasées et paramètres identiques est indistinguable en loi ; il ne garantit pas une mesure universelle de dissipation. Pas une réfutation générale de l'agencité.
 Pas de préprint ni soumission tant que le différentiel n'est pas qualifié. Conserver résultats négatifs.
+
+## Approfondissement v0.3 — 31 décembre 2026
+
+[Rapport scientifique consolidé](approfondissement-v03/RAPPORT-CONSOLIDE.md) : historique conservé, phénomènes naturels, artificiels et biohybrides, marche assistée, problématiques et limites. Étude documentaire, sans nouveau formalisme ni expérimentation.
