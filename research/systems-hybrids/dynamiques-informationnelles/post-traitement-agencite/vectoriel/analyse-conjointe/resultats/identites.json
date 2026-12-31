@@ -1,0 +1,9 @@
+{
+  "J_residual_max": 3.5388358909926865e-16,
+  "S_residual_max": 2.220446049250313e-16,
+  "b_modulus_residual_max": 8.881784197001252e-16,
+  "b_abs_vs_6absJ_on_S_positive": 8.881784197001252e-16,
+  "analysis_rows": 150705,
+  "sensitive_rows": 45634,
+  "analysis_trajectories": 55
+}
