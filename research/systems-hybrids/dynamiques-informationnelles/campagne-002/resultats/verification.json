@@ -1,0 +1,366 @@
+[
+  {
+    "test": "901: trafic aligné",
+    "passed": true,
+    "detail": [
+      7201,
+      70,
+      2
+    ]
+  },
+  {
+    "test": "901/Short lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "901/Short valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "901/Short source et bilan",
+    "passed": true,
+    "detail": 1.7456477507948878e-07
+  },
+  {
+    "test": "901/Short cumul distance et contacts",
+    "passed": true,
+    "detail": 43
+  },
+  {
+    "test": "901/Short bilan contact",
+    "passed": true,
+    "detail": 9.022187441587448e-10
+  },
+  {
+    "test": "901/Long lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "901/Long valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "901/Long source et bilan",
+    "passed": true,
+    "detail": 1.7456477507948878e-07
+  },
+  {
+    "test": "901/Long cumul distance et contacts",
+    "passed": true,
+    "detail": 43
+  },
+  {
+    "test": "901/Long bilan contact",
+    "passed": true,
+    "detail": 9.022187441587448e-10
+  },
+  {
+    "test": "901/Long témoin octet par octet",
+    "passed": true,
+    "detail": "égalité"
+  },
+  {
+    "test": "901/Safe lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "901/Safe valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "901/Safe source et bilan",
+    "passed": true,
+    "detail": 1.4988472685217857e-07
+  },
+  {
+    "test": "901/Safe cumul distance et contacts",
+    "passed": true,
+    "detail": 41
+  },
+  {
+    "test": "901/Safe bilan contact",
+    "passed": true,
+    "detail": 3.055902197957039e-10
+  },
+  {
+    "test": "901/Erratique lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "901/Erratique valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "901/Erratique source et bilan",
+    "passed": true,
+    "detail": 1.4936085790395737e-07
+  },
+  {
+    "test": "901/Erratique cumul distance et contacts",
+    "passed": true,
+    "detail": 32
+  },
+  {
+    "test": "901/Erratique bilan contact",
+    "passed": true,
+    "detail": 3.7698555388487875e-10
+  },
+  {
+    "test": "901/Explorer lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "901/Explorer valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "901/Explorer source et bilan",
+    "passed": true,
+    "detail": 6.577465683221817e-08
+  },
+  {
+    "test": "901/Explorer cumul distance et contacts",
+    "passed": true,
+    "detail": 32
+  },
+  {
+    "test": "901/Explorer bilan contact",
+    "passed": true,
+    "detail": 2.064552973024547e-10
+  },
+  {
+    "test": "901/JERPAT-9 lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "901/JERPAT-9 valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "901/JERPAT-9 source et bilan",
+    "passed": true,
+    "detail": 1.471489667892456e-07
+  },
+  {
+    "test": "901/JERPAT-9 cumul distance et contacts",
+    "passed": true,
+    "detail": 35
+  },
+  {
+    "test": "901/JERPAT-9 bilan contact",
+    "passed": true,
+    "detail": 2.5784174795262516e-10
+  },
+  {
+    "test": "1901: trafic aligné",
+    "passed": true,
+    "detail": [
+      7201,
+      70,
+      2
+    ]
+  },
+  {
+    "test": "1901/Short lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "1901/Short valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "1901/Short source et bilan",
+    "passed": true,
+    "detail": 1.753796823322773e-07
+  },
+  {
+    "test": "1901/Short cumul distance et contacts",
+    "passed": true,
+    "detail": 30
+  },
+  {
+    "test": "1901/Short bilan contact",
+    "passed": true,
+    "detail": 7.139533408917487e-10
+  },
+  {
+    "test": "1901/Long lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "1901/Long valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "1901/Long source et bilan",
+    "passed": true,
+    "detail": 1.753796823322773e-07
+  },
+  {
+    "test": "1901/Long cumul distance et contacts",
+    "passed": true,
+    "detail": 30
+  },
+  {
+    "test": "1901/Long bilan contact",
+    "passed": true,
+    "detail": 7.139533408917487e-10
+  },
+  {
+    "test": "1901/Long témoin octet par octet",
+    "passed": true,
+    "detail": "égalité"
+  },
+  {
+    "test": "1901/Safe lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "1901/Safe valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "1901/Safe source et bilan",
+    "passed": true,
+    "detail": 1.5384284779429438e-07
+  },
+  {
+    "test": "1901/Safe cumul distance et contacts",
+    "passed": true,
+    "detail": 41
+  },
+  {
+    "test": "1901/Safe bilan contact",
+    "passed": true,
+    "detail": 2.41016095969826e-10
+  },
+  {
+    "test": "1901/Erratique lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "1901/Erratique valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "1901/Erratique source et bilan",
+    "passed": true,
+    "detail": 2.0582228899002078e-07
+  },
+  {
+    "test": "1901/Erratique cumul distance et contacts",
+    "passed": true,
+    "detail": 46
+  },
+  {
+    "test": "1901/Erratique bilan contact",
+    "passed": true,
+    "detail": 5.757101462222636e-10
+  },
+  {
+    "test": "1901/Explorer lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "1901/Explorer valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "1901/Explorer source et bilan",
+    "passed": true,
+    "detail": 7.729977369308473e-08
+  },
+  {
+    "test": "1901/Explorer cumul distance et contacts",
+    "passed": true,
+    "detail": 43
+  },
+  {
+    "test": "1901/Explorer bilan contact",
+    "passed": true,
+    "detail": 7.075868779793382e-10
+  },
+  {
+    "test": "1901/JERPAT-9 lignes, colonnes et temps",
+    "passed": true,
+    "detail": [
+      7201,
+      64
+    ]
+  },
+  {
+    "test": "1901/JERPAT-9 valeurs finies",
+    "passed": true,
+    "detail": 0
+  },
+  {
+    "test": "1901/JERPAT-9 source et bilan",
+    "passed": true,
+    "detail": 1.450534909963608e-07
+  },
+  {
+    "test": "1901/JERPAT-9 cumul distance et contacts",
+    "passed": true,
+    "detail": 30
+  },
+  {
+    "test": "1901/JERPAT-9 bilan contact",
+    "passed": true,
+    "detail": 2.091837814077735e-10
+  }
+]

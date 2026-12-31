@@ -1,0 +1,80 @@
+[
+  {
+    "test": "connectivité",
+    "value": 441,
+    "tolerance": 441,
+    "passed": true
+  },
+  {
+    "test": "témoin exact Short/Long",
+    "value": true,
+    "tolerance": "égalité",
+    "passed": true
+  },
+  {
+    "test": "bilan énergétique",
+    "value": 7.566995918750763e-09,
+    "tolerance": 0.01,
+    "passed": true
+  },
+  {
+    "test": "batterie positive",
+    "value": 447305.55357898335,
+    "tolerance": ">0",
+    "passed": true
+  },
+  {
+    "test": "identité moteur CC",
+    "value": 2.842170943040401e-14,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  {
+    "test": "temps des observations",
+    "value": 241,
+    "tolerance": 241,
+    "passed": true
+  },
+  {
+    "test": "convergence distance 120 s",
+    "value": 0.21666818187921422,
+    "tolerance": 5,
+    "passed": true
+  },
+  {
+    "test": "convergence énergie 120 s",
+    "value": 0.9634315175935626,
+    "tolerance": 250,
+    "passed": true
+  },
+  {
+    "test": "impact : bilan et restitution",
+    "value": 1.7763568394002505e-15,
+    "tolerance": 1e-10,
+    "passed": true
+  },
+  {
+    "test": "contact moteur exécuté",
+    "value": 1,
+    "tolerance": 1,
+    "passed": true
+  },
+  {
+    "test": "trafic continu par pas",
+    "value": 0.1241455078125,
+    "tolerance": 0.14,
+    "passed": true
+  },
+  {
+    "test": "rotation sous couple",
+    "value": 0.14723926380368096,
+    "tolerance": ">0",
+    "passed": true
+  },
+  {
+    "test": "température",
+    "value": 302.42766130481624,
+    "tolerance": ">293.15",
+    "passed": true
+  }
+]
