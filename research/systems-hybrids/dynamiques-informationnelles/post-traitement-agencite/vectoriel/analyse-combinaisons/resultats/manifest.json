@@ -1,0 +1,109 @@
+{
+  "source_sha256": "39b37f89534332877fdbf922d06d33abf7e4e40c15d0271f7acee4d0f03aab03",
+  "active_windows": 5958,
+  "tasks": 13,
+  "models": {
+    "stock_transfert": [
+      "K",
+      "Ug",
+      "Uint",
+      "Pnet",
+      "Pm",
+      "dK",
+      "dUg",
+      "dUint"
+    ],
+    "conversion_dissipation": [
+      "Pg",
+      "Pr",
+      "Pm",
+      "Pj",
+      "Pd",
+      "Ps",
+      "Q",
+      "TS",
+      "Pc_obs",
+      "Wobs"
+    ],
+    "rendements_structure": [
+      "Pg",
+      "Pr",
+      "share_K",
+      "share_Ug",
+      "share_work",
+      "share_joule",
+      "share_drag_stop",
+      "share_heat",
+      "share_entropy",
+      "share_dK",
+      "share_dUg",
+      "share_dUint"
+    ],
+    "stock_travail_entropie": [
+      "K",
+      "Pm",
+      "TS"
+    ],
+    "source_travail_chaleur": [
+      "Pg",
+      "Pm",
+      "Q"
+    ],
+    "stock_source_chaleur": [
+      "K",
+      "Pg",
+      "Q"
+    ],
+    "bilan_joint": [
+      "K",
+      "Ug",
+      "Uint",
+      "Pnet",
+      "Pm",
+      "dK",
+      "dUg",
+      "dUint",
+      "Pg",
+      "Pr",
+      "Pj",
+      "Pd",
+      "Ps",
+      "Q",
+      "TS",
+      "Pc_obs",
+      "Wobs",
+      "share_K",
+      "share_Ug",
+      "share_work",
+      "share_joule",
+      "share_drag_stop",
+      "share_heat",
+      "share_entropy",
+      "share_dK",
+      "share_dUg",
+      "share_dUint"
+    ]
+  },
+  "single_candidates": [
+    "K",
+    "Ug",
+    "Uint",
+    "Pnet",
+    "Pm",
+    "dK",
+    "dUg",
+    "dUint",
+    "Pg",
+    "Pr",
+    "Pj",
+    "Pd",
+    "Ps",
+    "Q",
+    "TS",
+    "Pc_obs",
+    "Wobs"
+  ],
+  "target_units": "W nat",
+  "train_selection": "GroupKFold by robot, no test selection",
+  "test_stable": "diagnostic based on b, not predictor"
+}
