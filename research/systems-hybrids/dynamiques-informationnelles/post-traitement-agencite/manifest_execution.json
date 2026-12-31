@@ -1,0 +1,88 @@
+{
+  "parameters": {
+    "A_ref_m": 1.0,
+    "L0_m": 1.0,
+    "tau_s": 1.0,
+    "mu_kg": 12.0,
+    "E0_J_kg": 0.5,
+    "Pc_W": 6.0,
+    "Pc_axes_W": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "w_s": 2.5
+  },
+  "input_sha256": {
+    "001": "38d3654776c232058cc9d7395fb1aab85d5bbb2ac1962471193c0ac727061a11",
+    "002": "b52178a4cf8ca2f21ba89c3115fb0ba0d77c6ebb22625621ef0170e07ade6ef3"
+  },
+  "runs": 72,
+  "rows": 194472,
+  "full_history_rows": 191424,
+  "short_long_checks": [
+    {
+      "campagne": "001",
+      "experience": "A01",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "B01",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "C01",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "D01",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "E01",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "F01_repetition",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "F02_graine",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "F03_geometrie",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "F04_echelle",
+      "exact": true
+    },
+    {
+      "campagne": "001",
+      "experience": "F05_depart",
+      "exact": true
+    },
+    {
+      "campagne": "002",
+      "experience": "graine_1901",
+      "exact": true
+    },
+    {
+      "campagne": "002",
+      "experience": "graine_901",
+      "exact": true
+    }
+  ],
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "method": "Volume 2 discret; Phi2 agr\u00e9g\u00e9 sur axes communs, 5 observations/bloc minimum; poids \u00e9gaux; coordonn\u00e9es fixes"
+}
