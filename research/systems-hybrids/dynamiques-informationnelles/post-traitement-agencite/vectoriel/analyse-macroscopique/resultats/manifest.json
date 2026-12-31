@@ -1,0 +1,10 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "rows_source": 194472,
+  "trajectories": 55,
+  "windows": 6395,
+  "matched_pairs": 936,
+  "balance_source_max_abs_J": 1.3921635400038213e-08,
+  "balance_work_max_abs_J": 1.3265662346384488e-08,
+  "triangle_violation_max": 0.0
+}
