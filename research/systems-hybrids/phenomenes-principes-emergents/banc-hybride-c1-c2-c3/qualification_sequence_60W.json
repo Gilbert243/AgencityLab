@@ -1,0 +1,325 @@
+{
+  "model": "banc C1-C3 v0.1",
+  "parameters": {
+    "m": 12.0,
+    "wheel_I": 0.006,
+    "radius": 0.1,
+    "motor_R": 1.2,
+    "motor_L": 0.05,
+    "motor_k": 0.18,
+    "alpha_R": 0.0039,
+    "bus_V": 12.0,
+    "source_W": 60.0,
+    "drag": 1.1,
+    "thermal_C": 180.0,
+    "thermal_G": 1.5,
+    "ambient_K": 293.15,
+    "target_K": 303.15,
+    "cap_F": 10.0,
+    "cap_R": 0.5,
+    "cap_target_V": 6.0,
+    "cap_max_A": 3.0,
+    "motor_target_max_A": 6.0,
+    "heater_max_W": 45.0,
+    "kp_N_m": 18.0,
+    "kd_N_s_m": 25.0,
+    "kt_W_K": 10.0,
+    "kv_A_V": 2.0
+  },
+  "policies": {
+    "open": {
+      "observations": 2801,
+      "qualification": {
+        "max_power_residual_W": 1.4210854715202004e-14,
+        "max_draw_W": 15.0,
+        "max_motor_current_A": 2.74845358658998,
+        "max_energy_residual_J": 4.301227818359621e-09
+      },
+      "fine_qualification": {
+        "max_power_residual_W": 1.4654943925052066e-14,
+        "max_draw_W": 15.0,
+        "max_motor_current_A": 2.7484549547193295,
+        "max_energy_residual_J": 3.921059033018537e-10
+      },
+      "convergence_max_abs": {
+        "x_m": 5.908162847845233e-11,
+        "velocity_m_s": 2.0297363789723022e-10,
+        "current_motor_A": 1.7449217404319484e-08,
+        "temperature_K": 5.3148596634855494e-11,
+        "capacitor_voltage_V": 9.054978988842777e-12
+      },
+      "summary": {
+        "mechanical": {
+          "max_abs_x_m": 23.607105662695474,
+          "max_abs_temperature_error_K": 1.1234126517549043,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 15.0,
+          "max_source_draw_W": 15.0
+        },
+        "thermal": {
+          "max_abs_x_m": 26.72824614163412,
+          "max_abs_temperature_error_K": 1.0988607805517177,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 15.0,
+          "max_source_draw_W": 15.0
+        },
+        "electrical": {
+          "max_abs_x_m": 26.728263447184855,
+          "max_abs_temperature_error_K": 0.45302553173462456,
+          "min_capacitor_voltage_V": 3.942280918890328,
+          "max_source_demand_W": 15.0,
+          "max_source_draw_W": 15.0
+        },
+        "joint": {
+          "max_abs_x_m": 50.26715850209208,
+          "max_abs_temperature_error_K": 0.7084272879167202,
+          "min_capacitor_voltage_V": 2.5902631405744705,
+          "max_source_demand_W": 15.0,
+          "max_source_draw_W": 15.0
+        },
+        "total_draw_J": 2100.000000000543,
+        "total_regen_J": 0.0
+      }
+    },
+    "balanced": {
+      "observations": 2801,
+      "qualification": {
+        "max_power_residual_W": 1.7763568394002505e-14,
+        "max_draw_W": 53.12289845532162,
+        "max_motor_current_A": 3.8456409126782303,
+        "max_energy_residual_J": 1.3955599342807545e-08
+      },
+      "fine_qualification": {
+        "max_power_residual_W": 1.5987211554602254e-14,
+        "max_draw_W": 53.12289845981303,
+        "max_motor_current_A": 3.8456409129350937,
+        "max_energy_residual_J": 1.3915553154220106e-09
+      },
+      "convergence_max_abs": {
+        "x_m": 8.934344236655178e-11,
+        "velocity_m_s": 9.85288961530273e-10,
+        "current_motor_A": 8.636763748626208e-08,
+        "temperature_K": 2.6989255275111645e-10,
+        "capacitor_voltage_V": 1.0561329588654189e-11
+      },
+      "summary": {
+        "mechanical": {
+          "max_abs_x_m": 0.6701934395162473,
+          "max_abs_temperature_error_K": 1.4390930979246832,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 46.755798368733004,
+          "max_source_draw_W": 46.755798368733004
+        },
+        "thermal": {
+          "max_abs_x_m": 1.7154803190393523e-05,
+          "max_abs_temperature_error_K": 0.7562172219742251,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 22.188508409753354,
+          "max_source_draw_W": 22.188508409753354
+        },
+        "electrical": {
+          "max_abs_x_m": 8.323488525327629e-17,
+          "max_abs_temperature_error_K": 0.3726048205192569,
+          "min_capacitor_voltage_V": 5.251747550432427,
+          "max_source_demand_W": 25.15410937194546,
+          "max_source_draw_W": 25.15410937194546
+        },
+        "joint": {
+          "max_abs_x_m": 0.6701919837548477,
+          "max_abs_temperature_error_K": 0.45017482811260834,
+          "min_capacitor_voltage_V": 5.248138205402281,
+          "max_source_demand_W": 53.12111423363028,
+          "max_source_draw_W": 53.12111423363028
+        },
+        "total_draw_J": 2939.2078884020693,
+        "total_regen_J": 0.049556183760629625
+      }
+    },
+    "mechanical_first": {
+      "observations": 2801,
+      "qualification": {
+        "max_power_residual_W": 1.7763568394002505e-14,
+        "max_draw_W": 53.12289845532162,
+        "max_motor_current_A": 3.8456409126782303,
+        "max_energy_residual_J": 1.3955599342807545e-08
+      },
+      "fine_qualification": {
+        "max_power_residual_W": 1.5987211554602254e-14,
+        "max_draw_W": 53.12289845981303,
+        "max_motor_current_A": 3.8456409129350937,
+        "max_energy_residual_J": 1.3915553154220106e-09
+      },
+      "convergence_max_abs": {
+        "x_m": 8.934344236655178e-11,
+        "velocity_m_s": 9.85288961530273e-10,
+        "current_motor_A": 8.636763748626208e-08,
+        "temperature_K": 2.6989255275111645e-10,
+        "capacitor_voltage_V": 1.0561329588654189e-11
+      },
+      "summary": {
+        "mechanical": {
+          "max_abs_x_m": 0.6701934395162473,
+          "max_abs_temperature_error_K": 1.4390930979246832,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 46.755798368733004,
+          "max_source_draw_W": 46.755798368733004
+        },
+        "thermal": {
+          "max_abs_x_m": 1.7154803190393523e-05,
+          "max_abs_temperature_error_K": 0.7562172219742251,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 22.188508409753354,
+          "max_source_draw_W": 22.188508409753354
+        },
+        "electrical": {
+          "max_abs_x_m": 8.323488525327629e-17,
+          "max_abs_temperature_error_K": 0.3726048205192569,
+          "min_capacitor_voltage_V": 5.251747550432427,
+          "max_source_demand_W": 25.15410937194546,
+          "max_source_draw_W": 25.15410937194546
+        },
+        "joint": {
+          "max_abs_x_m": 0.6701919837548477,
+          "max_abs_temperature_error_K": 0.45017482811260834,
+          "min_capacitor_voltage_V": 5.248138205402281,
+          "max_source_demand_W": 53.12111423363028,
+          "max_source_draw_W": 53.12111423363028
+        },
+        "total_draw_J": 2939.2078884020693,
+        "total_regen_J": 0.049556183760629625
+      }
+    },
+    "thermal_first": {
+      "observations": 2801,
+      "qualification": {
+        "max_power_residual_W": 1.7763568394002505e-14,
+        "max_draw_W": 53.12289845532162,
+        "max_motor_current_A": 3.8456409126782303,
+        "max_energy_residual_J": 1.3955599342807545e-08
+      },
+      "fine_qualification": {
+        "max_power_residual_W": 1.5987211554602254e-14,
+        "max_draw_W": 53.12289845981303,
+        "max_motor_current_A": 3.8456409129350937,
+        "max_energy_residual_J": 1.3915553154220106e-09
+      },
+      "convergence_max_abs": {
+        "x_m": 8.934344236655178e-11,
+        "velocity_m_s": 9.85288961530273e-10,
+        "current_motor_A": 8.636763748626208e-08,
+        "temperature_K": 2.6989255275111645e-10,
+        "capacitor_voltage_V": 1.0561329588654189e-11
+      },
+      "summary": {
+        "mechanical": {
+          "max_abs_x_m": 0.6701934395162473,
+          "max_abs_temperature_error_K": 1.4390930979246832,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 46.755798368733004,
+          "max_source_draw_W": 46.755798368733004
+        },
+        "thermal": {
+          "max_abs_x_m": 1.7154803190393523e-05,
+          "max_abs_temperature_error_K": 0.7562172219742251,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 22.188508409753354,
+          "max_source_draw_W": 22.188508409753354
+        },
+        "electrical": {
+          "max_abs_x_m": 8.323488525327629e-17,
+          "max_abs_temperature_error_K": 0.3726048205192569,
+          "min_capacitor_voltage_V": 5.251747550432427,
+          "max_source_demand_W": 25.15410937194546,
+          "max_source_draw_W": 25.15410937194546
+        },
+        "joint": {
+          "max_abs_x_m": 0.6701919837548477,
+          "max_abs_temperature_error_K": 0.45017482811260834,
+          "min_capacitor_voltage_V": 5.248138205402281,
+          "max_source_demand_W": 53.12111423363028,
+          "max_source_draw_W": 53.12111423363028
+        },
+        "total_draw_J": 2939.2078884020693,
+        "total_regen_J": 0.049556183760629625
+      }
+    },
+    "electrical_first": {
+      "observations": 2801,
+      "qualification": {
+        "max_power_residual_W": 1.7763568394002505e-14,
+        "max_draw_W": 53.12289845532162,
+        "max_motor_current_A": 3.8456409126782303,
+        "max_energy_residual_J": 1.3955599342807545e-08
+      },
+      "fine_qualification": {
+        "max_power_residual_W": 1.5987211554602254e-14,
+        "max_draw_W": 53.12289845981303,
+        "max_motor_current_A": 3.8456409129350937,
+        "max_energy_residual_J": 1.3915553154220106e-09
+      },
+      "convergence_max_abs": {
+        "x_m": 8.934344236655178e-11,
+        "velocity_m_s": 9.85288961530273e-10,
+        "current_motor_A": 8.636763748626208e-08,
+        "temperature_K": 2.6989255275111645e-10,
+        "capacitor_voltage_V": 1.0561329588654189e-11
+      },
+      "summary": {
+        "mechanical": {
+          "max_abs_x_m": 0.6701934395162473,
+          "max_abs_temperature_error_K": 1.4390930979246832,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 46.755798368733004,
+          "max_source_draw_W": 46.755798368733004
+        },
+        "thermal": {
+          "max_abs_x_m": 1.7154803190393523e-05,
+          "max_abs_temperature_error_K": 0.7562172219742251,
+          "min_capacitor_voltage_V": 6.0,
+          "max_source_demand_W": 22.188508409753354,
+          "max_source_draw_W": 22.188508409753354
+        },
+        "electrical": {
+          "max_abs_x_m": 8.323488525327629e-17,
+          "max_abs_temperature_error_K": 0.3726048205192569,
+          "min_capacitor_voltage_V": 5.251747550432427,
+          "max_source_demand_W": 25.15410937194546,
+          "max_source_draw_W": 25.15410937194546
+        },
+        "joint": {
+          "max_abs_x_m": 0.6701919837548477,
+          "max_abs_temperature_error_K": 0.45017482811260834,
+          "min_capacitor_voltage_V": 5.248138205402281,
+          "max_source_demand_W": 53.12111423363028,
+          "max_source_draw_W": 53.12111423363028
+        },
+        "total_draw_J": 2939.2078884020693,
+        "total_regen_J": 0.049556183760629625
+      }
+    }
+  },
+  "duration_s": 140.0,
+  "observation_s": 0.05,
+  "dt_s": 0.01,
+  "scenario": "all",
+  "episodes_s": {
+    "mechanical": [
+      20,
+      35
+    ],
+    "thermal": [
+      45,
+      60
+    ],
+    "electrical": [
+      70,
+      85
+    ],
+    "joint": [
+      95,
+      110
+    ]
+  },
+  "numpy": "2.3.5",
+  "tests": "PASS : stationnarit\u00e9 et identit\u00e9 avant perturbation ; finitude ; bilan ; budget ; convergence dt/2 ; domaines des courants et tension."
+}
