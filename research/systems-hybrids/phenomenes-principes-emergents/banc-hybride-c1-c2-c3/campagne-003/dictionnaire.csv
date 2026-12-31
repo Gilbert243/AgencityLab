@@ -1,0 +1,102 @@
+colonne,unite,domaine,description
+t_s,s,temps,Temps simulé depuis initialisation
+program,texte,programme,Identifiant du programme interne
+phase,texte,programme,Phase du protocole commun
+command_iteration,1,programme,Index de mise à jour du calculateur (ne compte pas les instructions CPU)
+allocation_rule,texte,programme,Règle de partage de la puissance
+q_x_m,m,mecanique,Coordonnée x du vecteur position unique
+q_y_m,m,mecanique,"Coordonnée y du vecteur position (rail, 0)"
+q_z_m,m,mecanique,"Coordonnée z du vecteur position (rail, 0)"
+dq_x_m_s,m/s,mecanique,Coordonnée x de la vitesse
+dq_y_m_s,m/s,mecanique,Coordonnée y de la vitesse (0)
+dq_z_m_s,m/s,mecanique,Coordonnée z de la vitesse (0)
+acceleration_m_s2,m/s²,mecanique,acceleration m s2
+mass_kg,kg,mecanique,mass kg
+effective_mass_kg,kg,mecanique,effective mass kg
+p_kg_m_s,kg·m/s,mecanique,Quantité de mouvement linéaire du chariot m v
+p_effective_kg_m_s,kg·m/s,mecanique,Quantité de mouvement généralisée incluant inertie réfléchie des roues
+wheel_angle_rad,rad,mecanique,wheel angle rad
+wheel_omega_rad_s,rad/s,mecanique,wheel omega rad s
+kinetic_chassis_J,J,mecanique,kinetic chassis J
+kinetic_wheels_J,J,mecanique,kinetic wheels J
+kinetic_total_J,J,mecanique,kinetic total J
+force_motor_N,N,mecanique,force motor N
+force_external_N,N,mecanique,force external N
+force_drag_N,N,mecanique,force drag N
+force_net_N,N,mecanique,force net N
+power_mechanical_W,W,mecanique,power mechanical W
+power_external_mechanical_W,W,mecanique,power external mechanical W
+power_drag_W,W,mecanique,power drag W
+thermal_T_K,K,thermodynamique,thermal T K
+thermal_U_relative_J,J,thermodynamique,"U(T)-U(293,15 K) du corps équivalent"
+thermal_volume_m3,m³,thermodynamique,Volume fixe du corps équivalent seulement
+thermal_amount_mol,mol,thermodynamique,Quantité de matière fixe du corps équivalent seulement
+thermal_equivalent_mass_kg,kg,thermodynamique,thermal equivalent mass kg
+thermal_entropy_relative_J_K,J/K,thermodynamique,"Entropie du corps relative à 293,15 K"
+thermal_dU_dt_W,W,thermodynamique,thermal dU dt W
+thermal_dT_dt_K_s,K/s,thermodynamique,thermal dT dt K s
+thermal_heat_external_W,W,thermodynamique,thermal heat external W
+thermal_heat_out_W,W,thermodynamique,thermal heat out W
+thermal_entropy_generation_joule_heater_W_K,W/K,thermodynamique,Production entropique partielle due aux sources irréversibles internes
+thermal_entropy_generation_conduction_W_K,W/K,thermodynamique,Production entropique partielle due à échange avec ambiance
+motor_I_A,A,electromagnetique,motor I A
+motor_V_V,V,electromagnetique,motor V V
+motor_R_ohm,Ω,electromagnetique,motor R ohm
+motor_emf_V,V,electromagnetique,motor emf V
+motor_flux_linkage_Wb_turn,Wb·tour,electromagnetique,Flux lié L i par moteur
+motor_magnetic_energy_J,J,electromagnetique,Énergie magnétique totale des deux bobinages
+motor_dI_dt_A_s,A/s,electromagnetique,motor dI dt A s
+motor_probe_E_radial_V_m,V/m,electromagnetique,Champ radial signé dans sonde coaxiale du moteur
+motor_probe_B_azimuthal_T,T,electromagnetique,Induction azimutale signée dans sonde coaxiale du moteur
+cap_V_V,V,electromagnetique,cap V V
+cap_Q_C,C,electromagnetique,Charge du condensateur C_e V_c
+cap_energy_J,J,electromagnetique,cap energy J
+cap_current_charge_A,A,electromagnetique,cap current charge A
+cap_current_load_A,A,electromagnetique,cap current load A
+cap_dQ_dt_A,A,electromagnetique,cap dQ dt A
+cap_dV_dt_V_s,V/s,electromagnetique,cap dV dt V s
+load_probe_E_radial_V_m,V/m,electromagnetique,Champ radial signé dans sonde coaxiale de la charge
+load_probe_B_azimuthal_T,T,electromagnetique,Induction azimutale signée dans sonde coaxiale de la charge
+load_conductance_S,S,electromagnetique,load conductance S
+power_motor_electric_W,W,bilan_puissance,power motor electric W
+power_motor_joule_W,W,bilan_puissance,power motor joule W
+power_cap_source_W,W,bilan_puissance,power cap source W
+power_cap_joule_W,W,bilan_puissance,power cap joule W
+power_load_W,W,bilan_puissance,power load W
+power_heater_W,W,bilan_puissance,power heater W
+power_source_draw_W,W,bilan_puissance,Puissance positive totale fournie par la source
+power_source_regen_W,W,bilan_puissance,"Puissance retournée à la source extérieure, positive"
+power_source_demand_W,W,bilan_puissance,Somme des demandes de puissance positive avant allocation
+power_source_limit_W,W,bilan_puissance,power source limit W
+power_saturated,1,bilan_puissance,1 si demande positive supérieure au plafond (avec tolérance numérique)
+cmd_x_target_m,m,programme,Consigne externe commune de position
+cmd_T_target_K,K,programme,Consigne externe commune de température
+cmd_V_target_V,V,programme,Consigne externe commune de tension
+cmd_force_request_N,N,programme,cmd force request N
+cmd_motor_current_target_A,A,programme,cmd motor current target A
+cmd_motor_voltage_request_V,V,programme,"Tension demandée par le calculateur, avant partage de puissance"
+cmd_heater_request_W,W,programme,Puissance chauffage demandée avant partage
+cmd_cap_current_request_A,A,programme,Demande du calculateur avant limitation de tension et allocation
+cmd_thermal_gain_W_K,W/K,programme,Gain proportionnel de la régulation thermique
+cmd_motor_voltage_applied_V,V,programme,Tension moteur effectivement appliquée
+cmd_heater_applied_W,W,programme,Puissance chauffage effectivement appliquée
+cmd_cap_current_applied_A,A,programme,Courant de recharge effectivement appliqué
+cmd_motor_power_request_W,W,programme,cmd motor power request W
+cmd_cap_power_request_W,W,programme,cmd cap power request W
+cum_source_draw_J,J,bilan_cumule,cum source draw J
+cum_source_regen_J,J,bilan_cumule,cum source regen J
+cum_external_work_J,J,bilan_cumule,cum external work J
+cum_external_heat_J,J,bilan_cumule,cum external heat J
+cum_heat_out_J,J,bilan_cumule,cum heat out J
+cum_drag_J,J,bilan_cumule,cum drag J
+cum_load_J,J,bilan_cumule,cum load J
+cum_motor_joule_J,J,bilan_cumule,cum motor joule J
+cum_cap_joule_J,J,bilan_cumule,cum cap joule J
+cum_heater_J,J,bilan_cumule,cum heater J
+cum_motor_work_J,J,bilan_cumule,cum motor work J
+cum_motor_electric_J,J,bilan_cumule,cum motor electric J
+cum_cap_source_J,J,bilan_cumule,cum cap source J
+cum_entropy_joule_heater_J_K,J/K,bilan_cumule,Intégrale de production entropique partielle interne
+cum_entropy_conduction_J_K,J/K,bilan_cumule,Intégrale de production entropique partielle de conduction
+power_balance_residual_W,W,bilan_puissance,Résidu instantané du bilan physique total
+energy_balance_residual_J,J,bilan,Résidu cumulé de conservation de l’énergie

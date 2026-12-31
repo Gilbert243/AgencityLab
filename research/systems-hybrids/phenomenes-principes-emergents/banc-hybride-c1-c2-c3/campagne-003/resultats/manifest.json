@@ -1,0 +1,667 @@
+{
+  "parameters": {
+    "m": 12.0,
+    "wheel_I": 0.006,
+    "radius": 0.1,
+    "motor_R": 1.2,
+    "motor_L": 0.05,
+    "motor_k": 0.18,
+    "alpha_R": 0.0039,
+    "bus_V": 12.0,
+    "source_W": 40.0,
+    "drag": 1.1,
+    "thermal_C": 180.0,
+    "thermal_G": 1.5,
+    "ambient_K": 293.15,
+    "target_K": 303.15,
+    "cap_F": 10.0,
+    "cap_R": 0.5,
+    "cap_target_V": 6.0,
+    "cap_max_A": 3.0,
+    "motor_target_max_A": 6.0,
+    "heater_max_W": 45.0,
+    "kp_N_m": 18.0,
+    "kd_N_s_m": 25.0,
+    "kt_W_K": 10.0,
+    "kv_A_V": 2.0
+  },
+  "thermal_body": {
+    "cp_J_kg_K": 900.0,
+    "density_kg_m3": 2700.0,
+    "molar_mass_kg_mol": 0.0269815385
+  },
+  "probe_geometry_m": {
+    "a": 0.001,
+    "b": 0.004,
+    "r": 0.002
+  },
+  "duration_s": 420.0,
+  "dt_s": 0.02,
+  "fine_dt_s": 0.01,
+  "obs_s": 0.1,
+  "control_period_s": 0.1,
+  "phases": [
+    [
+      0,
+      30,
+      "repos"
+    ],
+    [
+      30,
+      90,
+      "mouvement"
+    ],
+    [
+      90,
+      150,
+      "thermique"
+    ],
+    [
+      150,
+      210,
+      "electrique"
+    ],
+    [
+      210,
+      270,
+      "perturbations_separees"
+    ],
+    [
+      270,
+      330,
+      "couplage"
+    ],
+    [
+      330,
+      420,
+      "recuperation"
+    ]
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "programs": {
+    "open": {
+      "summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.0880185641326534e-14,
+        "max_energy_balance_J": 1.1692179668898461e-08,
+        "max_draw_W": 15.0,
+        "max_current_A": 2.7526135393422773,
+        "end_draw_J": 6300.000000002359,
+        "end_regen_J": 0.0,
+        "joint_max_position_error_m": 72.27272894831803,
+        "joint_max_temperature_error_K": 2.258148009223021,
+        "joint_max_voltage_error_V": 5.64439802592983,
+        "joint_saturated_samples": 0,
+        "ranges": {
+          "q_x_m": [
+            -72.27303934937633,
+            0.0
+          ],
+          "dq_x_m_s": [
+            -1.9004813054194585,
+            0.7438486276939181
+          ],
+          "thermal_T_K": [
+            301.89185199077696,
+            303.63457058496726
+          ],
+          "cap_V_V": [
+            0.6864372039132294,
+            6.0
+          ],
+          "motor_I_A": [
+            -1.0748548995528273,
+            2.7526135393422773
+          ],
+          "motor_probe_E_radial_V_m": [
+            0.0,
+            0.0
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00010748548995528273,
+            0.00027526135393422774
+          ]
+        }
+      },
+      "fine_summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.4377388168895777e-14,
+        "max_energy_balance_J": 5.2890527513227426e-09,
+        "max_draw_W": 15.0,
+        "max_current_A": 2.7526135393423026,
+        "end_draw_J": 6299.9999999964075,
+        "end_regen_J": 0.0,
+        "joint_max_position_error_m": 72.27272894831496,
+        "joint_max_temperature_error_K": 2.2581480092459287,
+        "joint_max_voltage_error_V": 5.644398025929828,
+        "joint_saturated_samples": 0,
+        "ranges": {
+          "q_x_m": [
+            -72.27303934937282,
+            0.0
+          ],
+          "dq_x_m_s": [
+            -1.9004813054193697,
+            0.7438486275513521
+          ],
+          "thermal_T_K": [
+            301.89185199075405,
+            303.6345705849605
+          ],
+          "cap_V_V": [
+            0.6864372039132314,
+            6.0
+          ],
+          "motor_I_A": [
+            -1.074854885878788,
+            2.7526135393423026
+          ],
+          "motor_probe_E_radial_V_m": [
+            0.0,
+            0.0
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.0001074854885878788,
+            0.00027526135393423024
+          ]
+        }
+      },
+      "convergence_max_abs": {
+        "q_x_m": 8.178524524282693e-11,
+        "dq_x_m_s": 3.9242587825116804e-10,
+        "motor_I_A": 3.6781990786494134e-08,
+        "thermal_T_K": 9.14610609470401e-11,
+        "cap_V_V": 3.2178704145735537e-12
+      },
+      "csv_sha256": "125587bcd5e2d78f9d96b1949a67d26a77c060057e782db66314a2822a7e1e5d",
+      "csv_gzip_bytes": 944690
+    },
+    "balanced": {
+      "summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.4210854715202004e-14,
+        "max_energy_balance_J": 0.0012616390236530606,
+        "max_draw_W": 40.000000000000014,
+        "max_current_A": 3.4292883907967497,
+        "end_draw_J": 7935.157155266452,
+        "end_regen_J": 1.36543419178277,
+        "joint_max_position_error_m": 10.968494701165909,
+        "joint_max_temperature_error_K": 0.8386071660373204,
+        "joint_max_voltage_error_V": 1.3882358452037895,
+        "joint_saturated_samples": 390,
+        "ranges": {
+          "q_x_m": [
+            -11.023438953966375,
+            1.202756815431167
+          ],
+          "dq_x_m_s": [
+            -0.41535397609831526,
+            2.2397724585082237
+          ],
+          "thermal_T_K": [
+            302.6308087806933,
+            304.58373012037964
+          ],
+          "cap_V_V": [
+            5.011764154796211,
+            6.599148832586249
+          ],
+          "motor_I_A": [
+            -3.4292883907967497,
+            3.2628976696181353
+          ],
+          "motor_probe_E_radial_V_m": [
+            -721.6388659351061,
+            2118.876404810589
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00034292883907967493,
+            0.0003262897669618135
+          ]
+        }
+      },
+      "fine_summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.4210854715202004e-14,
+        "max_energy_balance_J": 6.11302910442646e-05,
+        "max_draw_W": 40.000000000000014,
+        "max_current_A": 3.4293869543286593,
+        "end_draw_J": 7935.157080903464,
+        "end_regen_J": 1.3640212893368362,
+        "joint_max_position_error_m": 10.968492546316883,
+        "joint_max_temperature_error_K": 0.8386069457382632,
+        "joint_max_voltage_error_V": 1.3882358281229363,
+        "joint_saturated_samples": 390,
+        "ranges": {
+          "q_x_m": [
+            -11.02343679491638,
+            1.202756826199317
+          ],
+          "dq_x_m_s": [
+            -0.4153539427958948,
+            2.2397709406707142
+          ],
+          "thermal_T_K": [
+            302.63080874587683,
+            304.58373011930956
+          ],
+          "cap_V_V": [
+            5.011764171877064,
+            6.599148832586254
+          ],
+          "motor_I_A": [
+            -3.4293869543286593,
+            3.262904841906885
+          ],
+          "motor_probe_E_radial_V_m": [
+            -721.6503771584739,
+            2118.8745550993513
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.0003429386954328659,
+            0.0003262904841906885
+          ]
+        }
+      },
+      "convergence_max_abs": {
+        "q_x_m": 1.4852567248979653e-05,
+        "dq_x_m_s": 3.2126579457170124e-05,
+        "motor_I_A": 0.0003753283202168056,
+        "thermal_T_K": 3.64980877520793e-06,
+        "cap_V_V": 2.8394322031388697e-06
+      },
+      "csv_sha256": "07528c61aeb62429e4ea69930537b42e5feb4dde5a4d80ff50492bad3ed55ed9",
+      "csv_gzip_bytes": 2124246
+    },
+    "mechanical_first": {
+      "summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.1102230246251565e-14,
+        "max_energy_balance_J": 0.00022260127894924153,
+        "max_draw_W": 40.00000000000001,
+        "max_current_A": 3.754343785633945,
+        "end_draw_J": 7979.352584495611,
+        "end_regen_J": 0.2377779393538713,
+        "joint_max_position_error_m": 0.6690519621908202,
+        "joint_max_temperature_error_K": 0.9481337185563348,
+        "joint_max_voltage_error_V": 2.0577269541563235,
+        "joint_saturated_samples": 378,
+        "ranges": {
+          "q_x_m": [
+            -0.8018374473842896,
+            1.202756815431167
+          ],
+          "dq_x_m_s": [
+            -0.3302675942343078,
+            0.3302676323758837
+          ],
+          "thermal_T_K": [
+            302.6308087806933,
+            304.58373012037964
+          ],
+          "cap_V_V": [
+            4.342273045843677,
+            6.599148832586249
+          ],
+          "motor_I_A": [
+            -1.5639665587644145,
+            3.754343785633945
+          ],
+          "motor_probe_E_radial_V_m": [
+            -662.9902182631027,
+            1592.2814476139429
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00015639665587644143,
+            0.00037543437856339446
+          ]
+        }
+      },
+      "fine_summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.2323475573339238e-14,
+        "max_energy_balance_J": 1.1802413638406506e-05,
+        "max_draw_W": 40.00000000000001,
+        "max_current_A": 3.7543469218727274,
+        "end_draw_J": 7979.352799300714,
+        "end_regen_J": 0.23777573097236318,
+        "joint_max_position_error_m": 0.669051968808181,
+        "joint_max_temperature_error_K": 0.9481340069272051,
+        "joint_max_voltage_error_V": 2.0577268115493705,
+        "joint_saturated_samples": 378,
+        "ranges": {
+          "q_x_m": [
+            -0.8018374545510055,
+            1.202756826199317
+          ],
+          "dq_x_m_s": [
+            -0.3302676113636219,
+            0.3302676495048912
+          ],
+          "thermal_T_K": [
+            302.63080874587683,
+            304.58373011930956
+          ],
+          "cap_V_V": [
+            4.34227318845063,
+            6.599148832586254
+          ],
+          "motor_I_A": [
+            -1.5639678678287647,
+            3.7543469218727274
+          ],
+          "motor_probe_E_radial_V_m": [
+            -662.9901014933779,
+            1592.281169826344
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00015639678678287648,
+            0.00037543469218727273
+          ]
+        }
+      },
+      "convergence_max_abs": {
+        "q_x_m": 3.3397928339562455e-07,
+        "dq_x_m_s": 2.3899459739018525e-07,
+        "motor_I_A": 3.904180213676334e-05,
+        "thermal_T_K": 3.0385388072318165e-07,
+        "cap_V_V": 4.252574798968567e-07
+      },
+      "csv_sha256": "4b235f29d3a4e2f5bde3a3767196525e8a5e14f7eac1914cdc237a914f696e8f",
+      "csv_gzip_bytes": 2120786
+    },
+    "thermal_first": {
+      "summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.5987211554602254e-14,
+        "max_energy_balance_J": 0.001953374593455237,
+        "max_draw_W": 40.00000000000001,
+        "max_current_A": 4.443403922388564,
+        "end_draw_J": 7871.018917387627,
+        "end_regen_J": 1.919688325483499,
+        "joint_max_position_error_m": 23.46995641914709,
+        "joint_max_temperature_error_K": 1.2536440571913658,
+        "joint_max_voltage_error_V": 1.5613960282877173,
+        "joint_saturated_samples": 430,
+        "ranges": {
+          "q_x_m": [
+            -23.591031445123267,
+            1.202756815431167
+          ],
+          "dq_x_m_s": [
+            -0.9530272954118281,
+            2.8035278560258607
+          ],
+          "thermal_T_K": [
+            302.6308087806933,
+            304.67318405454796
+          ],
+          "cap_V_V": [
+            4.838603971712283,
+            6.599148832586249
+          ],
+          "motor_I_A": [
+            -4.443403922388564,
+            3.1707635639941207
+          ],
+          "motor_probe_E_radial_V_m": [
+            -1001.8196207171734,
+            2396.844190626664
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00044434039223885635,
+            0.00031707635639941206
+          ]
+        }
+      },
+      "fine_summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.4210854715202004e-14,
+        "max_energy_balance_J": 7.162791251857925e-05,
+        "max_draw_W": 40.00000000000001,
+        "max_current_A": 4.443454299938719,
+        "end_draw_J": 7871.021680611791,
+        "end_regen_J": 1.9208094189284128,
+        "joint_max_position_error_m": 23.46995149725437,
+        "joint_max_temperature_error_K": 1.2536374258694423,
+        "joint_max_voltage_error_V": 1.5613959076537975,
+        "joint_saturated_samples": 430,
+        "ranges": {
+          "q_x_m": [
+            -23.591026537673542,
+            1.202756826199317
+          ],
+          "dq_x_m_s": [
+            -0.9530271713783671,
+            2.8035167030114074
+          ],
+          "thermal_T_K": [
+            302.63080874587683,
+            304.673174836494
+          ],
+          "cap_V_V": [
+            4.838604092346203,
+            6.599148832586254
+          ],
+          "motor_I_A": [
+            -4.443454299938719,
+            3.170764098824188
+          ],
+          "motor_probe_E_radial_V_m": [
+            -1001.8117828792513,
+            2396.821121427055
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00044434542999387196,
+            0.00031707640988241876
+          ]
+        }
+      },
+      "convergence_max_abs": {
+        "q_x_m": 5.666397360215569e-06,
+        "dq_x_m_s": 1.1153014453313403e-05,
+        "motor_I_A": 0.00020296293143706734,
+        "thermal_T_K": 9.301864963617845e-06,
+        "cap_V_V": 1.0176383389293164e-06
+      },
+      "csv_sha256": "a635e40dc0fc0e75db6d424b0d7811d5e2c18af60834bcae8f6177e5449d63d6",
+      "csv_gzip_bytes": 2124733
+    },
+    "electrical_first": {
+      "summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.7763568394002505e-14,
+        "max_energy_balance_J": 0.0017795321611799864,
+        "max_draw_W": 40.000000000000014,
+        "max_current_A": 3.8231152623315214,
+        "end_draw_J": 7945.874694742336,
+        "end_regen_J": 1.576463203225269,
+        "joint_max_position_error_m": 15.168460959538901,
+        "joint_max_temperature_error_K": 0.8864931857003739,
+        "joint_max_voltage_error_V": 0.8347624148691759,
+        "joint_saturated_samples": 401,
+        "ranges": {
+          "q_x_m": [
+            -15.25651891144589,
+            1.202756815431167
+          ],
+          "dq_x_m_s": [
+            -0.5611153198951152,
+            2.4770011066450817
+          ],
+          "thermal_T_K": [
+            302.6308087806933,
+            304.58373012037964
+          ],
+          "cap_V_V": [
+            5.423058138251084,
+            6.599148832586249
+          ],
+          "motor_I_A": [
+            -3.8231152623315214,
+            3.1735788119427526
+          ],
+          "motor_probe_E_radial_V_m": [
+            -827.7440152282096,
+            2191.86916423249
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00038231152623315214,
+            0.0003173578811942753
+          ]
+        }
+      },
+      "fine_summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.2434497875801753e-14,
+        "max_energy_balance_J": 7.548054668404802e-05,
+        "max_draw_W": 40.00000000000001,
+        "max_current_A": 3.8232231315967584,
+        "end_draw_J": 7945.876415759548,
+        "end_regen_J": 1.5761530987667989,
+        "joint_max_position_error_m": 15.16845852334446,
+        "joint_max_temperature_error_K": 0.8864930783070122,
+        "joint_max_voltage_error_V": 0.8347624148691795,
+        "joint_saturated_samples": 401,
+        "ranges": {
+          "q_x_m": [
+            -15.256516469348616,
+            1.202756826199317
+          ],
+          "dq_x_m_s": [
+            -0.5611152761162264,
+            2.4769945837410328
+          ],
+          "thermal_T_K": [
+            302.63080874587683,
+            304.58373011930956
+          ],
+          "cap_V_V": [
+            5.423058138252223,
+            6.599148832586254
+          ],
+          "motor_I_A": [
+            -3.8232231315967584,
+            3.1735788750742877
+          ],
+          "motor_probe_E_radial_V_m": [
+            -827.7545327082247,
+            2191.8658929505173
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00038232231315967586,
+            0.00031735788750742876
+          ]
+        }
+      },
+      "convergence_max_abs": {
+        "q_x_m": 1.543401361447927e-05,
+        "dq_x_m_s": 3.425223951669665e-05,
+        "motor_I_A": 0.0004413897949477885,
+        "thermal_T_K": 9.515787724012625e-06,
+        "cap_V_V": 4.949818332988798e-12
+      },
+      "csv_sha256": "7a04aa4dcd73d542ce93d2c3c5b10e0d48d1174287b2bc1b1a8fe1082a4b981b",
+      "csv_gzip_bytes": 2120046
+    },
+    "balanced_gain": {
+      "summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.3322676295501878e-14,
+        "max_energy_balance_J": 0.0014366183503398133,
+        "max_draw_W": 40.000000000000014,
+        "max_current_A": 3.4405352775796887,
+        "end_draw_J": 7934.040307888315,
+        "end_regen_J": 1.3728342212483509,
+        "joint_max_position_error_m": 11.175205471332887,
+        "joint_max_temperature_error_K": 0.8132397983301871,
+        "joint_max_voltage_error_V": 1.3898026252619209,
+        "joint_saturated_samples": 392,
+        "ranges": {
+          "q_x_m": [
+            -11.230945777672751,
+            1.20275681483533
+          ],
+          "dq_x_m_s": [
+            -0.4213614982789021,
+            2.2532145486641304
+          ],
+          "thermal_T_K": [
+            302.634477925393,
+            304.59913941788903
+          ],
+          "cap_V_V": [
+            5.0101973747380795,
+            6.599148832586249
+          ],
+          "motor_I_A": [
+            -3.4405352775796887,
+            3.252976408345478
+          ],
+          "motor_probe_E_radial_V_m": [
+            -724.7625903066204,
+            2121.605695970901
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00034405352775796887,
+            0.00032529764083454786
+          ]
+        }
+      },
+      "fine_summary": {
+        "rows": 4201,
+        "max_power_balance_W": 1.509903313490213e-14,
+        "max_energy_balance_J": 8.7110960521386e-05,
+        "max_draw_W": 40.000000000000014,
+        "max_current_A": 3.4403366582388393,
+        "end_draw_J": 7934.042043080605,
+        "end_regen_J": 1.3738174540207577,
+        "joint_max_position_error_m": 11.175206972793838,
+        "joint_max_temperature_error_K": 0.8132400733654208,
+        "joint_max_voltage_error_V": 1.389802637028426,
+        "joint_saturated_samples": 392,
+        "ranges": {
+          "q_x_m": [
+            -11.23094728784743,
+            1.202756825603457
+          ],
+          "dq_x_m_s": [
+            -0.4213615506490605,
+            2.25321318436547
+          ],
+          "thermal_T_K": [
+            302.63447789462646,
+            304.59913941714194
+          ],
+          "cap_V_V": [
+            5.010197362971574,
+            6.599148832586254
+          ],
+          "motor_I_A": [
+            -3.4403366582388393,
+            3.2529802933957295
+          ],
+          "motor_probe_E_radial_V_m": [
+            -724.717408016033,
+            2121.6037659963795
+          ],
+          "motor_probe_B_azimuthal_T": [
+            -0.00034403366582388387,
+            0.00032529802933957294
+          ]
+        }
+      },
+      "convergence_max_abs": {
+        "q_x_m": 5.7086165962561e-05,
+        "dq_x_m_s": 0.00011337155912016783,
+        "motor_I_A": 0.013572958890209028,
+        "thermal_T_K": 1.832819418723375e-05,
+        "cap_V_V": 2.2227810789310354e-05
+      },
+      "csv_sha256": "2411ce4927cba35658c6ec0f6c470333b184024e857924c1d51c996adb2f6e64",
+      "csv_gzip_bytes": 2124237
+    }
+  },
+  "qualification": "PASS : \u00e9tats stationnaires initiaux identiques, limites, bilan \u00e9nerg\u00e9tique et convergence au demi-pas ; variante de gain distingu\u00e9e."
+}
