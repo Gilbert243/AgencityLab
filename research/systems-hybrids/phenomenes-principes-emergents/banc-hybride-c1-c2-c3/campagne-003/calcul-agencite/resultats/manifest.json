@@ -1,0 +1,51 @@
+{
+  "parameters": {
+    "m": [
+      12,
+      0.5,
+      1,
+      1
+    ],
+    "th": [
+      180,
+      1,
+      120,
+      180
+    ],
+    "Q": [
+      10,
+      0.5,
+      5,
+      10
+    ],
+    "i": [
+      0.1,
+      0.5,
+      0.04166666666666667,
+      1
+    ]
+  },
+  "source_manifest_sha256": "d9870a7e3f4d12e52862534f906d5d7f88a424a9a9ad6eeac1a862aaf342a614",
+  "w_seconds": 2.5,
+  "dt_observation": 0.1,
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "tests": [
+    "stationary zero all six",
+    "scalar/vector immersion",
+    "constant V,n",
+    "input hashes"
+  ],
+  "output_sha256": {
+    "candidats.csv": "d6a4ddb4bcf2dc96196c4d0d5a819bc66769b121e4124112af19df767d88ade2",
+    "sensibilite.csv": "73cdef80150e3b7eb2cad9194562c3debc6df205d91432288a770236a4d4e7f7",
+    "synthese.csv": "86a056c32c4f7cfe5dd3cb5060261befb89bfb221e39b74ce6686611add0e9dc",
+    "balanced_gain.csv.gz": "246a17e4fe1f42c45ef8295669de72cc83d59c3d2c3d38e03c140e495214f116",
+    "electrical_first.csv.gz": "4773fc32c545e43f77b9a7e7e7f0461371fc64de12fa42d0c8801d4798dbd52e",
+    "thermal_first.csv.gz": "ca84316c769b4880b05d2c8c37eb667143c006bb155786651d0e53adc27cdaa1",
+    "mechanical_first.csv.gz": "0fd10a324ce989d1e931a5b7f6a06bc9aa9836fd143181492ab4a458a16ba17f",
+    "balanced.csv.gz": "88c6cda0e45a767e46332405aa39e2b758f50010ad44f05d6317d14f3fff5a0a",
+    "open.csv.gz": "50d5879ec877962991b099b6913fe73e6149e09c97295dc0ba1894895698d231"
+  }
+}
