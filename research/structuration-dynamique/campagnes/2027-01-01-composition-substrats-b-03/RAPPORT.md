@@ -1,0 +1,64 @@
+# Campagne 03 — Trois agencités, structures couplées et boucle informationnelle
+Direction scientifique : Ir Gilbert BEMWIZ — 2027-01-01
+
+Suite de la campagne composition structurelle 02 (commit ddba2f7bf583be6797661c02c1453dc29f75e3bc), du banc historique C1–C3, et des rapports Dot 593c95b / d38fc24. Quatre investigations : modèle physique et calcul historique, structure ternaire, contre-expertise analytique, essai prédictif. Pas de nouvelle formule fondamentale, ni agrégation des trois b, ni fusion main.
+
+## 1. Contrat conceptuel
+Is contraint les réalisations matérielles. Iint, Ipot et Icaus concourent à la structuration de la dynamique, dont b désigne la capacité caractéristique selon la théorie. b n'est ni Icaus ni une force. La réalisation se manifeste ensuite par Ieff = ((q,v),(U,V,n),(E,B)); la manifestation peut modifier l'information interne et potentielle au cycle suivant. Le triplet b_mec,b_th,b_em est conservé, sans somme ni moyenne inter-substrats, avec synchronisation temporelle. La capacité postulée en amont n'est pas identique par définition à l'estimateur numérique en aval. Les trois estimations sont notées ici comme estimations de b (et non comme trois causes supplémentaires). Les lois physiques restent inchangées.
+
+Question : à contrat d'observation comparable, ce triplet caractérise-t-il les possibilités de transformation, la structure des interactions ou la réponse future plus efficacement que les descriptions ordinaires ? Réussite : conséquence prédictive discriminante ou compression utile face à des observables et budgets comparables. Abandon de la revendication universelle si contre-exemple; abandon de la revendication d'avantage prédictif sur ce banc si défaut face à des comparateurs simples. Budget : simulations compactes sans expérience humaine.
+
+## 2. Réalisation physique : moteur, circuit LC, masse-ressort, corps thermique
+Voir [modèle et paramètres](README.md), [script](test.py), [résultats](results.json).
+q'=v, m v'=ki-gamma v-ks q+F ; Q'=I_s-i, L i'=Q/C-R(T)i-kv ; Cth T'=R(T)i²+gamma v²-G(T-Ta). La bilatéralité électromécanique assure l'annulation du produit kiv dans le bilan total H'=QI_s/C+Fv-G(T-Ta). Les dissipations rejoignent le réservoir thermique. R(T) rétroagit sur l'électrique. Q et i représentent les champs E et B via une géométrie idéale fixe (pas un champ Maxwell spatial complet). U=Cth(T-Ta), V et n constants. Les paramètres et trois Pc (6,1.5,40 W) proviennent du contrat historique numérique, non d'une certification matérielle de ce nouveau moteur. Les références tau sont q,v 1 s, thermique 120 s, Q 5 s, i 0.05/1.2 s; w=2.5 s par bloc, indépendant des observations. Même convention intra-substrat que les calculs historiques (somme complexe des contributions de coordonnées), aucune composition inter-substrats. L'égalité des historiques ne dépend pas de cette convention. Le CRM historique est reproduit par copie byte-identique du blob 31eb9b04f54d06cf392d98c83c4d10675e2ab417 (chemin en README); pas de modification de formule.
+
+### Contre-épreuve non stationnaire
+Is identique; Iint change le gain de réaction à un signal de force F, Ipot est la force mesurable, Icaus la commande I_s=I0(t)-gF(t). g=0 ou 0.2 A/N; force lisse -4 sin² entre 15 et 20 s. Les deux systèmes ont une dynamique nominale NON constante et entièrement commune. A dt=2.5 ms, les 3 modules à t=14.5 s sont (3.188653,3.844940,18.225684) W de référence, identiques (complexes aussi). Sur le support complet t>5 et t<15-2dt, les trois modules sont tous >1e-5 et les différences sont exactement nulles dans l'exécution. A t=20 s :
+| | g=0 | g=.2 |
+|---|---:|---:|
+| q (m) |0.0869435|0.1307891|
+| T (K) |293.631187|293.636577|
+| Q (C) |9.726463|11.418764|
+| i (A) |1.065957|1.172787|
+| module b mécanique (W de référence) |0.377550|0.395362|
+| module b thermique |3.837655|4.350087|
+| module b EM |15.015886|17.244051|
+
+RK4 à 10,5,2.5 ms : résidus bilan 2.27e-5,1.31e-6,7.95e-8 J, puissance source maximale 1.913 W. Les modules ne sont PAS les puissances physiquement échangées; certains dépassent même la puissance source, ce qui n'implique aucune violation énergétique. Le choix historique Pc est une référence numérique, non une détermination de puissance maximale pour ce matériel; les égalités exactes restent vraies pour toute calibration identique fixe (même limites matérielles et même convention). Pas de prétention métrologique absolue.
+
+### Résultat analytique
+Même état initial, même commande lorsqu'aucune information potentielle discriminante n'est excitée: par unicité ODE, mêmes historiques nominaux. Toute mesure déterministe du triplet avec contrat fixé donne les mêmes trois valeurs; pourtant les gains de commande ne sont pas égaux et les réponses à F divergent. Cela renforce le contre-exemple stationnaire historique C1–C3 sans dépendre d'une annulation des b. La capacité causale amont n'est pas refutée; sa reconstruction universelle par la seule manifestation nominale l'est.
+
+Pour s=t-15>0 petit, différence de commande delta I_s=a s²+O(s⁴), a=g*4*pi²/25. Trajectoires identiques au départ: delta Q ~ a s³/3; delta i ~ a s⁴/(12LC); delta v ~ ka s⁵/(60mLC); delta q ~ ka s⁶/(360mLC); delta T ~ 2R(T0)i0 a s⁵/(60 Cth LC) pour i0 non nul. Ces ordres se déduisent en intégrant successivement la première contribution non nulle au système différentiel. Ils distinguent transmission causale et ordre d'apparition des manifestations; pas de délai strict ni d'ordre universel des b (fenêtres, dérivées). C'est un degré relatif classique, non une nouvelle loi. Une meilleure régulation peut déplacer le coût thermique/électrique; il faut mesurer coût et qualité de fonction, pas déduire ce coût de b.
+
+Contre-expertise indépendante : autre modèle linéaire de moteur m q''=ki−ksq−gamma v+d, L i'=u−Ri−kv, Cth T'=Ri²+gamma v²−h(T−Ta). Suivre la même trajectoire nominale q_ref=A sin(ωt) avec u=u_ref−K(v−v_ref); la réponse d→v est G_K(s)=s(Ls+R)/[(ms²+gamma s+ks)(Ls+R)+k(k+K)s]. Pour m=1,L=.2,R=2,ks=4,gamma=.5,k=1,ω=2, modules G0=1.01474281, G8=.20392000, facteur 4.97618. Bilan énergétique exact analogue. Ceci est une confirmation analytique distincte, pas un nouveau calcul b numérique dans ce second modèle.
+
+## 3. Composition non réductible aux paires
+[Témoin abstrait](parite.py), [sortie](parite.json). Deux dispositions de commande g=0/1, x,y équiprobables, z=x XOR y XOR g. Chaque canal et chaque paire ont les mêmes lois dans les deux dispositions. Triplets synchronisés différents : 000,011,101,110 contre 001,010,100,111. Dans des fenêtres affines normalisées, pentes .5 ou 2 donnent beta = -.144414 ou .238183 par formule historique, avec Pc positifs propres. Les deux niveaux du module suffisent à décoder la parité. Les trois paires, même toutes mesurées, restent insuffisantes. Calcul exact exécuté avec assertions; erreur de décodage pour retournements indépendants de probabilité p = (1-(1-2p)^3)/2, p=.1 -> .244, p=.2 -> .392. Les pentes classiques réussissent aussi. Témoin abstrait de commandes, pas une réalisation physique ni une nouvelle propriété fondamentale. Ne pas moyenner les trois b; conserver synchronisation et tester dépendances à trois voies.
+
+## 4. Test prédictif réellement exécuté
+[Script](benchmark.py), [résultats](benchmark.json), [essais](benchmark-trials.csv). 35 trajectoires RK4, dt=.01s, amplitudes force 1..7 N et cinq gains 0,.05,.10,.15,.20. Prédire q(20 s) avec seulement informations jusqu'à t=17 s; les différences centrées pour b s'arrêtent à t=16.99 avec dernier échantillon impliqué à t=17. 15 entraînements (amplitudes 2,4,6), 10 interpolation (3,5), 10 extrapolation (1,7), aucun découpage aléatoire des points d'une même trajectoire. Tous les gains présents en entraînement et test; ce n'est pas validation sur nouveaux contrôleurs ni nouveaux dispositifs. Amplitude de la perturbation fournie à tous les comparateurs. Chacun dispose de six descripteurs + amplitude : triplet b complexe normalisé par Pc; état classique q,v,Q,i,T et moyenne i historique; ACP à six composantes des histoires d'état normalisées échantillonnées tous les 0.1 s. Standardisations et ACP apprises sur entraînement uniquement. Régression ridge commune, deux pénalités sans sélection sur test. RMSE en mètres:
+
+| Comparateur | Ridge | Interpolation | Extrapolation |
+|---|---:|---:|---:|
+| triplet b |.01|.01106116|.05388395|
+| état + moyenne |.01|.00072458|.00275053|
+| ACP6 historique |.01|.00007297|.00021774|
+| triplet b |1|.01987077|.03834503|
+| état + moyenne |1|.00437736|.01066791|
+| ACP6 historique |1|.00706934|.02103102|
+
+Verdict : aucune valeur prédictive additionnelle établie; le triplet seul est dépassé même par l'état et une moyenne. Résultat limité à ce procédé, horizon, perturbations, calibration et régression. Les six descripteurs ont le même nombre de composantes, pas nécessairement le même coût de calcul ou stockage; aucun coût d'implémentation mesuré. Les petits échantillons déterministes ne permettent pas de revendication statistique externe. Baseline à modèle physique explicite serait également possible; pas de benchmark de ce modèle sur cette grille. L'ACP bénéficie de la similitude des trajectoires du banc. Pas de réoptimisation des paramètres historiques après test.
+
+## 5. Antériorités et qualification
+- Willems, J.C. (2007), The Behavioral Approach to Open and Interconnected Systems, IEEE Control Systems Magazine 27:46–99, DOI 10.1109/MCS.2007.906923 (résumé IEEE et PDF première page consultés): comportements et variables latentes, interconnexions; couvre la structure générale.
+- Gustavsson, Ljung, Söderström (1977), Identification of processes in closed loop—identifiability and accuracy aspects, Automatica 13:59–75, DOI 10.1016/0005-1098(77)90009-7 (résumé/notice consultés): identifiabilité des systèmes en boucle fermée.
+- Van Waarde, Eising, Trentelman, Camlibel (2020), Data informativity: A new perspective on data-driven analysis and control, IEEE TAC 65:4753–4768, DOI 10.1109/TAC.2020.2966717; https://arxiv.org/abs/1908.00468 (résumés consultés): données insuffisantes pour identifier un système, propriétés éventuellement identifiables. Antériorité décisive.
+- An irreversible port-Hamiltonian model for a class of piezoelectric actuators (2021), IFAC-PapersOnLine 54(14):436–441, DOI 10.1016/j.ifacol.2021.10.393 (résumé consulté) : couplage masse-ressort, RLC, thermique, dissipation et température. Le mécanisme physique n'est pas nouveau.
+- James & Crutchfield (2017), Multivariate Dependence beyond Shannon Information, Entropy 19:531, DOI 10.3390/e19100531 (résumé consulté): dépendances dyadiques/polyadiques connues. Williams & Beer 2010, https://arxiv.org/abs/1004.2515 (référence complémentaire du groupe, non auditée en texte intégral).
+- Constat mathématique : si H est l'historique complet des trois Ieff et le contrat c est fixé, triplet estimé Z=f(H,c) implique I(Y;Z|H,c)=0 pour toute cible Y au sens de Shannon. Ce n'est pas une redéfinition de l'information dans la théorie d'agencité; c'est une limite statistique sur l'estimation. La valeur possible de b est alors compression, robustesse, généralisation ou coût réduit, et non enrichissement informationnel inconditionnel de H.
+
+Avant : systèmes couplés, identifiabilité et dépendances multivariées déjà connus. Après : démonstration interne que trois manifestations agencitiques historiques NON nulles ne résolvent pas le problème d'identification causal; contre-épreuve prédictive reproductible, et contrainte de synchronisation. Sans cela : le projet pourrait confondre les trois b observés avec une capacité complète et investir dans une unification prématurée. Pas de perte d'une loi physique universelle pour la science internationale. Originalité internationale fondamentale non établie. Validité sous contrat, robustesse numérique testée, reproductibilité scripts; aucun essai réel, pas de coût matériel mesuré.
+
+## 6. Décision
+Consolider les résultats négatifs et témoin structurel, ne pas agréger. Suspendre la revendication que la mesure des trois b sur une trajectoire nominale suffit à prédire les transformations futures; déclasser la prédiction par ce triplet seul sur ce banc. Maintenir la recherche du concept amont b et de sa mesure, sans modifier la formule historique silencieusement. Piste audacieuse restant à éprouver : ne pas rechercher une nouvelle variable arbitraire, mais traiter les trois manifestations comme des réponses synchronisées à des interventions définies, sur plusieurs modes de fonctionnement, et tester si leur organisation se transfère entre machines sous reconfiguration mieux que les comparateurs classiques. Il faudra un test inter-familles (contrôleurs inconnus, géométries et couplages différents), et une comparaison au modèle causal classique à budgets explicites. Ne pas confondre ce contrat à venir avec un résultat obtenu. Aucun préprint ni soumission externe en l'absence de différentiel qualifié.

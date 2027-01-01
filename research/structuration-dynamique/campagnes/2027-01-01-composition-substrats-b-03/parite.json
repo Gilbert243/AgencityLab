@@ -1,0 +1,124 @@
+{
+  "status": "abstract exact counterexample; no physical simulation",
+  "normalized_slopes": [
+    0.5,
+    2.0
+  ],
+  "beta_values": [
+    -0.1444140640199171,
+    0.23818302641382816
+  ],
+  "normalized_b_modulus": [
+    0.1444140640199171,
+    0.23818302641382816
+  ],
+  "rows": {
+    "0": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "1": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "common_marginals": {
+    "0": {
+      "0": 2,
+      "1": 2
+    },
+    "1": {
+      "0": 2,
+      "1": 2
+    },
+    "2": {
+      "0": 2,
+      "1": 2
+    },
+    "01": {
+      "00": 1,
+      "01": 1,
+      "10": 1,
+      "11": 1
+    },
+    "02": {
+      "00": 1,
+      "01": 1,
+      "11": 1,
+      "10": 1
+    },
+    "12": {
+      "00": 1,
+      "11": 1,
+      "01": 1,
+      "10": 1
+    }
+  },
+  "noiseless_unique_triple_decoder": "g=x XOR y XOR z",
+  "noise": [
+    {
+      "independent_channel_flip_probability": 0,
+      "triple_decoding_error": 0
+    },
+    {
+      "independent_channel_flip_probability": 0.1,
+      "triple_decoding_error": 0.24400000000000005
+    },
+    {
+      "independent_channel_flip_probability": 0.2,
+      "triple_decoding_error": 0.39200000000000007
+    },
+    {
+      "independent_channel_flip_probability": 0.5,
+      "triple_decoding_error": 0.5
+    }
+  ],
+  "limits": [
+    "b values computed under affine-window assumptions, fixed channel-specific positive Pc; no numerical Pc imposed.",
+    "Classical slopes also distinguish the two families: no independent incremental information demonstrated.",
+    "Parity belongs to the internal/causal command organization, not to a new physical interaction law.",
+    "Identical full effective histories and fixed contracts imply identical observable b estimates.",
+    "The conceptual precedence of b over Ieff is distinct from measurement direction."
+  ],
+  "references": [
+    "Williams and Beer (2010), https://arxiv.org/abs/1004.2515",
+    "James and Crutchfield (2017), https://doi.org/10.3390/e19100531",
+    "AgencityLab 95b859a, research/systems-hybrids/dynamiques-informationnelles/post-traitement-agencite/vectoriel/stabilisation/calcul_stable.py"
+  ]
+}

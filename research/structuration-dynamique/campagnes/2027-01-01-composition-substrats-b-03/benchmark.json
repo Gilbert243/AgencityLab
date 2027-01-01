@@ -1,0 +1,41 @@
+{
+  "n": 35,
+  "train": 15,
+  "interpolation": 10,
+  "extrapolation": 10,
+  "dt": 0.01,
+  "cutoff_s": 17.0,
+  "target": "position at 20 seconds, m",
+  "RMSE_m": {
+    "triplet_b_ridge0.01": {
+      "train": 0.002835128813150396,
+      "interpolation": 0.011061159894378142,
+      "extrapolation": 0.05388394934541961
+    },
+    "triplet_b_ridge1.0": {
+      "train": 0.0200662635789711,
+      "interpolation": 0.019870770677130264,
+      "extrapolation": 0.03834502697759676
+    },
+    "instant_state_ridge0.01": {
+      "train": 0.0008229935056729231,
+      "interpolation": 0.0007245809867915809,
+      "extrapolation": 0.00275052843517717
+    },
+    "instant_state_ridge1.0": {
+      "train": 0.005714276224749956,
+      "interpolation": 0.004377360143553078,
+      "extrapolation": 0.010667910507483403
+    },
+    "history_pca6_ridge0.01": {
+      "train": 0.00011858183459008067,
+      "interpolation": 7.297439110772057e-05,
+      "extrapolation": 0.00021774296604892658
+    },
+    "history_pca6_ridge1.0": {
+      "train": 0.011476393188733149,
+      "interpolation": 0.0070693438311412934,
+      "extrapolation": 0.021031021734186358
+    }
+  }
+}
