@@ -1,0 +1,50 @@
+{
+  "file_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "rows": 194472,
+  "qualified": 146620,
+  "mass_values": [
+    12.0
+  ],
+  "nonzero": 146620,
+  "negative_J": 54573,
+  "positive_J": 92047,
+  "J_projected_max_error": 2.220446049250313e-16,
+  "D_reconstructed_max_error": 2.6645352591003757e-15,
+  "D2_mechanical_relative_error": 7.64263512078293e-16,
+  "phase_bound_violation_max": 2.220446049250313e-16,
+  "nonzero_negative_sign_excluded_by_magnitude": 7573,
+  "both_signs_algebraically_possible_given_D_b": 44168,
+  "one_sign_possible_given_D_b": 102032,
+  "neither_sign_given_D_b": 420,
+  "b_abs_min": 0.0,
+  "b_abs_max": 8.104676880789551,
+  "b_abs_std": 0.7192324469483552,
+  "G_m2_hbar_c": 3.0399843773488326e+17,
+  "G_b_c5_abs_range": [
+    0.0,
+    2.2337672226214803e-52
+  ],
+  "factor_product_abs_error": 7.418412301374843e-68,
+  "singular_practical_tolerance": 1e-10,
+  "S_below_tolerance": 420,
+  "unclassified_all_S_below_tolerance": true,
+  "S_below_tolerance_range": [
+    1.7981679216745983e-17,
+    7.118259882365697e-15
+  ],
+  "b_abs_S_below_tolerance_range_W_nat": [
+    1.8926791084640722,
+    2.4911249291832123
+  ],
+  "tangential_condition_abs_J_over_S_max": 1.814335465063871e+16,
+  "tangential_condition_abs_J_over_S_median": 0.07959731605264705,
+  "singular_rows_by_campaign_robot": {
+    "('001', 'Erratique')": 128,
+    "('001', 'Explorer')": 58,
+    "('001', 'JERPAT-9')": 58,
+    "('001', 'Long')": 58,
+    "('001', 'Safe')": 60,
+    "('001', 'Short')": 58
+  },
+  "false_unique_sign_on_nonsingular": 0
+}

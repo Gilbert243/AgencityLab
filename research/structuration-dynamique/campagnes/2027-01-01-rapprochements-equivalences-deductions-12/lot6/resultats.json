@@ -1,0 +1,18 @@
+{
+  "graphs": 511,
+  "cycle_dimension_counts": {
+    "0": 327,
+    "1": 132,
+    "2": 42,
+    "3": 9,
+    "4": 1
+  },
+  "target_criteria": 2044,
+  "forest_candidates_checked": 17839,
+  "triple_pair_marginal_rank": 7,
+  "triple_success_even": "1/4",
+  "triple_success_odd": "3/4",
+  "triple_mixture_grid": 17,
+  "joint_bayes_correct_alpha": "1",
+  "joint_bayes_correct_beta": "1/2"
+}

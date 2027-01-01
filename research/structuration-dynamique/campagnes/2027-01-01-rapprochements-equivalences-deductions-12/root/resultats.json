@@ -1,0 +1,20 @@
+{
+  "linear_cases": 455,
+  "max_errors": {
+    "cost": 4.263256414560601e-14,
+    "gram": 1.2434497875801753e-14,
+    "positive_root": 6.423940237091309e-08,
+    "support": 3.552713678800501e-15,
+    "threshold": 8.881784197001252e-16
+  },
+  "mixed_cross_gram": [
+    5,
+    -5
+  ],
+  "parity_cases": [
+    4,
+    4
+  ],
+  "same_gram_distinction_cost": 0.0625,
+  "status": "PASS"
+}

@@ -1,0 +1,24 @@
+{
+  "exact_joint_laws": 455,
+  "marginal_pairs": 169,
+  "thermal": {
+    "AB": [
+      "5775/16",
+      "725/2"
+    ],
+    "AC": [
+      "5725/16",
+      "1425/4"
+    ],
+    "var_AB": "625/1024",
+    "var_AC": "625/1024",
+    "covariance": "-625/1024",
+    "contrast_variance": "625/256",
+    "alternative_comonotonic_pairing_variance": "0"
+  },
+  "same_information_different_risk": {
+    "mutual_information_bits_each": 1,
+    "predict_first_bit_after_reveal_first": "0",
+    "after_reveal_second": "1/4"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "xi_path": [
+    "-6*t**5 + 20*t**3 - 15*t**2",
+    "-6*t**5 - 15*t**4 + 50*t**3 - 30*t**2"
+  ],
+  "control": "6*t**5 + 30*t**4 - 20*t**3 - 45*t**2 + 30*t",
+  "static_schur": 1,
+  "endpoint_metric_bound": "3/2",
+  "additional_constraint_bound": "1",
+  "combined_bound": "5/2",
+  "one_feasible_protocol_dissipation": "15",
+  "exact_infimum": "3/(2*(-sqrt(2)*tanh(sqrt(2)/2) + 1))",
+  "exact_infimum_numeric": 10.795807290403454,
+  "reversible_energy_change": "1/2",
+  "port_work": "31/2",
+  "spectral_exact_checks": 1200
+}

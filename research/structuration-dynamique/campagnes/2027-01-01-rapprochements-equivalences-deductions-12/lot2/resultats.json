@@ -1,0 +1,16 @@
+{
+  "power_port_cases": 343,
+  "finite_difference_cases": 343,
+  "C_m_per_N": 0.001,
+  "A_m": 0.001,
+  "h_m": 0.001,
+  "work_order_plus_minus_J": [
+    0.0015,
+    -0.0015
+  ],
+  "work_order_minus_plus_J": [
+    -0.0005,
+    0.0005
+  ],
+  "gross_increase_J": 0.001
+}
