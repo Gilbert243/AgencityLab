@@ -1,0 +1,63 @@
+{
+  "delay_horizons": 21,
+  "machines": 5832,
+  "class_counts": {
+    "1": 1458,
+    "2": 1350,
+    "3": 3024
+  },
+  "max_distinguishing_depth": 1,
+  "response_models": 16,
+  "balanced_models": 4,
+  "individual_difference_counts": [
+    0,
+    2,
+    2,
+    0
+  ],
+  "coupled_joint_A": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "coupled_joint_B": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  ],
+  "sharp_bound_grid_pairs": 81
+}

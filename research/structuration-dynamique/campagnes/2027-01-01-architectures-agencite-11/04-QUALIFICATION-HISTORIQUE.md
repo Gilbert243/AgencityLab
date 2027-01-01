@@ -1,0 +1,32 @@
+# Relation aux expressions historiques et valeur scientifique à qualifier
+
+Le but de la campagne 11 était de construire des architectures de représentation de l'agencité, pas de refaire ou modifier arbitrairement la formule des deux volumes. L'investigation indépendante [F](F-MESURE/RAPPORT.md) a relu les volumes 1 et avancé (empreintes exactes documentées), en privilégiant les précisions du second. La [contre-expertise F–B–C](CONFRONTATIONS/03-HISTORIQUE.md) confronte concrètement le descripteur aux structures nouvellement particularisées.
+
+## 1. Ce qui est réellement établi au sujet des expressions historiques
+
+Dans le cadre du volume avancé, sous S>0 : D=√(X²+(AX)²), S=√(M²+O²), J=ln((e+D)/(e+S)), Θ=atan2(O,M), β=J exp(iΘ), b=Pc β. Le cas S=0 applique la convention historique de β nulle. Les différences de notation et qualification des volumes historiques sont préservées ; les équations ne sont pas réécrites ici. Les variables utilisées doivent être calculées dans les références dimensionnelles adaptées; les paramètres de normalisation et puissance caractéristique doivent être déclarés avant l'observation.
+
+- La grandeur est une fonctionnelle de l'observable et des références. Un historique identique et des paramètres identiques donnent nécessairement le même b. Cela ne permet pas de reconstruire une propriété qui varie à l'intérieur de cette fibre.
+- Le couple (M,O) donne Θ. Quand J<0, l'argument de β est Θ+π modulo 2π et quand J=0, l'argument de β n'est pas défini, même si Θ existe. Il ne faut pas les identifier.
+- D=S peut produire β=0 sans prouver qu'il n'y a aucune structuration effective; S=0 peut se produire sur un intervalle de mesure (observable constante) et non uniquement sur un ensemble de mesure nulle. Ce sont les conventions et conséquences de la fonctionnelle, pas la preuve d'une loi de la nature.
+- La covariance temporelle demande le transport des dérivées réduites et des références, pas le seul ajustement de la fenêtre. F vérifie sur sin t et sin 2t, avec échelle de dérivée brute fixée, que M,O restent les mêmes mais J passe de 0 à environ 0,238183. Ce témoin ne contredit pas une conversion d'unités faite complètement et ne compare pas deux grandeurs mal normalisées comme si elles étaient physiquement identiques.
+- La dimension de Pc β ne suffit pas à lui conférer la signification d'un travail, d'une puissance mécanique instantanée ou d'une source d'énergie; ni une identité mathématique de b, ni une phase géométrique physique ne constitue une preuve de nouveauté.
+
+## 2. Trois tests négatifs révélateurs
+
+**Observation de capacité.** C permet d'identifier les réserves nommées des quatre mécanismes du modèle de freinage avec trois désactivations fixes dans le pire cas; la famille de mesures non marquées n'identifie que 15 classes sur 81 préparations. Toute fonction de ces mêmes observations a au plus ces classes. La nouvelle connaissance vient des expériences marquées, pas d'une transformation mathématique d'un historique inchangé. F donne le critère de constance sur les fibres et la borne minimax : dans le témoin de C deux préparations qui ne sont pas distinguées par les observations initiales produisent une différence de déplacement évité de 0,5 m après désactivation ciblée. Toute estimation ponctuelle commune se trompe d'au moins 0,25 m dans l'un des deux cas, sous ce contrat.
+
+**Observation géométrique signée.** Dans B, même projection de base et même boucle, κ positif ou négatif produit des relèvements de signes opposés. Même si on observe la seule coordonnée relèvement z à références identiques et avec signe inversé, le descripteur historique b reste invariant sous u→−u lorsque ses corrélations, dérivées en module et paramètres sont transformés comme dans F. La fonctionnelle perd ainsi cette distinction signée dans un repère commun ; aucun théorème ne permet de l'identifier universellement à l'holonomie. Cette contre-épreuve concerne l'observable unidimensionnelle z et le protocole spécifié, pas une généralisation arbitraire à tout champ vectoriel.
+
+**Observation d'une articulation présente et du maintien.** G fournit deux états immobiles aux mêmes positions et vitesses, mêmes conditions aux bouts d'un assemblage, mais avec précontraintes internes et travail de préparation différents. La fonctionnelle b calculée de la seule manifestation ne peut les distinguer. La mesure d'effort ou une intervention physique pourrait le faire, mais les sciences classiques la décrivent déjà. Ne pas transformer ce test en condamnation de toute fonctionnelle utile; il réfute la suffisance causale globale de ce contrat d'observation.
+
+## 3. Comparaison à réaliser pour établir un gain véritable
+
+Ce n'est pas un nouveau plan autonome remplaçant les résultats de la campagne : c'est le test de sortie scientifique qui doit orienter la suite. Les sept architectures et leurs preuves sont déjà produites.
+
+- Tâche prédictive préenregistrée : une intervention physique tenue hors découverte, éventuellement changement de mécanisme, prédire une rencontre future, une perte/maintien d'une possibilité, une phase signée ou une réponse sous budget.
+- Comparateurs : modèle dynamique et capacités de contrôle/viabilité, descripteurs temporels classiques, lois conjointes ou bornes causales, structures de réduction, descripteurs géométriques, puis descripteur historique b sous protocole déclaré.
+- Même information observée, références/τ/w/Pc préenregistrés et coût complet comparable. Si des mesures supplémentaires sont nécessaires, les fournir aux méthodes concurrentes; ne pas les appeler valeur ajoutée de b.
+- Tâches à généraliser à préparation, contexte et substrat distincts; évaluer erreur, coût et abstention. Chercher des cas où une architecture fournit une simplification, une robustesse, ou une conséquence nouvelle à information égale. Vérifier l'absence de fuite de données et de circularité. Un test négatif conduit à limiter le rôle du descripteur, non à modifier les équations pour obtenir le résultat souhaité.
+
+À la date de cette campagne, aucun gain original international n'est démontré. Le meilleur résultat est la délimitation constructive des architectures et de leurs complémentarités ainsi que plusieurs impossibilités réfutant des identifications trop fortes. Les trois manifestations restent distinctes, et l'agencité se situe conceptuellement en amont de l'information effective. On n'annonce ni une géométrie globale, ni une nouvelle force, ni une somme.

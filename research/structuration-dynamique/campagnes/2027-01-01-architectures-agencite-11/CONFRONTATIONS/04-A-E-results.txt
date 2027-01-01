@@ -1,0 +1,1 @@
+{'counterexample_capacities': [2, 1], 'ordered_distinguishing_pairs': 702}

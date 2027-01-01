@@ -1,0 +1,10 @@
+{
+  "rectangular_exact_phase_checks": 588,
+  "section_invariance": true,
+  "orientation_reversal": true,
+  "observed_loop_same_k0_k1": [
+    "0",
+    "1"
+  ],
+  "physical_experiments": 0
+}

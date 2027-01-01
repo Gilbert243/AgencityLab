@@ -1,0 +1,41 @@
+{
+  "shared_capacity_support_checks": 12744,
+  "shared_capacity_counterexample": [
+    2,
+    1
+  ],
+  "signed_words": 3906,
+  "signed_composition_cuts": 22461,
+  "signed_feasibility_checks": 109368,
+  "zero_net_repetition_checks": 13776,
+  "affine_words_capacity_cases": 2460,
+  "affine_cuts": 9534,
+  "affine_feasibility_checks": 12300,
+  "nonadditive_required_capacity": {
+    "separate": [
+      2,
+      2
+    ],
+    "concatenated_min": 4,
+    "repeat_min": 2
+  },
+  "same_summary_leakage": {
+    "summary": [
+      0,
+      0,
+      1
+    ],
+    "affine_summary_u": [
+      "1/8",
+      "-1/4",
+      "2",
+      "3"
+    ],
+    "affine_summary_v": [
+      "1/8",
+      "-3/4",
+      "6",
+      "3"
+    ]
+  }
+}

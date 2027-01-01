@@ -1,0 +1,40 @@
+{
+  "states": 81,
+  "baseline_then_single_label_disable": {
+    "0": {
+      "label_sets": 1,
+      "classes": [
+        15
+      ],
+      "largest_fibre": 12
+    },
+    "1": {
+      "label_sets": 4,
+      "classes": [
+        30
+      ],
+      "largest_fibre": 6
+    },
+    "2": {
+      "label_sets": 6,
+      "classes": [
+        54
+      ],
+      "largest_fibre": 2
+    },
+    "3": {
+      "label_sets": 4,
+      "classes": [
+        81
+      ],
+      "largest_fibre": 1
+    },
+    "4": {
+      "label_sets": 1,
+      "classes": [
+        81
+      ],
+      "largest_fibre": 1
+    }
+  }
+}

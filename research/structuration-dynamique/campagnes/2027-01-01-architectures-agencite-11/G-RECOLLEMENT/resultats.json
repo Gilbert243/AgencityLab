@@ -1,0 +1,41 @@
+{
+  "exact_cases": 729,
+  "two_feasible_variations_each": 1458,
+  "zero": {
+    "x": [
+      "0",
+      "0",
+      "0"
+    ],
+    "force": "0",
+    "energy": "0"
+  },
+  "uniform_free_stroke": {
+    "x": [
+      "0",
+      "0",
+      "0"
+    ],
+    "force": "-1",
+    "energy": "3/2"
+  },
+  "balanced_free_stroke": {
+    "x": [
+      "1",
+      "-1",
+      "0"
+    ],
+    "force": "0",
+    "energy": "0"
+  },
+  "different_stiffness": {
+    "x": [
+      "-5/7",
+      "1/7",
+      "4/7"
+    ],
+    "force": "-12/7",
+    "energy": "18/7"
+  },
+  "status": "conditional quasi-static elastic model; not material experiment"
+}

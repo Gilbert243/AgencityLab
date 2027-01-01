@@ -1,0 +1,13 @@
+{
+  "coherent_jointure_exact_checks": 65536,
+  "nominal_M_Th_sample_points": 101,
+  "nominal_M_Th_max_gap": 0.0,
+  "closed_energy_max_residual": 2.794431352981519e-13,
+  "switch_preparation_v_m_per_s": 0.36787944117144233,
+  "one_second_after_open_model_A_v": 0.1353352832366127,
+  "one_second_after_open_model_B_v": 0.36787944117144233,
+  "nominal_damping": 2,
+  "post_open_A_damping": 1,
+  "post_open_B_damping": 0,
+  "scope": "mathematical model witnesses, no material validation"
+}
