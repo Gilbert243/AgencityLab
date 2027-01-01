@@ -1,0 +1,15 @@
+{
+  "graphs_exhaustive": 4096,
+  "energy_compatible_graphs": 460,
+  "entropy_compatible_graphs": 1905,
+  "triple_energy_J": [
+    0,
+    60,
+    0
+  ],
+  "triple_entropy_cycle_J_per_K": "1/10",
+  "triple_uniform_correction": "1/30",
+  "split_state_dag": "PASS",
+  "acyclic_diamond_energy_obstruction": "PASS",
+  "scope": "integer and rational graph tests, no physical data"
+}

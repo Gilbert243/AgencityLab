@@ -1,0 +1,339 @@
+{
+  "base_commit": "516721662ebb08ec48f09797188e14e5cb0956fc",
+  "base_tree": "f689295bda74d56f56931b8a0d43fbede0ae7aa5",
+  "campaign": "09",
+  "territories": 7,
+  "agents_independent": 6,
+  "cross_reviews": 6,
+  "foundations": 32,
+  "formal_local_axioms": 6,
+  "historical_entries": 29,
+  "previous_07_extensions": 3,
+  "files_excluding_manifest": 54,
+  "files": [
+    {
+      "path": "00-INDEX.md",
+      "bytes": 2602,
+      "sha256": "5ca29d9684537dc1ad60d453db7b6a05bbdd064d640a7f2c7e5ac2c1ebc013aa",
+      "git_blob": "954a74d446563b830f0e5d33c6b1818c8255c05e"
+    },
+    {
+      "path": "01-REFERENTIEL-AXIOMATIQUE-SCIENTIFIQUE.md",
+      "bytes": 13311,
+      "sha256": "9161cc3bc0f2ca3b583857ad9549c475ebf5023026b4aa95802125540531242e",
+      "git_blob": "679e763ae7d5a8984cb7e564b9e2d5e055dba55d"
+    },
+    {
+      "path": "02-QUALIFICATION-DES-FONDEMENTS.md",
+      "bytes": 13474,
+      "sha256": "ac2d4ab05972175cd5d63276259579e8be1bf0779aa2ded94eba873d5f962ef3",
+      "git_blob": "a555549e2241323075630d51b5149152a81a2f2a"
+    },
+    {
+      "path": "03-MATRICE-AXIOMES-STRUCTURES.md",
+      "bytes": 9061,
+      "sha256": "37f7f48d74e953202b6fe44d31246e61ee26dfb1803e433841410d572d262a01",
+      "git_blob": "12b8b889e541a1e93093ed0b45c7ff29d278355d"
+    },
+    {
+      "path": "04-AUDIT-DES-SEPT-TERRITOIRES/01-MECANIQUE.md",
+      "bytes": 8928,
+      "sha256": "8a8aed73c608564c35946852d9b3e45c59f0e748d8af11c7db233b5357fa6d19",
+      "git_blob": "cd733ce0d18d9336c0b2a45b46db386fe52f9065"
+    },
+    {
+      "path": "04-AUDIT-DES-SEPT-TERRITOIRES/02-THERMODYNAMIQUE.md",
+      "bytes": 13348,
+      "sha256": "58d29ea90e42639c116984d7c3213202d12bd9209dcebe9708cdde481a4b17f0",
+      "git_blob": "608d372a844d5a683f6e64e6832fdefaaa7976e1"
+    },
+    {
+      "path": "04-AUDIT-DES-SEPT-TERRITOIRES/03-ELECTROMAGNETISME.md",
+      "bytes": 5657,
+      "sha256": "16a17ee390fd8e0cc3ea4f7bb351e460ae36834c5b7078298ca97dd1cb3c69e4",
+      "git_blob": "c7e366e661e62ce75fd18a1f0a191a21dbfaf8bf"
+    },
+    {
+      "path": "04-AUDIT-DES-SEPT-TERRITOIRES/04-MECANIQUE-THERMO.md",
+      "bytes": 12201,
+      "sha256": "22f726ce2edfefad10e91aa769801e8d1602cca631914180b4a76b0d1e153d02",
+      "git_blob": "b3d41ea25b6891edb729dde895d57c5520ac1e29"
+    },
+    {
+      "path": "04-AUDIT-DES-SEPT-TERRITOIRES/05-MECANIQUE-EM.md",
+      "bytes": 10343,
+      "sha256": "ddce9664f1f943815b8d0c6adf9b68ea3e8c592f49de27b4b383912722c40243",
+      "git_blob": "d69dbfe3a991ae464eaf83d2e3b4a767ec8ff2f0"
+    },
+    {
+      "path": "04-AUDIT-DES-SEPT-TERRITOIRES/06-THERMO-EM.md",
+      "bytes": 5160,
+      "sha256": "9d51065a4cefd76f5d744eb5b7b0280cc39e0f997167a078c0e5fd0b1c3fa398",
+      "git_blob": "7a9b0ecb36b394c87e4173d91d071f8e3bc47579"
+    },
+    {
+      "path": "04-AUDIT-DES-SEPT-TERRITOIRES/07-TRIPLE.md",
+      "bytes": 12027,
+      "sha256": "6017878af9c278f485e37b24f00cb71d9862d586b6a7d089f0a13e64cd3191a0",
+      "git_blob": "eaa58082b70d5158177696bd730befb0d54c07a7"
+    },
+    {
+      "path": "05-COMPOSITIONS-METHODOLOGIQUES/SEQUENCES-EFFECTIVES.md",
+      "bytes": 6173,
+      "sha256": "b93a792a650319d2a1d28314af29bdfa255e493093dd45777d61fbdfcf3c019b",
+      "git_blob": "6d57a0f9c1345872b3cc149884228a7d190b8a06"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/01-MECANIQUE.md",
+      "bytes": 15004,
+      "sha256": "d0a72204af8332dd7f2cb410b0f2d8b1e01b5feba02de89a6ab39c4cc23bd51e",
+      "git_blob": "ff49cea4892ce67a1400333f8c769637e68a4639"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/02-THERMODYNAMIQUE.md",
+      "bytes": 19602,
+      "sha256": "8aafc918120d16b6f78f0f2f7bf45d1b1577e6e41fb2dd8f9027b075c4918b46",
+      "git_blob": "5122735b2c98b639ed154a94e11c67fb8cc3b175"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/03-EM.md",
+      "bytes": 9659,
+      "sha256": "649fbd91fa078d674a43a7fce5716b46b3ddeb7b4b8898b255a9b829fecca0c1",
+      "git_blob": "3ba9cecb24081c5b1dd38876d1beeefed9ecf6f5"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/04-05-BINAIRES.md",
+      "bytes": 14430,
+      "sha256": "d89cce3a10fba0750bdb9d222b6661d3979d7c5a1e6cefa6183985c9acb8560d",
+      "git_blob": "ba53949bea56b711a80d3593570d434946635005"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/04-05-resultats.json",
+      "bytes": 1073,
+      "sha256": "2cd7984db1417855bea0bab0f88885805873d0b245e4cad3d2d452081d5c14cb",
+      "git_blob": "15b5b54a28edbb32772035c36280664e70ec53d7"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/04-05-verify.py",
+      "bytes": 723,
+      "sha256": "88f146b68c1ddc8370a50c50fed47243331d8596f3ae73c9f96aa3e662f1e8ea",
+      "git_blob": "57aa8b62423b7d560b36392e8e2a7f81ebf9254d"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/07-TRIPLE.md",
+      "bytes": 17416,
+      "sha256": "c0d2ee4cd4765e69ec021b2d6cff2154217e2b0bb49ddedac1bbf9f416eb3889",
+      "git_blob": "189a344363eb010cf435f91b9a9e299d1e912ed4"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/07-preuves/resultats.json",
+      "bytes": 376,
+      "sha256": "137a98c34138a65a6e5de093d5076658e0fbae1d85ccdef0179803809a2f3df5",
+      "git_blob": "f9bb373391abac902e23334cc3cf3fb7566ed5fe"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/07-preuves/verify.py",
+      "bytes": 3456,
+      "sha256": "6742e4b97e29c3aa943d859498d5a469337d4099c1a476c66c7f7295d03c0375",
+      "git_blob": "614834060b2ac35696a058493373cd2157babb7f"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/08-TRANSVERSALE.md",
+      "bytes": 20803,
+      "sha256": "16fac68a5a4bb6f4d5f512ab5ce748ab5003c3c4b7955f751088db4137d07e18",
+      "git_blob": "3ef610fa91b61435d5c9914d88116d4b645f556f"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/09-INVARIANTS-ET-ROLES.md",
+      "bytes": 12874,
+      "sha256": "df59e5acefe8332c461ed7dca280b69635c9a1fcb3fffcce923e9c4515406eee",
+      "git_blob": "55e2131ebbe6a9079ff30a82e538dea159f69ff9"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/verification_02_thermodynamique.json",
+      "bytes": 1174,
+      "sha256": "34232d7c30c2f5b3dc77efa675f0360f4d7375db4f1af6f2d8ba8a84529f7d94",
+      "git_blob": "4c906f167e13e8dcbe6616a2d4a2781060e4fefe"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/verification_em09.json",
+      "bytes": 153,
+      "sha256": "2164c44c7322ef45f70c1248753d5b9a66a3809089f0d36eabdc0fceff7b4637",
+      "git_blob": "b2c2fcb3c9715add0cf243519258b2ad773b98de"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/verify_02_thermodynamique.py",
+      "bytes": 5801,
+      "sha256": "334519d259fed2f4605a0b800db32c88b6bef57d46954c64c2b7129cdfcf30f7",
+      "git_blob": "534a77cd4cd84177064b7c1703fd06ae5f06f4f3"
+    },
+    {
+      "path": "06-CONSTRUCTIONS-ISSUES-DES-FONDEMENTS/verify_em09.py",
+      "bytes": 829,
+      "sha256": "e02ca59fe1d533b783b5d7ae5985b6ac23bd97276b9b439119b7647773cf348e",
+      "git_blob": "75f363414c98cb00e33af51fb0f4f0a8ec1abf69"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/REPRODUCTIBILITE.md",
+      "bytes": 2493,
+      "sha256": "9d13f94468361cdf034319ff8f066787e2f08983b5d59c6d1ed5a15cfe1cb1e5",
+      "git_blob": "f5ae46ba77d349631dc554056b2c2dfaa5a62972"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/mecanique_replay.txt",
+      "bytes": 135,
+      "sha256": "2794404076252f2dd233dc7128c49116ae95ef55fcfac4f98190544fce0c7c40",
+      "git_blob": "a0688025c323853461feab97d73e579481c32ad6"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/replays/confrontation03.json",
+      "bytes": 102,
+      "sha256": "b488078384488324a348626482da06e5c826fd32e9cd6d8a174fcb0edd825f5e",
+      "git_blob": "ca19eba09d25c5e6fbaa57776d5f02425e6d830e"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/replays/em.json",
+      "bytes": 153,
+      "sha256": "2164c44c7322ef45f70c1248753d5b9a66a3809089f0d36eabdc0fceff7b4637",
+      "git_blob": "b2c2fcb3c9715add0cf243519258b2ad773b98de"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/replays/mt-me.json",
+      "bytes": 1073,
+      "sha256": "2cd7984db1417855bea0bab0f88885805873d0b245e4cad3d2d452081d5c14cb",
+      "git_blob": "15b5b54a28edbb32772035c36280664e70ec53d7"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/replays/thermo-em-triple.json",
+      "bytes": 866,
+      "sha256": "c8a16658339a7ae56928073bf06c8687114f3ee4a2d6d3bc873a843381bdf688",
+      "git_blob": "eed45cd94f7f8d934ace1d87baf2f3e7ff2eb016"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/replays/thermo.json",
+      "bytes": 1174,
+      "sha256": "34232d7c30c2f5b3dc77efa675f0360f4d7375db4f1af6f2d8ba8a84529f7d94",
+      "git_blob": "4c906f167e13e8dcbe6616a2d4a2781060e4fefe"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/replays/transversale.json",
+      "bytes": 124,
+      "sha256": "9da9622fc503bc80e007d99b250b2b312f8f590f88fa72b63fdc92ab9ec25f4a",
+      "git_blob": "59a1aa2333a9fc2bfc9e31eaa5d0b91b18cb16f7"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/replays/triple.json",
+      "bytes": 376,
+      "sha256": "137a98c34138a65a6e5de093d5076658e0fbae1d85ccdef0179803809a2f3df5",
+      "git_blob": "f9bb373391abac902e23334cc3cf3fb7566ed5fe"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/root_results.json",
+      "bytes": 372,
+      "sha256": "9e05bedb5dcbf759903e28e8b837bf70b9a80123b767ab8773e7ab5e18501ca6",
+      "git_blob": "20a77c71284bf70ce0c7ad235b212a55fe440766"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/transversale_results.json",
+      "bytes": 124,
+      "sha256": "9da9622fc503bc80e007d99b250b2b312f8f590f88fa72b63fdc92ab9ec25f4a",
+      "git_blob": "59a1aa2333a9fc2bfc9e31eaa5d0b91b18cb16f7"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/verify_confrontation_03.py",
+      "bytes": 1051,
+      "sha256": "aa02218415d8619097593b0c2faa2af0e4730bad45656de4d8ae20a7dd77182b",
+      "git_blob": "9bf642120366299f3daffb64f96c153baa88d6c4"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/verify_mecanique.js",
+      "bytes": 493,
+      "sha256": "a2f55e85a476ac2363359499c5658024045f9dcf67762c7832ffccc7c9606165",
+      "git_blob": "37efabdeda14a5c5adda37338eff111f71d89a9a"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/verify_root.py",
+      "bytes": 2849,
+      "sha256": "106de407e2e9f2c5ca47f88c6c818fcfbf82dc516b89aa33c81eb99e98d14a60",
+      "git_blob": "ea499edcbe7416c03d221a7c32cd4be59f56d05b"
+    },
+    {
+      "path": "07-DEMONSTRATIONS-ET-CONTRE-EXEMPLES/verify_transversale.py",
+      "bytes": 3004,
+      "sha256": "8c178a76535a48d7e454bcd9c2d28fcf441514968da1492c6ac6fccf242d618e",
+      "git_blob": "cf55f7c0e5c6f3cd03c352e477f16a1111e55ed1"
+    },
+    {
+      "path": "08-CONFRONTATIONS/01-MEC-EM-TRIPLE.md",
+      "bytes": 14959,
+      "sha256": "849cc718bab540acbd615e0f0f96b66e672b6f070e3233e21b76d8fe2490982d",
+      "git_blob": "9542f2be018c1f53afd0c023fbb58ef69d36ae10"
+    },
+    {
+      "path": "08-CONFRONTATIONS/02-PREPARATION-OBSERVATION.md",
+      "bytes": 11839,
+      "sha256": "dd8943136f1c8ce870241591d2e3337f2f504792db4b2e796f6612b4f53001a9",
+      "git_blob": "362096c6b76f1a41e724823490183af27b440701"
+    },
+    {
+      "path": "08-CONFRONTATIONS/03-AXIOMES-COOPERATION.md",
+      "bytes": 15757,
+      "sha256": "09543f0ef03fed2b0d4e95c51f6bb3c1e2074e9f3c385e1f10f485b94772165e",
+      "git_blob": "4ce451719ce02d973704802ddfd6b1b7a1d3176d"
+    },
+    {
+      "path": "08-CONFRONTATIONS/04-THERMO-RESSOURCES.md",
+      "bytes": 11857,
+      "sha256": "ca4af8d9b5625a7900d5400ed54cd6d64a9451527229ac4b05f6ab7f4fdce726",
+      "git_blob": "912031316f8a3e7ba24ce0629bfdd593badbf2a5"
+    },
+    {
+      "path": "08-CONFRONTATIONS/05-REDUCTION-ET-TRANSITION.md",
+      "bytes": 11462,
+      "sha256": "f3b76d8fc83e49f0bbd47807ec01351c034f2d0d79883217ed80a41f48fa50d3",
+      "git_blob": "9642b1890458dde3350ae26549139b623051580c"
+    },
+    {
+      "path": "08-CONFRONTATIONS/06-COHERENCE-RELATIONS.md",
+      "bytes": 10458,
+      "sha256": "06b947092fddab4d425a0c115d06a9287da7d979e21445b22fc03c4b23a32498",
+      "git_blob": "98a4d1db38648d2663753f885498fff74f711292"
+    },
+    {
+      "path": "08-CONFRONTATIONS/verification_04_thermo_ressources.json",
+      "bytes": 866,
+      "sha256": "c8a16658339a7ae56928073bf06c8687114f3ee4a2d6d3bc873a843381bdf688",
+      "git_blob": "eed45cd94f7f8d934ace1d87baf2f3e7ff2eb016"
+    },
+    {
+      "path": "08-CONFRONTATIONS/verify_04_thermo_ressources.py",
+      "bytes": 1435,
+      "sha256": "08a04e39214df9447c3a3a3a15a5626b71c9acdbb8424b0dec75bcd9da694e01",
+      "git_blob": "b74e9ebc3f76c84c1059118bf2d1a40cf931625f"
+    },
+    {
+      "path": "09-ANTERIORITES/INDEX.md",
+      "bytes": 3398,
+      "sha256": "3dc7862ae2821e87e884ffa038e8f880cf40c5627d059959dc039947e23f7028",
+      "git_blob": "0158369458bfefff073228a28fa8df208270fb59"
+    },
+    {
+      "path": "10-CARTOGRAPHIE-ACTUALISEE.md",
+      "bytes": 3033,
+      "sha256": "6b7004417c435652099e8e644c86b48a955fbf936b73e26c14f0ef14306a2364",
+      "git_blob": "5b4fafb25c1eab86da74396a54d8d9f3416aa648"
+    },
+    {
+      "path": "11-REGISTRE-DES-DECISIONS.md",
+      "bytes": 2721,
+      "sha256": "ffdda587b357c158cb18fcbea87a574ad5066264c7e5d516319563359d41fd8d",
+      "git_blob": "e1e90fbbf3d5225eec5557b039107d08278605ee"
+    },
+    {
+      "path": "12-RAPPORT-CONSOLIDE.md",
+      "bytes": 12966,
+      "sha256": "db75d776d900ea13baf902d4bfd529076c9c988e17510e93ac052139d01ae1f3",
+      "git_blob": "e0715d3b0a1950e806195684e5df8ffbabb79bbe"
+    }
+  ]
+}

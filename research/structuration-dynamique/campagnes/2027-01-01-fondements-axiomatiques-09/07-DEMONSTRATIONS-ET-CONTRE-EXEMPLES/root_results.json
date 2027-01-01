@@ -1,0 +1,21 @@
+{
+  "A_map_observation_checks": 729,
+  "A_family_pair_checks": 729,
+  "A_dims": {
+    "1": 17,
+    "2": 9,
+    "3": 1
+  },
+  "A_visible_dimension_loss": {
+    "0": 573,
+    "1": 153,
+    "2": 3
+  },
+  "B_incidence_patterns_checked": 127,
+  "B_identifiable": 63,
+  "B_ambiguous": 64,
+  "witness": {
+    "noninjective_invariant_dims": 2,
+    "bijective_cycle_dims": 1
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "cuts": {
+    "feasible": 5288,
+    "impossible": 22360,
+    "total": 27648
+  },
+  "signed": {
+    "feasible": 352,
+    "impossible": 416,
+    "total": 768
+  },
+  "witnesses": {
+    "entropy_interval": {
+      "body_delta_entropy_J_per_K": 0.006644542718668511,
+      "max_J_per_K": 0.0022000982742240664,
+      "max_weighted_heat_exact": "8/1575",
+      "min_J_per_K": 0.0015651776393034314
+    },
+    "maintenance": {
+      "Qmax_J": 6,
+      "entropy_max_J_per_K": "9/1000",
+      "rational_realizations": 61
+    },
+    "temporal_cut": {
+      "critical_subset": [
+        0,
+        1
+      ],
+      "feasible": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "greedy_failure": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "infeasible": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "shortage_J": 1
+    }
+  }
+}

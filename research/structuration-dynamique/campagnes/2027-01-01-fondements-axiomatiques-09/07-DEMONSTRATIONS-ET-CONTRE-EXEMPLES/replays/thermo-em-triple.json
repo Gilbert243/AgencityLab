@@ -1,0 +1,51 @@
+{
+  "slow": [
+    "3/4",
+    "3/16"
+  ],
+  "fast": [
+    "15/16",
+    "15/256"
+  ],
+  "late_cut_deficit": "7/80",
+  "min_per_cut_checks": [
+    {
+      "cut": [],
+      "min": "0",
+      "max": "0",
+      "capacity": "0"
+    },
+    {
+      "cut": [
+        0
+      ],
+      "min": "3/4",
+      "max": "15/16",
+      "capacity": "4/5"
+    },
+    {
+      "cut": [
+        1
+      ],
+      "min": "15/256",
+      "max": "3/16",
+      "capacity": "3/20"
+    },
+    {
+      "cut": [
+        0,
+        1
+      ],
+      "min": "15/16",
+      "max": "255/256",
+      "capacity": "19/20"
+    }
+  ],
+  "common_w_lower": "16/55",
+  "common_w_upper": "4/15",
+  "grid_witness_checks": 1001,
+  "pointwise_initial_W": 2.772588722239781,
+  "pointwise_cap_W": 1,
+  "slot_total_J": "15/16",
+  "status": "PASS analytic counterexample and rational checks; grid is illustrative only"
+}
