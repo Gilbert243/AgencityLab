@@ -1,0 +1,46 @@
+{
+  "parity": {
+    "even": 4,
+    "odd": 4,
+    "pairwise_closure": 8
+  },
+  "convex_minimal_obstruction": {
+    "dimensions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "proper_subfamily_witnesses": 27
+  },
+  "three_interface_cycles": {
+    "exact_triples": 216,
+    "compatible_assignment_histogram": {
+      "0": 72,
+      "1": 108,
+      "3": 36
+    },
+    "coordinate_relabelings": 46656
+  },
+  "prestrain": {
+    "k": [
+      "1",
+      "2",
+      "4"
+    ],
+    "d": [
+      "1",
+      "0",
+      "1"
+    ],
+    "residuals": [
+      "-8/7",
+      "-4/7",
+      "-2/7"
+    ],
+    "energy": "8/7",
+    "zero_sum_perturbations_checked": 49
+  }
+}

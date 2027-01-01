@@ -1,0 +1,11 @@
+{
+  "conjugation_checked": true,
+  "gain": "6/5",
+  "negative_cycle_max_real": "-2/5",
+  "negative_cycle_polynomial": "(5*z + 11)*(25*z**2 + 20*z + 31)/125",
+  "pairs_eigenvalues": "fixed by diagonal decay",
+  "polynomial": "-k12*k23*k31 + (a1 + z)*(a2 + z)*(a3 + z)",
+  "positive_cycle_max_real": "1/5",
+  "positive_cycle_polynomial": "(5*z - 1)*(25*z**2 + 80*z + 91)/125",
+  "unit_status": "normalized linearization; no material implementation"
+}

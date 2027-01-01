@@ -1,0 +1,10 @@
+Execution réelle via stdin Python standard, aucune donnée matérielle.
+T1 entropy increase / C = 0.1823215567939546
+T3 hidden entropy production / k_B = 0.06301338005090412
+generic positive Hessian Schur 4 7/2
+E1 thermal curvature 4 9/2
+E2 0 3/2
+E2 1 2
+E2 2 7/2
+E3 600 1/600 1/600 1/300
+E3 400 1/400 1/1200 1/300

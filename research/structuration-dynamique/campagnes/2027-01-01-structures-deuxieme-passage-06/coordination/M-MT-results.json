@@ -1,0 +1,20 @@
+{
+  "M1_phase_over_pi": "-3/20",
+  "M2_time_ratio": "3/2",
+  "M3_forward_final_energy": "9/50",
+  "M3_sequential_projections": [
+    [
+      "-12/25",
+      "-9/25"
+    ],
+    [
+      "0",
+      "-21/25"
+    ]
+  ],
+  "MT1_work_J_R_8_31446261815324": 1384.505722154514,
+  "MT2_variance_bound_demo": 3,
+  "MT3_entropy": 0.9502705392332347,
+  "MT3_entropy_match_error": 1.1102230246251565e-16,
+  "MT3_entropy_target_parameter": 0.3948904876947592
+}

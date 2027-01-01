@@ -1,0 +1,18 @@
+{
+  "binary_closure_each_size": 8,
+  "budget_size": 7,
+  "domain": "3 binary abstract variables, no physical units",
+  "equivalence_classes_pair_projections": 166,
+  "fixed_points_binary_closure": 166,
+  "full_binary_projections_preimages": 35,
+  "inclusions_verified": 6561,
+  "largest_equivalence_class": 35,
+  "non_binary_reconstructible": 90,
+  "parity_even_size": 4,
+  "parity_odd_size": 4,
+  "surjective_binary_relations": 7,
+  "ternary_relations": 256,
+  "tree_locally_consistent_pairs": 100,
+  "triangle_cases": 343,
+  "triangle_globally_empty": 4
+}

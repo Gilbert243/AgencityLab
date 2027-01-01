@@ -1,0 +1,45 @@
+{
+  "sympy": "1.14.0",
+  "tests": "all passed",
+  "checks": {
+    "EM1": {
+      "vacuum_normal_jump_surface_charge": "-Eminus*eps + Eplus*eps",
+      "scope": "illustrative jump check; distributional pullback theorem proved in text"
+    },
+    "EM2": {
+      "energy_derivative": "E*V - V**2*gamma/(eps*f)",
+      "chi_zero": "1/2 (both)",
+      "asymptotic_dimensionless_x_chi": "-1 (both)",
+      "chi_at_x3": {
+        "A": "-1",
+        "B": "1/2"
+      }
+    },
+    "EM3": {
+      "U": "Matrix([[3/5, 4/5, 0], [-4/5, 3/5, 0], [0, 0, 1]])",
+      "det_I_minus_D": "0",
+      "u_internal": "Matrix([[-2*x, t]])",
+      "y_external": "-x",
+      "external_power_conserved": true
+    },
+    "ME1": {
+      "det_twisted_form": "1",
+      "X": "Matrix([[px/m, py/m, Bz*e*py/m - Vx, -Bz*e*px/m - Vy]])",
+      "magnetic_work": "0"
+    },
+    "ME2": {
+      "fixed_charge_rigidity": "k",
+      "fixed_voltage_branch_rigidity": "k*(d - 3*q)/(d - q)",
+      "critical_voltage_squared": "8*d**3*k/(27*eA)"
+    },
+    "ME3": {
+      "norm_derivative": "0",
+      "total_energy_derivative": "0",
+      "equal_energy_pure_mode_forces": [
+        "-g*N",
+        "g*N"
+      ],
+      "scope": "example uses h=0 for the two pure states as diagonal uncoupled modes; forces at q=0 independent of h in those pure preparations"
+    }
+  }
+}

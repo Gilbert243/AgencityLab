@@ -1,0 +1,22 @@
+{
+  "T7_1_budget": 7,
+  "T7_2_sequence": "hidden resource prevents composition",
+  "T7_3_distinguishing_word": [
+    1,
+    2,
+    3
+  ],
+  "T7_3_pair_words_checked_length_at_most_6": 361,
+  "T7_4_flow_orders_z": {
+    "XYZ": "30",
+    "XZY": "0",
+    "YXZ": "30",
+    "YZX": "0",
+    "ZXY": "0",
+    "ZYX": "0"
+  },
+  "T7_5_minimal_edges": [
+    "em",
+    "et"
+  ]
+}
