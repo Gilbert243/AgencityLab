@@ -1,0 +1,23 @@
+{
+  "MT1_work_fraction": "3",
+  "MT2_single_checks": 2000,
+  "burst_max_abs_error": 3.3306690738754696e-16,
+  "shared_checks": 2000,
+  "individual_extrema": [
+    0.2838338208091532,
+    0.7161661791908468
+  ],
+  "shared_product_min": 0.1869112681038772,
+  "shared_sum_max": 1.0,
+  "shared_equal": [
+    0.43233235838169376,
+    0.43233235838169376
+  ],
+  "shared_early_late": [
+    0.7161661791908465,
+    0.2838338208091529
+  ],
+  "noncommuting_bath_variances_difference": 0.04760264877251574,
+  "MT3_channel_compositions": 1000,
+  "determinant_max_abs_error": 2.0816681711721685e-16
+}
