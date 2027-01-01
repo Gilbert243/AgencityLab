@@ -1,0 +1,16 @@
+{
+  "local": {
+    "trace": "-1",
+    "det": "1"
+  },
+  "anisotropic": {
+    "trace": "-31/10",
+    "det": "-3/5",
+    "max_real_eigenvalue": 0.18277234511634563
+  },
+  "isotropic": {
+    "trace": "-31/10",
+    "det": "1261/400"
+  },
+  "sample_checks": 220
+}

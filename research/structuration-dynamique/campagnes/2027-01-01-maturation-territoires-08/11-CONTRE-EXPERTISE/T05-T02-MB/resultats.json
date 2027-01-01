@@ -1,0 +1,79 @@
+{
+  "dimension_checks": 125,
+  "mixed_difference": "t^2 h3 (exact)",
+  "effective_resnorm2": "1/4 (exact)",
+  "limit_checks": [
+    {
+      "gamma": "1/5",
+      "t": "1/100",
+      "order": 2,
+      "max_entry_error": 0.007141439053429544
+    },
+    {
+      "gamma": "1/5",
+      "t": "1/100",
+      "order": 4,
+      "max_entry_error": 0.004760601201631077
+    },
+    {
+      "gamma": "1/5",
+      "t": "1/10000",
+      "order": 2,
+      "max_entry_error": 7.142857001020411e-05
+    },
+    {
+      "gamma": "1/5",
+      "t": "1/10000",
+      "order": 4,
+      "max_entry_error": 4.7619046315192776e-05
+    },
+    {
+      "gamma": "1",
+      "t": "1/100",
+      "order": 2,
+      "max_entry_error": 0.0033331666749995834
+    },
+    {
+      "gamma": "1",
+      "t": "1/100",
+      "order": 4,
+      "max_entry_error": 0.003999720007600908
+    },
+    {
+      "gamma": "1",
+      "t": "1/10000",
+      "order": 2,
+      "max_entry_error": 3.333333316666667e-05
+    },
+    {
+      "gamma": "1",
+      "t": "1/10000",
+      "order": 4,
+      "max_entry_error": 3.999999972e-05
+    },
+    {
+      "gamma": "3",
+      "t": "1/100",
+      "order": 2,
+      "max_entry_error": 0.0042852755517211304
+    },
+    {
+      "gamma": "3",
+      "t": "1/100",
+      "order": 4,
+      "max_entry_error": 0.002857054421104815
+    },
+    {
+      "gamma": "3",
+      "t": "1/10000",
+      "order": 2,
+      "max_entry_error": 4.285714241836735e-05
+    },
+    {
+      "gamma": "3",
+      "t": "1/10000",
+      "order": 4,
+      "max_entry_error": 2.8571428482993198e-05
+    }
+  ]
+}

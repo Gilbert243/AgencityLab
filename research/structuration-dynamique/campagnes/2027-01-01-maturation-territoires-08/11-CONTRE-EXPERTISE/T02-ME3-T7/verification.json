@@ -1,0 +1,10 @@
+{
+  "marginal_equalities_by_length": 16,
+  "path_equal_probability": [
+    "1",
+    "1/2"
+  ],
+  "affine_word_evaluations": 25039,
+  "representative_shift_checks": 201,
+  "obstruction": "r1-r0=2 invariant"
+}

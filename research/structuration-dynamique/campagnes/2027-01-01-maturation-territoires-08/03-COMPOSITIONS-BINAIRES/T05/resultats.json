@@ -1,0 +1,22 @@
+{
+  "ME2_K_Ax": "Matrix([[1/5, 0], [0, 3/4]])",
+  "ME2_K_Ay": "Matrix([[-3, 0], [0, 19/20]])",
+  "ME2_unstable_rates": {
+    "1": 0.7429592021663147,
+    "10": 0.21658309709478124,
+    "100": 0.028847050508547772
+  },
+  "ME2_Woodbury_example": "exact PASS",
+  "ME3_X_then_Z": [
+    1,
+    0,
+    0
+  ],
+  "ME3_Z_then_X": [
+    0,
+    -1,
+    0
+  ],
+  "ME3_unitarity": "exact PASS",
+  "scope": "symbolic and numerical arithmetic only"
+}

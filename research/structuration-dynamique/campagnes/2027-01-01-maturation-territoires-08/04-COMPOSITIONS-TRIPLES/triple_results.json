@@ -1,0 +1,47 @@
+{
+  "boolean_exact_partition_checks_n3": 640,
+  "min_colors_histogram_n3": {
+    "1": 38,
+    "2": 54,
+    "3": 36
+  },
+  "random_n4_checks": 1500,
+  "incompatible_min_cost": {
+    "exact": 9,
+    "projected": 0
+  },
+  "refinement": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "mixed_difference_checks": 60,
+  "monotone_boolean_functions_n4": 168,
+  "min_path_cut_checks": 2688,
+  "stabilizer_checks": 48,
+  "regularization_checks": 90,
+  "max_spectral_norm_error": 2.9800747439910626e-05,
+  "higher_order_values_t_0_01": [
+    "100/101",
+    "1/2",
+    "1/101"
+  ],
+  "signed_K4_orbits": 8,
+  "signed_K4_each_orbit": 8,
+  "cyclic_Hurwitz_checks": 108
+}

@@ -1,0 +1,137 @@
+{
+  "sympy": "1.14.0",
+  "numpy": "2.3.5",
+  "checks": "all passed",
+  "results": {
+    "Gram_counterexample": {
+      "Gram": "delta**2*(delta - 2 - 2*I)*(delta - 2 + 2*I)/((delta - 2*I)*(delta + 2*I))",
+      "MB_limit": "1/(2*gamma + 1)",
+      "output_limits": [
+        "(-2 + 2*I)*(-1/4 + I/4)",
+        "(-2 - 2*I)*(-1/4 - I/4)"
+      ],
+      "distance": "2"
+    },
+    "finite_horizon_norm": [
+      {
+        "delta": 0.1,
+        "N": 8,
+        "norm": 0.4509775838189522,
+        "bound": 0.7090189476507947
+      },
+      {
+        "delta": 0.1,
+        "N": 20,
+        "norm": 1.3055659512490025,
+        "bound": 2
+      },
+      {
+        "delta": 0.1,
+        "N": 64,
+        "norm": 1.951952124316613,
+        "bound": 2
+      },
+      {
+        "delta": 0.01,
+        "N": 8,
+        "norm": 0.006909984715853287,
+        "bound": 0.010706330962361219
+      },
+      {
+        "delta": 0.01,
+        "N": 20,
+        "norm": 0.04033672893617865,
+        "bound": 0.06709904545942269
+      },
+      {
+        "delta": 0.01,
+        "N": 64,
+        "norm": 0.31251571068740647,
+        "bound": 0.5357944506213038
+      },
+      {
+        "delta": 0.001,
+        "N": 8,
+        "norm": 7.189475742550152e-05,
+        "bound": 0.00011149704410216317
+      },
+      {
+        "delta": 0.001,
+        "N": 20,
+        "norm": 0.00044914322465208864,
+        "bound": 0.0007505622986692472
+      },
+      {
+        "delta": 0.001,
+        "N": 64,
+        "norm": 0.004481513826954126,
+        "bound": 0.007734321619453115
+      }
+    ],
+    "fixed_energy_duration": {
+      "tau": 2.0,
+      "integral_limit": 1.2693235720412879,
+      "cases": [
+        {
+          "delta": 0.01,
+          "N": 200,
+          "input_energy": 1.0,
+          "squared_output_difference": 1.271657082489723
+        },
+        {
+          "delta": 0.001,
+          "N": 2000,
+          "input_energy": 1.0,
+          "squared_output_difference": 1.2695594268473422
+        },
+        {
+          "delta": 0.0001,
+          "N": 20000,
+          "input_energy": 1.0,
+          "squared_output_difference": 1.2693471825468678
+        }
+      ]
+    },
+    "ME2_slow_mode": {
+      "derivative": "-N**2*k/(C**2*R + D*N**2)",
+      "cases": [
+        {
+          "delta": 0.1,
+          "kappa": -1,
+          "pole": 0.0020023993516725155,
+          "first_order": 0.0020000000000000005
+        },
+        {
+          "delta": 0.1,
+          "kappa": 1,
+          "pole": -0.0019975993683124483,
+          "first_order": -0.0020000000000000005
+        },
+        {
+          "delta": 0.01,
+          "kappa": -1,
+          "pole": 2.000023999940212e-05,
+          "first_order": 2e-05
+        },
+        {
+          "delta": 0.01,
+          "kappa": 1,
+          "pole": -1.9999759999313468e-05,
+          "first_order": -2e-05
+        },
+        {
+          "delta": 0.001,
+          "kappa": -1,
+          "pole": 2.0000002402795494e-07,
+          "first_order": 2e-07
+        },
+        {
+          "delta": 0.001,
+          "kappa": 1,
+          "pole": -1.9999997602795485e-07,
+          "first_order": -2e-07
+        }
+      ]
+    }
+  }
+}
