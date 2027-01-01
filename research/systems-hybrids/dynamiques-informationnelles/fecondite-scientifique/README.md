@@ -1,0 +1,16 @@
+# Fécondité scientifique de l'agencité — exploration fondamentale et multidisciplinaire
+Direction scientifique : Ir Gilbert BEMWIZ. 2027-01-01.
+
+## Maturation initiale
+Continuité : décision de déclassement 07, commit de52978124500692f31883933c1b95313dc4ba08 ; équations canoniques main consultées. Ne pas multiplier les conséquences internes. Distinguer concept causal, grandeur et estimation sur Ieff. b résulte de Iint, Ipot et Icaus ; ne pas assimiler b à Icaus.
+
+Trois terrains présélectionnés, sans prétention à une revue exhaustive :
+1. Transitions physiques : https://doi.org/10.1098/rsif.2012.0125 ; https://esd.copernicus.org/articles/15/1117/2024/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10692136/. Limites : fausses alertes, généralisation, biais rétrospectif. Tester prédiction prospective d'événements indépendants de b, incluant transitions sans ralentissement critique et témoins sans transition.
+2. Matière active : https://doi.org/10.1146/annurev-conmatphys-031720-032419. Comparer aux paramètres d'ordre, spectres, corrélations, irréversibilité et production d'entropie. Cible : organisation collective ou réponse à perturbation indépendante de b, pas le signe de b.
+3. Rupture : https://doi.org/10.1002/2017GL074677 ; https://doi.org/10.1038/s41467-025-64542-4 ; https://doi.org/10.1038/s43247-025-02200-9. Cible : temps avant rupture et transfert entre expériences. Comparer statistiques acoustiques et modèles modernes ; vérifier calibration physique et disponibilité des données avant exécution.
+
+## Contrat discriminant
+Un descripteur déterministe b calculé sur une histoire H ne peut apporter d'information conditionnelle supplémentaire sur une cible Y lorsque H est déjà intégralement connue : I(Y;b|H)=0, sous paramètres fixés ou inclus dans H. Cela ne réfute pas le concept causal ; cela borne les prétentions de l'estimateur. La valeur possible est une représentation compacte, une meilleure généralisation, un moindre coût ou une intervention validée. Comparer à observations, durée, paramètres et budgets identiques. Inclure descripteurs classiques, composantes de calcul, modèles sur histoire brute et témoins négatifs. Aucun réglage sur test. Dérivées causales ou latence explicitement comptée. Comparer par expériences indépendantes, non par fenêtres aléatoires chevauchantes. Critères provisoires à préenregistrer avant données : amélioration relative de perte >=10% ou réduction de données/calcul >=2 à performance comparable, avec incertitude et transfert ; seuils opérationnels, pas lois physiques. Pour explication, exiger prédiction nouvelle indépendante et intervention discriminante. Pour réalisation, comparer politiques sous mêmes contraintes et coûts complets.
+
+## Décision
+Priorité initiale : transitions physiques, puis matière active ; rupture conditionnée à données calibrées. Ne pas annoncer de résultat empirique : aucune donnée externe téléchargée, aucune expérience exécutée, aucun agent externe mobilisé. Revue ciblée seulement. Les cinq axes historiques deviennent des questions transversales. Suspendre une piste si b ne surpasse pas les comparateurs pertinents ou si le gain vient seulement d'une fuite temporelle ou d'une calibration opportuniste. Ne pas modifier la théorie pour obtenir un résultat favorable.
