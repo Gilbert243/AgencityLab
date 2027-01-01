@@ -1,0 +1,3 @@
+A: 256 relations checked; even/odd same pair projections, 4/4 disjoint; join size 8; 4 singleton rectangles; inconsistent pair cover no global assignment.
+B: 27 rational tuples, exactly 3 diagonal stabilizers; power per port preserved even for nonzero individual power.
+C: 49 exact rank/projector cases; 100 rational scales per approach; distinct constant path projectors (ranks 1/1), origin rank 2.
