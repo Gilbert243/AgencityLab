@@ -1,0 +1,22 @@
+{'train': 2111, 'validation': 713, 'test': 897, 'runs': 21, 'dt': 0.025, 'w': 0.25, 'tau': np.float64(0.09631328426437347), 'aref': 0.091, 'pc': 'unknown; beta only', 'horizon': 0.25, 'history': 0.6, 'seed': 123}
+      encoder  payload_bits model      split                           target   n      MAE
+   state_only             0 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.365316
+   state_only             0 trees test_total               tip_displacement_m 897 0.045959
+  beta_16bits            16 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.370940
+  beta_16bits            16 trees test_total               tip_displacement_m 897 0.046218
+motion_16bits            16 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.370261
+motion_16bits            16 trees test_total               tip_displacement_m 897 0.046203
+   PCA_16bits            16 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.369591
+   PCA_16bits            16 trees test_total               tip_displacement_m 897 0.045769
+   PLS_16bits            16 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.367812
+   PLS_16bits            16 trees test_total               tip_displacement_m 897 0.045775
+   PCA_32bits            32 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.370173
+   PCA_32bits            32 trees test_total               tip_displacement_m 897 0.045288
+   PLS_32bits            32 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.369030
+   PLS_32bits            32 trees test_total               tip_displacement_m 897 0.045242
+   PCA_64bits            64 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.370562
+   PCA_64bits            64 trees test_total               tip_displacement_m 897 0.044720
+   PLS_64bits            64 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.370062
+   PLS_64bits            64 trees test_total               tip_displacement_m 897 0.044888
+  raw_400bits           400 trees test_total tip_specific_kinetic_proxy_m2_s2 897 0.384332
+  raw_400bits           400 trees test_total               tip_displacement_m 897 0.043932

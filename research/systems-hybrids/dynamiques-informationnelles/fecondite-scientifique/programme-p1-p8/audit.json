@@ -1,0 +1,19 @@
+{
+  "input_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "n": 10386,
+  "train": 1386,
+  "validation": 396,
+  "test": 8604,
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "target_horizon_s": 10,
+  "history_s": 6,
+  "base_sample_s": 0.5,
+  "b_delay_s": 0.5,
+  "payload_bits_per_coordinate": 8,
+  "context": "9 current macro variables, identical access",
+  "test_experiments": [
+    "graine_1901",
+    "graine_901"
+  ]
+}

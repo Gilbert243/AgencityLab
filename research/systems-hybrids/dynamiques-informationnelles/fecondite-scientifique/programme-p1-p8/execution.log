@@ -1,0 +1,22 @@
+{'input_sha256': '6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2', 'n': 10386, 'train': 1386, 'validation': 396, 'test': 8604, 'sklearn': '1.8.0', 'numpy': '2.3.5', 'target_horizon_s': 10, 'history_s': 6, 'base_sample_s': 0.5, 'b_delay_s': 0.5, 'payload_bits_per_coordinate': 8, 'context': '9 current macro variables, identical access', 'test_experiments': ['graine_1901', 'graine_901']}
+      encoder  payload_bits model      split           target    n        MAE
+ context_only             0 trees test_total    battery_net_J 8604 214.288037
+ context_only             0 trees test_total internal_delta_J 8604 331.557519
+     b_16bits            16 trees test_total    battery_net_J 8604 217.010759
+     b_16bits            16 trees test_total internal_delta_J 8604 340.715880
+motion_16bits            16 trees test_total    battery_net_J 8604 215.059743
+motion_16bits            16 trees test_total internal_delta_J 8604 328.543519
+   PCA_16bits            16 trees test_total    battery_net_J 8604 218.204294
+   PCA_16bits            16 trees test_total internal_delta_J 8604 345.985188
+   PLS_16bits            16 trees test_total    battery_net_J 8604 212.349111
+   PLS_16bits            16 trees test_total internal_delta_J 8604 337.303840
+   PCA_32bits            32 trees test_total    battery_net_J 8604 214.069959
+   PCA_32bits            32 trees test_total internal_delta_J 8604 337.456328
+   PLS_32bits            32 trees test_total    battery_net_J 8604 212.200175
+   PLS_32bits            32 trees test_total internal_delta_J 8604 331.573197
+   PCA_64bits            64 trees test_total    battery_net_J 8604 212.007781
+   PCA_64bits            64 trees test_total internal_delta_J 8604 334.337788
+   PLS_64bits            64 trees test_total    battery_net_J 8604 212.763007
+   PLS_64bits            64 trees test_total internal_delta_J 8604 329.005621
+  raw_312bits           312 trees test_total    battery_net_J 8604 219.132368
+  raw_312bits           312 trees test_total internal_delta_J 8604 341.811388

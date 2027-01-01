@@ -1,0 +1,22 @@
+{'exclude_long': True, 'input_sha256': '6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2', 'n': 8655, 'train': 1155, 'validation': 330, 'test': 7170, 'sklearn': '1.8.0', 'numpy': '2.3.5', 'target_horizon_s': 10, 'history_s': 6, 'base_sample_s': 0.5, 'b_delay_s': 0.5, 'payload_bits_per_coordinate': 8, 'context': '9 current macro variables, identical access', 'test_experiments': ['graine_1901', 'graine_901']}
+      encoder  payload_bits model      split           target    n        MAE
+ context_only             0 trees test_total    battery_net_J 7170 226.316039
+ context_only             0 trees test_total internal_delta_J 7170 347.095592
+     b_16bits            16 trees test_total    battery_net_J 7170 223.040074
+     b_16bits            16 trees test_total internal_delta_J 7170 350.024502
+motion_16bits            16 trees test_total    battery_net_J 7170 216.078984
+motion_16bits            16 trees test_total internal_delta_J 7170 335.328360
+   PCA_16bits            16 trees test_total    battery_net_J 7170 220.714989
+   PCA_16bits            16 trees test_total internal_delta_J 7170 349.175969
+   PLS_16bits            16 trees test_total    battery_net_J 7170 216.830619
+   PLS_16bits            16 trees test_total internal_delta_J 7170 337.636546
+   PCA_32bits            32 trees test_total    battery_net_J 7170 216.684037
+   PCA_32bits            32 trees test_total internal_delta_J 7170 340.664748
+   PLS_32bits            32 trees test_total    battery_net_J 7170 221.602089
+   PLS_32bits            32 trees test_total internal_delta_J 7170 346.925584
+   PCA_64bits            64 trees test_total    battery_net_J 7170 218.734461
+   PCA_64bits            64 trees test_total internal_delta_J 7170 343.049785
+   PLS_64bits            64 trees test_total    battery_net_J 7170 220.584626
+   PLS_64bits            64 trees test_total internal_delta_J 7170 344.479105
+  raw_312bits           312 trees test_total    battery_net_J 7170 222.632652
+  raw_312bits           312 trees test_total internal_delta_J 7170 344.485580

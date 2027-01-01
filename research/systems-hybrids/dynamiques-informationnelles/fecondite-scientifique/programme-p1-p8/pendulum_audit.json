@@ -1,0 +1,14 @@
+{
+  "train": 2111,
+  "validation": 713,
+  "test": 897,
+  "runs": 21,
+  "dt": 0.025,
+  "w": 0.25,
+  "tau": 0.09631328426437347,
+  "aref": 0.091,
+  "pc": "unknown; beta only",
+  "horizon": 0.25,
+  "history": 0.6,
+  "seed": 123
+}
