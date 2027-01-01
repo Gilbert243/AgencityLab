@@ -1,0 +1,8 @@
+# Décision scientifique — 1 janvier 2027
+Direction scientifique : Ir Gilbert BEMWIZ.
+
+L'investigation 07 est consolidée comme complément mathématique interne, de portée physique limitée. Conserver le rapport, les preuves, le code et les données au commit 6506fa8600710caa4c36ef13130d53379fec901a. Les résultats de composition, bornes, invariances et seuils découlent du descripteur existant et de la mécanique classique. Ils ne démontrent ni une loi naturelle indépendante, ni un pouvoir explicatif ou prédictif supplémentaire. Ne pas les promouvoir comme contributions majeures. Suspendre la multiplication de conséquences de la formule de b.
+
+Nouvelle orientation : partir de phénomènes physiques et d'insuffisances précises des connaissances existantes, puis examiner si b, traité comme grandeur parmi les autres, permet une explication, une prédiction falsifiable, une réduction de mesure ou une intervention utile. Respecter la distinction entre agencité causale et estimation à partir de Ieff ; b n'est pas Icaus ni une force ajoutée. Comparer aux meilleurs descripteurs classiques, à information et ressources comparables. Une relation algébrique dérivée de la définition n'est pas une preuve indépendante. Ne pas inventer de couplage physique, de bilan conservatif ou de validation expérimentale. Réserver les nouvelles investigations aux conséquences substantielles et suspendre les pistes sans bénéfice démontrable.
+
+Les cinq axes restent ouverts comme questions physiques, non comme programme de dérivation interne. Aucune nouvelle expérience ni qualification internationale n'est revendiquée dans cette décision.
