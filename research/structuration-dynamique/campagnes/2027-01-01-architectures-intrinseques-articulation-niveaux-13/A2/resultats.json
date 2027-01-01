@@ -1,0 +1,66 @@
+{
+  "families": 512,
+  "partition_policy_checks": 2560,
+  "cover_min_checks": 512,
+  "no_cover": 169,
+  "pairwise_not_joint": 6,
+  "physical_histories": [
+    {
+      "external": -1,
+      "operation": -1,
+      "mechanical_velocity": -2,
+      "mechanical_work_J": 1.5,
+      "thermal_temperature_K": 298,
+      "thermal_entropy_steps_J_per_K": [
+        0.00010937459655436686,
+        9.818897678699106e-05
+      ],
+      "capacitor_charge_C": -2,
+      "capacitor_stored_energy_J": 2.0,
+      "success": false
+    },
+    {
+      "external": -1,
+      "operation": 1,
+      "mechanical_velocity": 0,
+      "mechanical_work_J": -0.5,
+      "thermal_temperature_K": 300,
+      "thermal_entropy_steps_J_per_K": [
+        0.00010937459655436686,
+        0.00011309481390172705
+      ],
+      "capacitor_charge_C": 0,
+      "capacitor_stored_energy_J": 0.0,
+      "success": true
+    },
+    {
+      "external": 1,
+      "operation": -1,
+      "mechanical_velocity": 0,
+      "mechanical_work_J": -0.5,
+      "thermal_temperature_K": 300,
+      "thermal_entropy_steps_J_per_K": [
+        0.00010198364106184243,
+        0.00012048576939427446
+      ],
+      "capacitor_charge_C": 0,
+      "capacitor_stored_energy_J": 0.0,
+      "success": true
+    },
+    {
+      "external": 1,
+      "operation": 1,
+      "mechanical_velocity": 2,
+      "mechanical_work_J": 1.5,
+      "thermal_temperature_K": 302,
+      "thermal_entropy_steps_J_per_K": [
+        0.00010198364106184243,
+        9.094617438091743e-05
+      ],
+      "capacitor_charge_C": 2,
+      "capacitor_stored_energy_J": 2.0,
+      "success": false
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,105 @@
+{
+  "rank_checks": 19683,
+  "codimension_histogram": {
+    "1": 4624,
+    "0": 15059
+  },
+  "reciprocal_cases": [
+    {
+      "alpha": -1,
+      "beta": -1,
+      "gamma": -1,
+      "product": -1,
+      "determinant": "16",
+      "thermal": "1/2",
+      "electric": "1/2",
+      "stiffness": "2",
+      "stored_energy": "1",
+      "pair_relaxed": "8/3"
+    },
+    {
+      "alpha": -1,
+      "beta": -1,
+      "gamma": 1,
+      "product": 1,
+      "determinant": "20",
+      "thermal": "1/4",
+      "electric": "1/4",
+      "stiffness": "5/2",
+      "stored_energy": "5/4",
+      "pair_relaxed": "8/3"
+    },
+    {
+      "alpha": -1,
+      "beta": 1,
+      "gamma": -1,
+      "product": 1,
+      "determinant": "20",
+      "thermal": "1/4",
+      "electric": "-1/4",
+      "stiffness": "5/2",
+      "stored_energy": "5/4",
+      "pair_relaxed": "8/3"
+    },
+    {
+      "alpha": -1,
+      "beta": 1,
+      "gamma": 1,
+      "product": -1,
+      "determinant": "16",
+      "thermal": "1/2",
+      "electric": "-1/2",
+      "stiffness": "2",
+      "stored_energy": "1",
+      "pair_relaxed": "8/3"
+    },
+    {
+      "alpha": 1,
+      "beta": -1,
+      "gamma": -1,
+      "product": 1,
+      "determinant": "20",
+      "thermal": "-1/4",
+      "electric": "1/4",
+      "stiffness": "5/2",
+      "stored_energy": "5/4",
+      "pair_relaxed": "8/3"
+    },
+    {
+      "alpha": 1,
+      "beta": -1,
+      "gamma": 1,
+      "product": -1,
+      "determinant": "16",
+      "thermal": "-1/2",
+      "electric": "1/2",
+      "stiffness": "2",
+      "stored_energy": "1",
+      "pair_relaxed": "8/3"
+    },
+    {
+      "alpha": 1,
+      "beta": 1,
+      "gamma": -1,
+      "product": -1,
+      "determinant": "16",
+      "thermal": "-1/2",
+      "electric": "-1/2",
+      "stiffness": "2",
+      "stored_energy": "1",
+      "pair_relaxed": "8/3"
+    },
+    {
+      "alpha": 1,
+      "beta": 1,
+      "gamma": 1,
+      "product": 1,
+      "determinant": "20",
+      "thermal": "-1/4",
+      "electric": "-1/4",
+      "stiffness": "5/2",
+      "stored_energy": "5/4",
+      "pair_relaxed": "8/3"
+    }
+  ]
+}

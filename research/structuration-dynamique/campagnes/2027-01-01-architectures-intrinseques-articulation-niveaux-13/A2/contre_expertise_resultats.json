@@ -1,0 +1,39 @@
+{
+  "rank_without_adaptation": 4,
+  "rank_aug_without_adaptation": 4,
+  "rank_adapted": 4,
+  "rank_aug_adapted": 5,
+  "codim_free": 0,
+  "codim_adapted": 1,
+  "gram_global": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "late_gram_A": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "late_gram_C": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "status": "PASS"
+}

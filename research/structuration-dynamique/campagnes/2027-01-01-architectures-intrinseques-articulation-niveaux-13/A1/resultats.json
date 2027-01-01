@@ -1,0 +1,31 @@
+{
+  "fixed_context_observable_rank": 2,
+  "switched_rank": 3,
+  "switch_A_temperature": [
+    "3025/8",
+    "375"
+  ],
+  "difference_K": "25/8",
+  "late_selector_output_table_K": [
+    [
+      "775/2",
+      "375",
+      "375"
+    ],
+    [
+      "375",
+      "775/2",
+      "375"
+    ],
+    [
+      "375",
+      "375",
+      "775/2"
+    ]
+  ],
+  "late_selector_alphabet_early_context": 2,
+  "late_context": 3,
+  "tables_checked": 496,
+  "strict_context_advantage": 48,
+  "degenerate": 100
+}

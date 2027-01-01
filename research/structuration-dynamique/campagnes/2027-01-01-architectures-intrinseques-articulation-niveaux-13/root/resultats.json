@@ -1,0 +1,17 @@
+{
+  "initial_hidden_memory_outputs": [
+    "0",
+    "1"
+  ],
+  "mechanical_initial_accelerations": [
+    "-1",
+    "-1/2"
+  ],
+  "rank_cases": 81,
+  "same_effective_motion_different_k": [
+    3,
+    3
+  ],
+  "similarity_cases": 100,
+  "status": "PASS"
+}
