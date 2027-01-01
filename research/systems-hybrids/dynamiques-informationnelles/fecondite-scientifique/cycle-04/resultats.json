@@ -1,0 +1,135 @@
+{
+  "mechanical": {
+    "m": 1,
+    "F": 2,
+    "t": 1,
+    "position_abs": 1,
+    "velocity_abs": 2,
+    "K": 2,
+    "W": 2
+  },
+  "electrical": {
+    "V": 2,
+    "R": 1,
+    "C": 1,
+    "t": 1,
+    "charge_abs": 1.2642411176571153,
+    "stored": 0.7991528017874561,
+    "work": 2.5284822353142307,
+    "joule": 1.7293294335267746
+  },
+  "thermal": {
+    "T_hot": 350,
+    "T_cold": 300,
+    "G": 0.04,
+    "t": 1,
+    "Q": 2,
+    "entropy": 0.0009523809523809528
+  },
+  "interventions": [
+    {
+      "mode": "direct",
+      "I_C_R": 1,
+      "I_C_R_given_Z": 1,
+      "paired_switch_fraction": 1
+    },
+    {
+      "mode": "common_source",
+      "I_C_R": 0,
+      "I_C_R_given_Z": 0,
+      "paired_switch_fraction": 0
+    },
+    {
+      "mode": "xor",
+      "I_C_R": 0,
+      "I_C_R_given_Z": 1,
+      "paired_switch_fraction": 1
+    }
+  ],
+  "rows": [
+    {
+      "mode": "direct",
+      "z": 0,
+      "c": 0,
+      "r": 0,
+      "p": 0.25
+    },
+    {
+      "mode": "direct",
+      "z": 0,
+      "c": 1,
+      "r": 1,
+      "p": 0.25
+    },
+    {
+      "mode": "direct",
+      "z": 1,
+      "c": 0,
+      "r": 0,
+      "p": 0.25
+    },
+    {
+      "mode": "direct",
+      "z": 1,
+      "c": 1,
+      "r": 1,
+      "p": 0.25
+    },
+    {
+      "mode": "common_source",
+      "z": 0,
+      "c": 0,
+      "r": 0,
+      "p": 0.25
+    },
+    {
+      "mode": "common_source",
+      "z": 0,
+      "c": 1,
+      "r": 0,
+      "p": 0.25
+    },
+    {
+      "mode": "common_source",
+      "z": 1,
+      "c": 0,
+      "r": 1,
+      "p": 0.25
+    },
+    {
+      "mode": "common_source",
+      "z": 1,
+      "c": 1,
+      "r": 1,
+      "p": 0.25
+    },
+    {
+      "mode": "xor",
+      "z": 0,
+      "c": 0,
+      "r": 0,
+      "p": 0.25
+    },
+    {
+      "mode": "xor",
+      "z": 0,
+      "c": 1,
+      "r": 1,
+      "p": 0.25
+    },
+    {
+      "mode": "xor",
+      "z": 1,
+      "c": 0,
+      "r": 1,
+      "p": 0.25
+    },
+    {
+      "mode": "xor",
+      "z": 1,
+      "c": 1,
+      "r": 0,
+      "p": 0.25
+    }
+  ]
+}
