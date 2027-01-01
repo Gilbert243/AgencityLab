@@ -1,0 +1,26 @@
+{
+  "systems": 500,
+  "unseen_tasks": 50000,
+  "seed": 20270101,
+  "probe_rank": 6,
+  "noise": "independent relative Gaussian sd=1% on six work readings, synthetic",
+  "methods": {
+    "six_probes_exact": {
+      "median_relative_error": 1.422122593534361e-16,
+      "p95_relative_error": 4.0658806397601996e-16,
+      "maximum_relative_error": 9.648280787063226e-16
+    },
+    "three_axis_probes_diagonal_assumption": {
+      "median_relative_error": 0.06670534591512323,
+      "p95_relative_error": 0.2896757580104214,
+      "maximum_relative_error": 1.3623121931887787
+    },
+    "six_probes_with_noise": {
+      "median_relative_error": 0.008121060695565506,
+      "p95_relative_error": 0.027303298178368376,
+      "maximum_relative_error": 0.0916869200353231
+    }
+  },
+  "misclassified_budget_2J_three_axes": 4777,
+  "misclassified_budget_2J_six_noisy": 500
+}

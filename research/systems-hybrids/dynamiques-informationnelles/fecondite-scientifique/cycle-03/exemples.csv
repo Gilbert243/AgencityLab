@@ -1,0 +1,6 @@
+task,cost_A_J,cost_B_J,feasible_A,feasible_B
+x,2.5,2.5,False,False
+y,2.5,2.5,False,False
+z,2.5,2.5,False,False
+x+y,3.4999999999999996,1.4999999999999996,False,True
+x-y,1.4999999999999996,3.4999999999999996,True,False
