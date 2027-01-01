@@ -1,0 +1,18 @@
+{
+  "symbolic_energy_and_entropy": "PASS",
+  "quadratic_moment_span_rank": 3,
+  "noncommuting_power_W": [
+    6,
+    2
+  ],
+  "same_total_hidden_energy_initial_temperature_rates_K_per_s": [
+    0.1,
+    0.2
+  ],
+  "ode_points_per_run": 401,
+  "ode_full_reduced_max_abs_coordinate_difference": 2.2699842006090876e-11,
+  "closed_energy_max_residual_J": 1.4446488449948447e-10,
+  "same_initial_energy_distinct_allocation_max_T_gap_K": 0.01249498855162301,
+  "same_initial_energy_distinct_allocation_max_q_gap_m_model": 1.7637547473192683e-05,
+  "scope": "concentrated illustrative model integration, no experimental data"
+}

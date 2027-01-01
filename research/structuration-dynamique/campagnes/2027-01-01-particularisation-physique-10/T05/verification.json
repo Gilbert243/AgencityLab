@@ -1,0 +1,16 @@
+{
+  "dc_stiffness": "2/3",
+  "stiffness_R_3_4": [
+    "4/3",
+    "2/3"
+  ],
+  "stiffness_R_3": [
+    "98/51",
+    "16/51"
+  ],
+  "cycle_loss_ratio": "17/8",
+  "symmetric_equivariance_and_balance_exact_cases": 1728,
+  "selective_delta_N_dot": "-2",
+  "selective_delta_F_dot": "-1",
+  "status": "analytic witnesses and exact rational checks; no material experiment"
+}
