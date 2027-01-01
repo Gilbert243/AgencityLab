@@ -1,0 +1,15 @@
+# RM-009 — Sélection des relations sans variables internes explicites
+Direction scientifique : Ir Gilbert BEMWIZ. Suite de RM-008 (9ec3b7147b759914ceaa62bd8fb3eddbc14d16af).
+Critère utilisateur : résultats affichés avec b, |b|, Delta b, éventuellement Theta, et grandeurs/constantes physiques classiques. Ne pas afficher les intermédiaires CRM, M,O,S,J,D,W,F,fenêtre ou temps de référence à la place d'une relation physique. Ne pas confondre élimination symbolique et suppression de dépendances.
+
+## A. Combinaisons fondamentales sans calibration
+Gb/c^5 et hbar*b/(m²c^4) sont des nombres complexes sans dimension, avec identité Gb/c^5=[Gm²/(hbar c)]*[hbar b/(m²c^4)]. Même pour Delta b. Pour b!=0, sqrt(hbar |b|) (énergie), sqrt(hbar |b|)/c² (masse), sqrt(|b|/hbar) (fréquence angulaire), sqrt(hbar/|b|) (temps) et c sqrt(hbar/|b|) (longueur). Ce sont des échelles dimensionnelles, pas des valeurs physiques mesurées ni relation de quantification. Pas de borne universelle de Planck postulée.
+## B. Contrainte gravitationnelle sans intermédiaires affichés
+Masse test m autour d'une masse centrale fixe Mstar, radial, Newton, r>0, v=rdot. Fixer un rayon physique de référence R>0 indépendant de t ; par exemple rayon du corps central si approprié. Calibration de RM-008 : tau=sqrt(R³/(G Mstar)), Pc=m(G Mstar)^(3/2)/(2 R^(5/2)). Ce n'est pas une conséquence de Newton; la réduction est conditionnelle à ce choix. 
+Pour b!=0, le rapport énergétique dynamique est borné d'après RM-007 par [(e+sqrt(2))exp(|b|/Pc)-e]^2. Remplacer intégralement Pc et les coefficients mécaniques donne :
+R v²/(G Mstar)+(R/r)^4 + R v²/(G Mstar)*(R/r)^4*(1+2(R/r)^3)^2 <= [(e+sqrt(2))*exp(2 R^(5/2)|b|/(m(G Mstar)^(3/2)))-e]^2.
+En supprimant le dernier terme non négatif : R v²/(G Mstar)+(R/r)^4 <= le même membre de droite.
+Cette inégalité a seulement b, m, Mstar, R, r, v, G. Elle n'est applicable que si b!=0, métrique RM-002, calibration ci-dessus et régime newtonien radial. Elle est une borne dérivée du descripteur, pas une loi indépendante. Elle n'établit ni originalité ni pouvoir prédictif.
+## C. Non-élimination physique
+La mémoire temporelle et la calibration ne sont pas des inconnues algébriques que l'on peut éliminer pour donner une loi universelle de b à partir de l'état mécanique instantané. Même si deux états instantanés identiques ont des histoires différentes, la corrélation peut différer. RM-007 donne un cas b=0 à énergie arbitrairement élevée sous références fixes, donc aucune borne universelle Ec<=f(|b|) incluant zéro avec f(0) fini. Ne pas proposer une égalité b=f(m,v,c,G,hbar) générale sans nouvelle hypothèse testable. Les réductions relativistes RM-008 gardent des dépendances internes ; pas de relation relativiste autonome justifiée.
+Statut : réécritures analytiques et bornes sous hypothèses explicites ; aucune mesure ni qualification d'originalité. Main inchangée.
