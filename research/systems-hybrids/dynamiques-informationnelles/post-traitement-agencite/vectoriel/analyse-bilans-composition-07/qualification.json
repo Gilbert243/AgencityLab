@@ -1,0 +1,78 @@
+{
+  "composition_cases": 90,
+  "paired_cases": 45,
+  "strict_sign_reversals": 14,
+  "max_error": 1.779165514962396e-15,
+  "com_cases": 24,
+  "matched_cases": 8,
+  "matched_example": [
+    {
+      "h": 0.0125,
+      "ks": "[0, 3, 3]",
+      "K_J": 2.9400000000000004,
+      "E_p_J": 2.9400000000000004,
+      "sum_force_N": 82.27393916166412,
+      "sum_force_squared_N2": 3147.7247751647105,
+      "rho": 0.5172195599757735,
+      "b_joint_im": 0.3275261868860448,
+      "b_cont_im": 0.3297247851292927,
+      "b_individual_cont_im": -1.047906588402305,
+      "max_individual_discrete_error": 0.001348757965087266,
+      "joint_cont_error": 0.002198598243247918
+    },
+    {
+      "h": 0.0125,
+      "ks": "[1, 1, 4]",
+      "K_J": 2.9400000000000004,
+      "E_p_J": 2.9400000000000004,
+      "sum_force_N": 82.27393916166412,
+      "sum_force_squared_N2": 3147.7247751647105,
+      "rho": 0.915306408972359,
+      "b_joint_im": -0.36877516419471573,
+      "b_cont_im": -0.36649571821236343,
+      "b_individual_cont_im": -1.047906588402305,
+      "max_individual_discrete_error": 0.002305786290177858,
+      "joint_cont_error": 0.0022794459823523017
+    }
+  ],
+  "example": [
+    {
+      "h": 0.025,
+      "N": 2,
+      "Djoint": 0.9,
+      "mode": "identiques",
+      "individual_b_im": -0.6174355096007628,
+      "joint_b_re": 1.2495157025052835e-17,
+      "joint_b_im": -0.16357444426087922,
+      "expected_joint_im": -0.16357444426087975,
+      "continuous_joint_im": -0.16357444426087975,
+      "rho": 1.0,
+      "rho_cont": 0.9999999999999999,
+      "rho_lower": 1.0,
+      "K_centered_J": 4.859999999999999,
+      "K_physical_discrete_J": 4.860399738704357,
+      "K_physical_cont_J": 4.859999999999999,
+      "Fmax_cont_N": 4.7983135732110345,
+      "error": 5.27503945879647e-16
+    },
+    {
+      "h": 0.025,
+      "N": 2,
+      "Djoint": 0.9,
+      "mode": "heterogenes",
+      "individual_b_im": -0.6174355096007628,
+      "joint_b_re": -2.7715304455178644e-17,
+      "joint_b_im": 0.26161831778188666,
+      "expected_joint_im": 0.26161831778188593,
+      "continuous_joint_im": 0.26204645088852074,
+      "rho": 0.7456220000343041,
+      "rho_cont": 0.745374840201322,
+      "rho_lower": 0.7456012471383447,
+      "K_centered_J": 4.859999999999999,
+      "K_physical_discrete_J": 4.865202526789996,
+      "K_physical_cont_J": 4.859999999999999,
+      "Fmax_cont_N": 23.991567866055174,
+      "error": 7.221769831996529e-16
+    }
+  ]
+}
