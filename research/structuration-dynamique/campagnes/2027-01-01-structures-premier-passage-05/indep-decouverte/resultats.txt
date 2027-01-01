@@ -1,0 +1,6 @@
+oscillator A then B: Matrix([[-1/2], [0]])
+oscillator B then A: Matrix([[-2], [0]])
+thermal A then B: Matrix([[350], [325], [325]])
+thermal B then A: Matrix([[350], [350], [300]])
+thermal entropy difference per heat capacity: 0.005934735519814547
+thermal product eigenvalues: {1: 1, 1/4: 1, 0: 1}

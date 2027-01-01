@@ -1,0 +1,225 @@
+{
+  "status": "exact algebraic verification, classical structures, no new b",
+  "Hdot": "0",
+  "Sdot": "(L**2*g*p**2 + R0*m**2*phi**2*(T0*r*exp((S - a*q)/Cth) + 1))*exp((-S + a*q)/Cth)/(L**2*T0*m**2)",
+  "projection_entropy": {
+    "M": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "p",
+          "Q",
+          "Q*c*exp(-c*q)/C0"
+        ],
+        [
+          "p",
+          "S",
+          "T0*a*exp((S - a*q)/Cth)/Cth"
+        ]
+      ]
+    },
+    "Th": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "S",
+          "q",
+          "a*(L**2*g*p**2 + R0*m**2*phi**2)*exp((-S + a*q)/Cth)/(Cth*L**2*T0*m**2)"
+        ],
+        [
+          "S",
+          "p",
+          "2*g*p*exp((-S + a*q)/Cth)/(T0*m**2)"
+        ],
+        [
+          "S",
+          "phi",
+          "2*R0*phi*(T0*r*exp(S/Cth) + exp(a*q/Cth))*exp(-S/Cth)/(L**2*T0)"
+        ]
+      ]
+    },
+    "EM": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "phi",
+          "q",
+          "R0*T0*a*phi*r*exp(S/Cth - a*q/Cth)/(Cth*L) + Q*c*exp(-c*q)/C0"
+        ],
+        [
+          "phi",
+          "S",
+          "-R0*T0*phi*r*exp((S - a*q)/Cth)/(Cth*L)"
+        ]
+      ]
+    },
+    "M+Th": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "p",
+          "Q",
+          "Q*c*exp(-c*q)/C0"
+        ],
+        [
+          "S",
+          "phi",
+          "2*R0*phi*(T0*r*exp(S/Cth) + exp(a*q/Cth))*exp(-S/Cth)/(L**2*T0)"
+        ]
+      ]
+    },
+    "M+EM": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "p",
+          "S",
+          "T0*a*exp((S - a*q)/Cth)/Cth"
+        ],
+        [
+          "phi",
+          "S",
+          "-R0*T0*phi*r*exp((S - a*q)/Cth)/(Cth*L)"
+        ]
+      ]
+    },
+    "Th+EM": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "S",
+          "q",
+          "a*(L**2*g*p**2 + R0*m**2*phi**2)*exp((-S + a*q)/Cth)/(Cth*L**2*T0*m**2)"
+        ],
+        [
+          "S",
+          "p",
+          "2*g*p*exp((-S + a*q)/Cth)/(T0*m**2)"
+        ],
+        [
+          "phi",
+          "q",
+          "R0*T0*a*phi*r*exp(S/Cth - a*q/Cth)/(Cth*L) + Q*c*exp(-c*q)/C0"
+        ]
+      ]
+    }
+  },
+  "projection_internal_energy": {
+    "M": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "p",
+          "Q",
+          "Q*c*exp(-c*q)/C0"
+        ],
+        [
+          "p",
+          "U",
+          "a/Cth"
+        ]
+      ]
+    },
+    "Th": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "U",
+          "p",
+          "2*g*p/m**2 - U*a/(Cth*m)"
+        ],
+        [
+          "U",
+          "phi",
+          "2*R0*phi*(Cth + U*r)/(Cth*L**2)"
+        ]
+      ]
+    },
+    "EM": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "phi",
+          "q",
+          "Q*c*exp(-c*q)/C0"
+        ],
+        [
+          "phi",
+          "U",
+          "-R0*phi*r/(Cth*L)"
+        ]
+      ]
+    },
+    "M+Th": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "p",
+          "Q",
+          "Q*c*exp(-c*q)/C0"
+        ],
+        [
+          "U",
+          "phi",
+          "2*R0*phi*(Cth + U*r)/(Cth*L**2)"
+        ]
+      ]
+    },
+    "M+EM": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "p",
+          "U",
+          "a/Cth"
+        ],
+        [
+          "phi",
+          "U",
+          "-R0*phi*r/(Cth*L)"
+        ]
+      ]
+    },
+    "Th+EM": {
+      "nonprojectable": true,
+      "witness_derivatives": [
+        [
+          "U",
+          "p",
+          "2*g*p/m**2 - U*a/(Cth*m)"
+        ],
+        [
+          "phi",
+          "q",
+          "Q*c*exp(-c*q)/C0"
+        ]
+      ]
+    }
+  },
+  "one_way_limit": "a=r=0 closes M+EM while heat is produced",
+  "Jacobi_each": [
+    "0",
+    "0",
+    "0"
+  ],
+  "Jacobi_sum": "x + y + z",
+  "oscillator_1_then_2": [
+    "-1/2",
+    "0"
+  ],
+  "oscillator_2_then_1": [
+    "-2",
+    "0"
+  ],
+  "thermal_A_then_B": [
+    "350",
+    "325",
+    "325"
+  ],
+  "thermal_B_then_A": [
+    "350",
+    "350",
+    "300"
+  ],
+  "thermal_entropy_difference_BA_minus_AB_over_C": "log(169/168)"
+}

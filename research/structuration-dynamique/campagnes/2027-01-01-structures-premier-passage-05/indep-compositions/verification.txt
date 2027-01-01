@@ -1,0 +1,9 @@
+Hdot=0: verified
+Sdot=(gamma*v²+R*i²)/T: verified
+F= Matrix([[p/m], [Q**2*Derivative(C(q), q)/(2*C(q)**2) - gamma*p/m - Derivative(U(S, q), q) - Derivative(V(q), q)], [lambda/L], [-Q/C(q) - lambda*R(Derivative(U(S, q), S))/L], [gamma*p**2/(m**2*Derivative(U(S, q), S)) + lambda**2*R(Derivative(U(S, q), S))/(L**2*Derivative(U(S, q), S))]])
+mechanics obstructions: ['Q*Derivative(C(q), q)/C(q)**2', '-Derivative(U(S, q), S, q)']
+EM obstructions: ['Q*Derivative(C(q), q)/C(q)**2 - lambda*Derivative(R(Derivative(U(S, q), S)), Derivative(U(S, q), S))*Derivative(U(S, q), S, q)/L', '-lambda*Derivative(R(Derivative(U(S, q), S)), Derivative(U(S, q), S))*Derivative(U(S, q), (S, 2))/L']
+thermal obstructions: ['(-L**2*gamma*p**2 - lambda**2*m**2*R(Derivative(U(S, q), S)) + lambda**2*m**2*Derivative(R(Derivative(U(S, q), S)), Derivative(U(S, q), S))*Derivative(U(S, q), S))*Derivative(U(S, q), S, q)/(L**2*m**2*Derivative(U(S, q), S)**2)', '2*gamma*p/(m**2*Derivative(U(S, q), S))', '2*lambda*R(Derivative(U(S, q), S))/(L**2*Derivative(U(S, q), S))']
+mechanics+EM obstructions: ['-Derivative(U(S, q), S, q)', '-lambda*Derivative(R(Derivative(U(S, q), S)), Derivative(U(S, q), S))*Derivative(U(S, q), (S, 2))/L']
+mechanics+thermal obstructions: ['Q*Derivative(C(q), q)/C(q)**2', '2*lambda*R(Derivative(U(S, q), S))/(L**2*Derivative(U(S, q), S))']
+EM+thermal obstructions: ['Q*Derivative(C(q), q)/C(q)**2 - lambda*Derivative(R(Derivative(U(S, q), S)), Derivative(U(S, q), S))*Derivative(U(S, q), S, q)/L', '(-L**2*gamma*p**2 - lambda**2*m**2*R(Derivative(U(S, q), S)) + lambda**2*m**2*Derivative(R(Derivative(U(S, q), S)), Derivative(U(S, q), S))*Derivative(U(S, q), S))*Derivative(U(S, q), S, q)/(L**2*m**2*Derivative(U(S, q), S)**2)', '2*gamma*p/(m**2*Derivative(U(S, q), S))']
