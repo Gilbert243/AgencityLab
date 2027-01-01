@@ -1,0 +1,37 @@
+{
+  "linear_single": {
+    "feasible": 54,
+    "constraint_violation": 9,
+    "no_selection": 18,
+    "mean_regret_m_among_feasible": 0.0004909127564353705,
+    "total": 81
+  },
+  "quadratic_single": {
+    "feasible": 75,
+    "constraint_violation": 6,
+    "no_selection": 0,
+    "mean_regret_m_among_feasible": 0.00026737800487056085,
+    "total": 81
+  },
+  "transfer_other_families": {
+    "feasible": 71,
+    "constraint_violation": 10,
+    "no_selection": 0,
+    "mean_regret_m_among_feasible": 0.00018045630584089317,
+    "total": 81
+  },
+  "one_local_mixed_probe": {
+    "feasible": 63,
+    "constraint_violation": 18,
+    "no_selection": 0,
+    "mean_regret_m_among_feasible": 0.00011697162250117516,
+    "total": 81
+  },
+  "mixed_probe_nominal_environment": {
+    "feasible": 63,
+    "constraint_violation": 18,
+    "no_selection": 0,
+    "mean_regret_m_among_feasible": 0.00011699434436834708,
+    "total": 81
+  }
+}
