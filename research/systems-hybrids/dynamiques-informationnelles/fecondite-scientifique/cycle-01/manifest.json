@@ -1,0 +1,44 @@
+{
+  "model_parameters": {
+    "F01": {
+      "train_runs": 240,
+      "validation_runs": 100,
+      "test_runs": 140,
+      "transfer_runs": 140,
+      "seed": 20270101
+    },
+    "F02": {
+      "train_runs": 240,
+      "validation_runs": 100,
+      "test_runs": 140,
+      "transfer_runs": 140,
+      "seed": 20271101
+    },
+    "F03": {
+      "train_runs": 240,
+      "validation_runs": 100,
+      "test_runs": 140,
+      "transfer_runs": 140,
+      "seed": 20272101,
+      "additional_transfer_runs": 140,
+      "additional_transfer_seed": 20272105
+    }
+  },
+  "dt": 0.02,
+  "obs": 0.1,
+  "window": 2.5,
+  "history": 6,
+  "horizon": 5.0,
+  "Aref_reduced": 1,
+  "tau_reduced": 1,
+  "Pc_reference": 1,
+  "numpy": "2.3.5",
+  "notes": "No material calibration. Simulation, not experiments. Fixed features and model-selection rule. F03 additional high-stress domain added after detecting zero events in first external distribution; no training change. Counterexpertise is post-hoc on the same seeds. No physical calibration or solver convergence test.",
+  "dependencies": {
+    "python": "3.12.16",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  }
+}

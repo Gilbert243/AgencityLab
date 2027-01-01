@@ -1,0 +1,31 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py:131: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py", line 255, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+ train_runs feature     model  val_loss      scenario     loss      auc        brier
+        120       P quadratic  0.017612            ID 0.011017 0.999346 3.241424e-03
+        120       P quadratic  0.017612      transfer 0.000344      NaN 3.059129e-07
+        120       P quadratic  0.017612 transfer_high 0.084337 0.995245 2.221245e-02
+        120     P+B quadratic  0.018483            ID 0.009628 0.999346 2.713910e-03
+        120     P+B quadratic  0.018483      transfer 0.000151      NaN 5.753371e-08
+        120     P+B quadratic  0.018483 transfer_high 0.055223 0.996593 1.450104e-02
+        120       R  logistic  0.021570            ID 0.013314 0.999738 3.403203e-03
+        120       R  logistic  0.021570      transfer 0.003414      NaN 2.068477e-04
+        120       R  logistic  0.021570 transfer_high 0.150739 0.996327 4.761885e-02
+        120     R+B  logistic  0.020169            ID 0.012054 0.999826 2.972541e-03
+        120     R+B  logistic  0.020169      transfer 0.002493      NaN 1.165307e-04
+        120     R+B  logistic  0.020169 transfer_high 0.129053 0.996877 4.016669e-02
+        240       P quadratic  0.016953            ID 0.005948 0.999913 1.601025e-03
+        240       P quadratic  0.016953      transfer 0.000128      NaN 5.358196e-08
+        240       P quadratic  0.016953 transfer_high 0.063528 0.997906 1.761445e-02
+        240     P+B  logistic  0.018745            ID 0.008658 0.999869 2.096609e-03
+        240     P+B  logistic  0.018745      transfer 0.000328      NaN 1.968961e-06
+        240     P+B  logistic  0.018745 transfer_high 0.052693 0.997321 1.470564e-02
+        240       R  logistic  0.017744            ID 0.010559 0.999869 2.610167e-03
+        240       R  logistic  0.017744      transfer 0.001451      NaN 4.515460e-05
+        240       R  logistic  0.017744 transfer_high 0.146438 0.997942 4.679211e-02
+        240     R+B  logistic  0.017317            ID 0.009481 0.999913 2.263455e-03
+        240     R+B  logistic  0.017317      transfer 0.000800      NaN 1.637143e-05
+        240     R+B  logistic  0.017317 transfer_high 0.109124 0.997871 3.345169e-02
