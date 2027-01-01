@@ -1,0 +1,38 @@
+{'pipeline_cases': 40, 'max_b_error': 6.661338147750939e-16, 'cases': 1080, 'reachable': 927, 'inaccessible': 153, 'comparisons': 168, 'min_work_gap': -2.7755575615628914e-17, 'lower_endpoint_W_nat': -1.8795701251093369, 'source': 'fixed stable implementation; analytical benign particle'}
+     v  m_kg  F_N  gamma_N_s_m  ...  work_J  kinetic_J  dissipation_J  hold_W
+0  0.0   1.0  0.5         0.00  ...     0.0        0.0            0.0     0.0
+1  0.0   1.0  0.5         0.00  ...     0.0        0.0            0.0     0.0
+2  0.0   1.0  0.5         0.00  ...     0.0        0.0            0.0     0.0
+3  0.0   1.0  0.5         0.25  ...     0.0        0.0            0.0     0.0
+4  0.0   1.0  0.5         0.25  ...     0.0        0.0            0.0     0.0
+
+[5 rows x 15 columns]
+<IPython.core.display.Image object>
+{'rows': 702, 'families': 9, 'scalar_distinct_histories': 117, 'limiting_b_abs_min': 1.5176896602030099, 'limiting_b_abs_max': 2.3101748120534538, 'max_limit_error_at_1e_12': 6.927210496513611e-12, 'minimax_bound_min': 0.7588448300997783, 'minimax_bound_max': 1.155087406025861, 'ambiguous_rows': 486, 'source_sha256': '193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688', 'note': 'Analytic conservative oscillator, sample phase fixed, R=0 loss ideal; not hardware evidence. Energy bound for discrimination not physical production cost. Finite differences preserved.'}
+     dt  period_s     theta  ...  limiting_b_im  limiting_b_abs  rest_b_abs
+0  0.10       2.0  1.475910  ...      -1.878370        1.886857           0
+1  0.10       4.0 -2.736700  ...       0.597848        1.517690           0
+2  0.10       8.0  2.374189  ...      -1.603883        2.310175           0
+3  0.05       2.0  1.473742  ...      -1.878314        1.887195           0
+4  0.05       4.0 -2.752933  ...       0.586408        1.547463           0
+
+[5 rows x 7 columns]
+<IPython.core.display.Image object>
+{'rows': 372, 'reachable_rows': 348, 'unreachable_rows': 24, 'max_b_error': 1.5873301827420926e-14, 'stable_sha256': '193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688'}
+        F_N  J_target  K_final_J  ...  theta_pred  work_extracted_J  work_net_J
+0       NaN      -0.4        NaN  ...   -0.048139               NaN         NaN
+1  0.077133      -0.1   0.619741  ...   -0.048139          0.024790   -0.024790
+2  0.308532      -0.1   2.478965  ...   -0.048139          0.099159   -0.099159
+3  1.234130      -0.1   9.915859  ...   -0.048139          0.396634   -0.396634
+4  0.119551       0.0   1.488805  ...   -0.048139          0.059552   -0.059552
+
+[5 rows x 20 columns]
+   mass_kg  speed_m_s   dt_s  ...  work_extracted_J  keep_work_J  keep_impulse_Ns
+0        3        0.5  0.100  ...             0.375            0                0
+1        3        0.5  0.050  ...             0.375            0                0
+2        3        0.5  0.025  ...             0.375            0                0
+3        3        2.0  0.100  ...             6.000            0                0
+4        3        2.0  0.050  ...             6.000            0                0
+
+[5 rows x 17 columns]
+All code cells completed
