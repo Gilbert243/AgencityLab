@@ -1,0 +1,16 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "trajectory_count": 72,
+  "total_pairs": 191280,
+  "valid_pairs": 146107,
+  "different_1e_6": 146088,
+  "max_abs_boundary_residual_m2": 2.168404344971009e-18,
+  "max_rel_boundary_residual": 1.0,
+  "max_memory_residual": 1.0299920638612292e-18,
+  "max_b_reconstruction_error_W_nat": 0.01139748208055458,
+  "max_actual_reversal_difference_W_nat": 9.186980321181121,
+  "ideal_oscillator_cases": 16,
+  "oscillator_max_difference_W_nat": 4.126138155099179,
+  "oscillator_max_reconstruct_error_W_nat": 1.7920541044528153e-17
+}

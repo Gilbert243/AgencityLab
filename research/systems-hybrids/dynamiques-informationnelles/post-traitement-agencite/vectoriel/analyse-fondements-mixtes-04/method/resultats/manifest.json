@@ -1,0 +1,15 @@
+{
+  "synthetic_settings": 80,
+  "synthetic_boundary_rows": 85500,
+  "energy_error_max_J": 8.881784197001252e-15,
+  "max_cycle_net_work_J": 8.526512829121203e-15,
+  "synthetic_boundary_abs_error_max": 3.198396408832238e-18,
+  "synthetic_angle_only_abs_error_max": 4.255493527005605e-18,
+  "circle_A_max": 1.6376383638080276e-15,
+  "archived_trajectories": 72,
+  "archived_boundary_rows": 146111,
+  "archived_angle_only_rows": 145597,
+  "archived_boundary_abs_error_max": 1.2325854041855128e-16,
+  "archived_relative_scale_error_max": 1.2325854041855128e-16,
+  "archived_angle_only_abs_error_max": 8.783572895171461e-13
+}

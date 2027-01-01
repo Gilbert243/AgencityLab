@@ -1,0 +1,11 @@
+{
+  "pairs": 36,
+  "rows": 95712,
+  "max_reconstruction_error": 1.2355264539046972e-14,
+  "max_joint_vs_sum": 12.062568102272248,
+  "max_equal_power_comparison": 9.592545820280673,
+  "counterexample_joint_difference": 0.8544179343492311,
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "meaning": "Direct-sum virtual concatenation of independent recorded paths; not a physical multi-agent interaction experiment; fixed common reference mass & normalization; scalar additive theory is distinct."
+}

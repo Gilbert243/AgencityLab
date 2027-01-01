@@ -1,0 +1,152 @@
+001 A01 Erratique
+001 A01 Explorer
+001 A01 JERPAT-9
+001 A01 Long
+001 A01 Safe
+001 A01 Short
+001 B01 Erratique
+001 B01 Explorer
+001 B01 JERPAT-9
+001 B01 Long
+001 B01 Safe
+001 B01 Short
+001 C01 Erratique
+001 C01 Explorer
+001 C01 JERPAT-9
+001 C01 Long
+001 C01 Safe
+001 C01 Short
+001 D01 Erratique
+001 D01 Explorer
+001 D01 JERPAT-9
+001 D01 Long
+001 D01 Safe
+001 D01 Short
+001 E01 Erratique
+001 E01 Explorer
+001 E01 JERPAT-9
+001 E01 Long
+001 E01 Safe
+001 E01 Short
+001 F01_repetition Erratique
+001 F01_repetition Explorer
+001 F01_repetition JERPAT-9
+001 F01_repetition Long
+001 F01_repetition Safe
+001 F01_repetition Short
+001 F02_graine Erratique
+001 F02_graine Explorer
+001 F02_graine JERPAT-9
+001 F02_graine Long
+001 F02_graine Safe
+001 F02_graine Short
+001 F03_geometrie Erratique
+001 F03_geometrie Explorer
+001 F03_geometrie JERPAT-9
+001 F03_geometrie Long
+001 F03_geometrie Safe
+001 F03_geometrie Short
+001 F04_echelle Erratique
+001 F04_echelle Explorer
+001 F04_echelle JERPAT-9
+001 F04_echelle Long
+001 F04_echelle Safe
+001 F04_echelle Short
+001 F05_depart Erratique
+001 F05_depart Explorer
+001 F05_depart JERPAT-9
+001 F05_depart Long
+001 F05_depart Safe
+001 F05_depart Short
+002 graine_1901 Erratique
+002 graine_1901 Explorer
+002 graine_1901 JERPAT-9
+002 graine_1901 Long
+002 graine_1901 Safe
+002 graine_1901 Short
+002 graine_901 Erratique
+002 graine_901 Explorer
+002 graine_901 JERPAT-9
+002 graine_901 Long
+002 graine_901 Safe
+002 graine_901 Short
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "pipeline_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "source_observations": 194472,
+  "boosts": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      -3,
+      0
+    ],
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ],
+  "summary": [
+    {
+      "boost": "(0, -3, 0)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 2.8797224547727596,
+      "fraction_change_gt_0_1_W_nat": 0.9998798026673356,
+      "max_change_W_nat": 11.165982738595725,
+      "max_beta_prediction_error": 1.1162544565965347e-18,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 2.7755575615628914e-17,
+      "max_resultant_power_covariance_error_W": 5.551115123125783e-17
+    },
+    {
+      "boost": "(0, 0, 10)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 7.432011881311276,
+      "fraction_change_gt_0_1_W_nat": 1.0,
+      "max_change_W_nat": 12.95267836981479,
+      "max_beta_prediction_error": 4.505068773161633e-19,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 1.6653345369377348e-16,
+      "max_resultant_power_covariance_error_W": 1.3877787807814457e-17
+    },
+    {
+      "boost": "(1, 0, 0)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 1.018842849144182,
+      "fraction_change_gt_0_1_W_nat": 0.790098875371044,
+      "max_change_W_nat": 12.648109125114905,
+      "max_beta_prediction_error": 2.607566816035605e-16,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 1.3877787807814457e-17,
+      "max_resultant_power_covariance_error_W": 1.3877787807814457e-17
+    },
+    {
+      "boost": "(4, 3, 0)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 4.237781703817363,
+      "fraction_change_gt_0_1_W_nat": 0.9999947740290146,
+      "max_change_W_nat": 17.126911676880262,
+      "max_beta_prediction_error": 4.84869951806108e-19,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 5.551115123125783e-17,
+      "max_resultant_power_covariance_error_W": 5.551115123125783e-17
+    }
+  ],
+  "synthetic_examples": 30,
+  "free_flight_examples": 10,
+  "qualification": "algebraic proof plus deterministic transformations; not independent physical experiment"
+}

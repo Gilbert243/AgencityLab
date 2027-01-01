@@ -1,0 +1,21 @@
+  dt_s  period_s  axis_ratio  energy_J  energy_error_J  net_work_cycle_J  entropy_production_J_K   n  A_module_rms_W_nat  A_module_max_W_nat  A_complex_rms_W_nat  b_mod_mean  mean_module_forward_minus_reverse  rows  angle_only_rows    max_error  max_relative_scale_error  max_angle_only_error    max_abs_B
+0.0125       4.0         0.0      12.0    7.105427e-15      2.842171e-15                     0.0 320        4.138457e-01        5.880131e-01         5.506919e-01    1.049409                       3.648720e-16  1840             1840 2.710505e-19              2.710505e-19          3.252607e-19 5.110470e-01
+0.0125       4.0         0.1      12.0    5.329071e-15      4.263256e-15                     0.0 320        4.054238e-01        5.764851e-01         5.316950e-01    1.018542                       5.909986e-17  1840             1840 2.981556e-19              2.981556e-19          3.794708e-19 5.009272e-01
+0.0125       4.0         0.3      12.0    7.105427e-15      1.421085e-15                     0.0 320        3.431076e-01        4.911288e-01         4.101785e-01    0.825057                      -2.718312e-16  1840             1840 2.439455e-19              2.439455e-19          2.981556e-19 4.266539e-01
+0.0125       4.0         0.6      12.0    5.329071e-15      0.000000e+00                     0.0 320        1.868412e-01        2.739715e-01         1.992727e-01    0.402250                      -5.445948e-17  1840             1840 2.168404e-19              2.168404e-19          3.252607e-19 2.404927e-01
+0.0125       4.0         1.0      12.0    3.552714e-15     -1.644518e-16                     0.0 320        1.637638e-15        4.340387e-15         1.637638e-15    0.000104                      -4.574561e-17  1840             1840 1.951564e-19              1.951564e-19          2.554072e-19 4.699735e-15
+{
+  "synthetic_settings": 80,
+  "synthetic_boundary_rows": 85500,
+  "energy_error_max_J": 8.881784197001252e-15,
+  "max_cycle_net_work_J": 8.526512829121203e-15,
+  "synthetic_boundary_abs_error_max": 3.5236570605778894e-19,
+  "synthetic_angle_only_abs_error_max": 4.255493527005605e-18,
+  "circle_A_max": 1.6376383638080276e-15,
+  "archived_trajectories": 72,
+  "archived_boundary_rows": 146111,
+  "archived_angle_only_rows": 145597,
+  "archived_boundary_abs_error_max": 1.2325854041855128e-16,
+  "archived_relative_scale_error_max": 1.2325854041855128e-16,
+  "archived_angle_only_abs_error_max": 8.783572895171461e-13
+}

@@ -1,0 +1,38 @@
+       scope campagne  intervals  trajectories  duration_s  entropy_J_K  P_equiv_max_W  P_equiv_median_W  max_heat_balance_J  max_entropy_midpoint_error
+         all      all      39280            71      5004.8     9.043854      11.929599          0.212175        6.593837e-11                3.773915e-11
+         all      001      36588            59      3658.8     2.640670       1.347946          0.201174        5.491074e-11                2.127925e-13
+         all      002       2692            12      1346.0     6.403183      11.929599          0.990398        6.593837e-11                3.773915e-11
+deduplicated      all      16894            37      2509.4     6.227424      11.929599          0.218602        6.593837e-11                3.773915e-11
+deduplicated      001      14844            27      1484.4     1.114413       1.347946          0.195078        5.491074e-11                2.127925e-13
+deduplicated      002       2050            10      1025.0     5.113011      11.929599          1.060365        6.593837e-11                3.773915e-11
+forward checks max: dt                 5.000000e-02
+R                  6.400000e+01
+max_q_error_m      1.226371e-10
+max_v_error_m_s    1.778243e-10
+max_i_error_A      3.760894e-10
+nfev               1.978500e+04
+dtype: float64
+ R_ohm  alpha  max_voltage_V  max_current_A  integrated_b_mod_J_nat  electric_input_J  joule_J  entropy_J_K  entropy_min_J_K  entropy_max_J_K  fraction_exceeding_b  max_P_equiv_W
+   1.0    0.0       2.478069       0.799537                4.441252          2.725479 0.904722     0.008654         0.008654         0.009300                  0.25       1.443209
+   1.0    1.0       2.478069       0.799537                4.441252          2.725479 0.904722     0.009300         0.008654         0.009300                  0.26       1.553815
+   4.0    0.0       4.778745       0.799537                4.441252          5.439646 3.618889     0.016409         0.016409         0.018994                  0.49       2.946083
+   4.0    1.0       4.778745       0.799537                4.441252          5.439646 3.618889     0.018994         0.016409         0.018994                  0.52       3.483720
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "dedup_sha256": "b480c41b8139e57292bbddd019fb6136298b020213e2b327cc6cf669c8f2ffef",
+  "archived_stationary_intervals": 39280,
+  "dedup_stationary_intervals": 16894,
+  "archived_stationary_max_T0sigma_W": 11.929599241825638,
+  "model_scenarios": 4,
+  "model_rows": 900,
+  "forward_checks": 16,
+  "admissible_voltage_current_rows": 765,
+  "fixed_totalR_macro_equality": true,
+  "differentR_motion_equal": true,
+  "single_temperature_control": true,
+  "max_cycle_balance_error_J": 5.861977570020827e-14,
+  "max_power_balance_error_W": 2.842170943040401e-14,
+  "maximum_R_stress_ohm": 64.0,
+  "model_only": "Ideal linear electromechanics, fixed bath temperatures, no material measurement"
+}

@@ -1,0 +1,5 @@
+                               direction  boost_m_s  theta_rad  limit_theta_rad  theta_error_rad  normalized_exp_contrast  limit_normalized_exp_contrast  relative_error
+ (np.int64(1), np.int64(0), np.int64(0))      10000   0.780968         0.780969         0.000001                 0.243189                       0.243124        0.000269
+ (np.int64(0), np.int64(1), np.int64(0))      10000  -0.098819        -0.098795         0.000023                 0.272076                       0.272004        0.000266
+ (np.int64(0), np.int64(0), np.int64(1))      10000  -0.000025        -0.000000         0.000025                 0.269013                       0.268941        0.000266
+(np.int64(-1), np.int64(0), np.int64(0))      10000  -0.780970        -0.780969         0.000001                 0.243190                       0.243124        0.000273

@@ -1,0 +1,19 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "dedup_sha256": "b480c41b8139e57292bbddd019fb6136298b020213e2b327cc6cf669c8f2ffef",
+  "archived_stationary_intervals": 39280,
+  "dedup_stationary_intervals": 16894,
+  "archived_stationary_max_T0sigma_W": 11.929599241825638,
+  "model_scenarios": 4,
+  "model_rows": 900,
+  "forward_checks": 16,
+  "admissible_voltage_current_rows": 765,
+  "fixed_totalR_macro_equality": true,
+  "differentR_motion_equal": true,
+  "single_temperature_control": true,
+  "max_cycle_balance_error_J": 5.861977570020827e-14,
+  "max_power_balance_error_W": 2.842170943040401e-14,
+  "maximum_R_stress_ohm": 64.0,
+  "model_only": "Ideal linear electromechanics, fixed bath temperatures, no material measurement"
+}

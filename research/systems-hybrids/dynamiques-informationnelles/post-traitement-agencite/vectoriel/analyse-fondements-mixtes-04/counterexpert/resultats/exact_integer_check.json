@@ -1,0 +1,6 @@
+{
+  "integer_checks": 560,
+  "exact_failures": 0,
+  "seed": 20270101,
+  "scope": "centered finite-vector arbitrary independent adjacent blocks plus collars; algebraic verification, not new physical trajectories"
+}

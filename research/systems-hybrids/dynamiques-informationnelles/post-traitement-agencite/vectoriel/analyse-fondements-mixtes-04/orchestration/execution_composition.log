@@ -1,0 +1,18 @@
+ old_amplitude_factor  decision_s  b1_real  b1_imag  b2_real  b2_imag   theta1    theta2     K1_J  P1_W     K2_J  P2_W  joint_b_real  joint_b_imag  additive_b_real  additive_b_imag  abs_error_reconstruction
+                    1        4.75 0.543419 -0.60438 0.070231 1.531138 2.303133 -1.616632 0.000096   0.0 0.000864   0.0      0.326183      0.432626          0.61365         0.926758              1.973278e-19
+                    2        4.75 0.543419 -0.60438 0.070231 1.531138 2.303133 -1.616632 0.000096   0.0 0.000864   0.0      0.372513      0.070469          0.61365         0.926758              7.203267e-20
+                    5        4.75 0.543419 -0.60438 0.070231 1.531138 2.303133 -1.616632 0.000096   0.0 0.000864   0.0      0.388616     -0.222481          0.61365         0.926758              1.818262e-19
+                   10        4.75 0.543419 -0.60438 0.070231 1.531138 2.303133 -1.616632 0.000096   0.0 0.000864   0.0      0.389245     -0.326748          0.61365         0.926758              2.299940e-19
+                   25        4.75 0.543419 -0.60438 0.070231 1.531138 2.303133 -1.616632 0.000096   0.0 0.000864   0.0      0.387982     -0.388923          0.61365         0.926758              1.648736e-19
+                  100        4.75 0.543419 -0.60438 0.070231 1.531138 2.303133 -1.616632 0.000096   0.0 0.000864   0.0      0.386880     -0.419634          0.61365         0.926758              2.116972e-19
+{
+  "pairs": 36,
+  "rows": 95712,
+  "max_reconstruction_error": 1.2355264539046972e-14,
+  "max_joint_vs_sum": 12.062568102272248,
+  "max_equal_power_comparison": 9.592545820280673,
+  "counterexample_joint_difference": 0.8544179343492311,
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "meaning": "Direct-sum virtual concatenation of independent recorded paths; not a physical multi-agent interaction experiment; fixed common reference mass & normalization; scalar additive theory is distinct."
+}

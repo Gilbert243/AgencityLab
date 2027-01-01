@@ -1,0 +1,2 @@
+campagne,experience,robot,t_s,dt,mode,unique,stationary_length,temperature_K,Tprev,dT,dS,dQ,dU,dS_int_exact_J_K,dS_tot_exact_J_K,T0_Sdot_W,heat_balance_error_J,entropy_midpoint_error_J_K,b_abs_W_nat,bprev,power_electric_W,power_joule_W,power_drag_W
+002,graine_901,Safe,3592.5000000043037,0.500000000001819,wait,True,12,345.465829365125,345.68426675250413,-0.2184373873791401,0.0203472612005271,39.318729728256585,-39.31872972824385,-0.1137776910059195,0.020347261162787955,11.929599241825638,1.2732925824820995e-11,3.773914514226817e-11,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,80 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "pipeline_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "source_observations": 194472,
+  "boosts": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      -3,
+      0
+    ],
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ],
+  "summary": [
+    {
+      "boost": "(0, -3, 0)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 2.8797224547727596,
+      "fraction_change_gt_0_1_W_nat": 0.9998798026673356,
+      "max_change_W_nat": 11.165982738595725,
+      "max_beta_prediction_error": 1.1162544565965347e-18,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 2.7755575615628914e-17,
+      "max_resultant_power_covariance_error_W": 5.551115123125783e-17
+    },
+    {
+      "boost": "(0, 0, 10)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 7.432011881311276,
+      "fraction_change_gt_0_1_W_nat": 1.0,
+      "max_change_W_nat": 12.95267836981479,
+      "max_beta_prediction_error": 4.505068773161633e-19,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 1.6653345369377348e-16,
+      "max_resultant_power_covariance_error_W": 1.3877787807814457e-17
+    },
+    {
+      "boost": "(1, 0, 0)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 1.018842849144182,
+      "fraction_change_gt_0_1_W_nat": 0.790098875371044,
+      "max_change_W_nat": 12.648109125114905,
+      "max_beta_prediction_error": 2.607566816035605e-16,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 1.3877787807814457e-17,
+      "max_resultant_power_covariance_error_W": 1.3877787807814457e-17
+    },
+    {
+      "boost": "(4, 3, 0)",
+      "rows": 191352.0,
+      "excluded": 72.0,
+      "mean_change_b_W_nat": 4.237781703817363,
+      "fraction_change_gt_0_1_W_nat": 0.9999947740290146,
+      "max_change_W_nat": 17.126911676880262,
+      "max_beta_prediction_error": 4.84869951806108e-19,
+      "max_acceleration_error": 8.673617379884035e-19,
+      "max_kinetic_covariance_error_J": 5.551115123125783e-17,
+      "max_resultant_power_covariance_error_W": 5.551115123125783e-17
+    }
+  ],
+  "synthetic_examples": 30,
+  "free_flight_examples": 10,
+  "qualification": "algebraic proof plus deterministic transformations; not independent physical experiment"
+}

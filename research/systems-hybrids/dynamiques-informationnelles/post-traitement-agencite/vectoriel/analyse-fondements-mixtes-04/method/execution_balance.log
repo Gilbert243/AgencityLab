@@ -1,0 +1,4 @@
+ E_J   dt_s  gamma_kg_s  period_s  K_mean_J  U_mean_J  energy_error_J  drive_work_J  heat_J  entropy_J_K  b_mean_W_nat  A_module_rms_W_nat  max_force_balance_N
+24.0 0.0125         0.0       4.0      12.0      12.0    7.105427e-15           0.0     0.0     0.000000      0.633587        1.509657e-15                  0.0
+24.0 0.0125         1.0       4.0      12.0      12.0    7.105427e-15           8.0     8.0     0.027290      0.633587        1.509657e-15                  0.0
+24.0 0.0125         5.0       4.0      12.0      12.0    7.105427e-15          40.0    40.0     0.136449      0.633587        1.509657e-15                  0.0

@@ -1,0 +1,88 @@
+{
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "rows": 176,
+  "points_total": 110928,
+  "stress_rows": 30,
+  "stress_points": 7440,
+  "parameters": {
+    "m_kg": 12.0,
+    "v_ref_m_s": 2.2,
+    "W_s": 2.5,
+    "tau_s": 1,
+    "Aref_m": 1,
+    "Pc_W": 6
+  },
+  "max_beta_analytic_err": 1.6100987225939795e-13,
+  "max_phase_err": 7.952455746233627e-11,
+  "max_Fd_error_N": 1.6752892406657338e-09,
+  "max_collision_beta": 3.2837321103639463e-15,
+  "max_collision_Kc_J": 2.842170943040401e-14,
+  "max_collision_force_ratio": 318.5627756300177,
+  "example_00125": [
+    {
+      "dt": 0.0125,
+      "k": 0,
+      "force_ratio": 1.0,
+      "delta_beta": 0.0,
+      "delta_Kc_J": 0.0,
+      "true_speed_ratio": 1.0
+    },
+    {
+      "dt": 0.0125,
+      "k": 1,
+      "force_ratio": 4.1421502357866355,
+      "delta_beta": 1.2412670766236366e-16,
+      "delta_Kc_J": 7.105427357601002e-15,
+      "true_speed_ratio": 1.0002692656989862
+    },
+    {
+      "dt": 0.0125,
+      "k": 2,
+      "force_ratio": 7.28634575421468,
+      "delta_beta": 8.886119947416683e-17,
+      "delta_Kc_J": 0.0,
+      "true_speed_ratio": 1.0008679459007457
+    },
+    {
+      "dt": 0.0125,
+      "k": 3,
+      "force_ratio": 10.434142306164135,
+      "delta_beta": 5.4672143489065705e-16,
+      "delta_Kc_J": 7.105427357601002e-15,
+      "true_speed_ratio": 1.001796868898056
+    },
+    {
+      "dt": 0.0125,
+      "k": 5,
+      "force_ratio": 16.746800258932133,
+      "delta_beta": 6.10780345318845e-16,
+      "delta_Kc_J": 0.0,
+      "true_speed_ratio": 1.0046510536440467
+    },
+    {
+      "dt": 0.0125,
+      "k": 10,
+      "force_ratio": 32.702522159564914,
+      "delta_beta": 8.074201422896752e-16,
+      "delta_Kc_J": 7.105427357601002e-15,
+      "true_speed_ratio": 1.0177133461328487
+    },
+    {
+      "dt": 0.0125,
+      "k": 20,
+      "force_ratio": 66.09076957148343,
+      "delta_beta": 1.3839571271152536e-15,
+      "delta_Kc_J": 1.4210854715202004e-14,
+      "true_speed_ratio": 1.07126338179247
+    },
+    {
+      "dt": 0.0125,
+      "k": 40,
+      "force_ratio": 146.84072931358472,
+      "delta_beta": 7.696856831808123e-16,
+      "delta_Kc_J": 1.0658141036401503e-14,
+      "true_speed_ratio": 1.3275517966765067
+    }
+  ],
+  "warning": "Numerical exact-circle and perturbation models only; no measured field or hardware."
+}
