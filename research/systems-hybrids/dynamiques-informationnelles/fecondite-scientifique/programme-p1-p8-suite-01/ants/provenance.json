@@ -1,0 +1,482 @@
+[
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant11_HV_outbound1_H.csv",
+    "sha": "556d67eb8f3a10267a2029bc31dded43f948d4a4",
+    "expected": "556d67eb8f3a10267a2029bc31dded43f948d4a4",
+    "raw_rows": 7661,
+    "bins": 1896,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant10_VH_outbound2_H.csv",
+    "sha": "ef2a49ef7497dfd8365fedf8c3200c7695e15dcf",
+    "expected": "ef2a49ef7497dfd8365fedf8c3200c7695e15dcf",
+    "raw_rows": 7611,
+    "bins": 1884,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant10_VH_outbound1_V.csv",
+    "sha": "a3a18ac1459759e9c44d858d2a7df84a69417375",
+    "expected": "a3a18ac1459759e9c44d858d2a7df84a69417375",
+    "raw_rows": 7624,
+    "bins": 1891,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant12_VH_outbound1_V.csv",
+    "sha": "d4477d9243204435a99a4172c33f2f898ead995b",
+    "expected": "d4477d9243204435a99a4172c33f2f898ead995b",
+    "raw_rows": 7697,
+    "bins": 1905,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant11_HV_outbound2_V.csv",
+    "sha": "c0640c54ad1c8629f49fd299d3ac3c1e19644250",
+    "expected": "c0640c54ad1c8629f49fd299d3ac3c1e19644250",
+    "raw_rows": 7641,
+    "bins": 1886,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant12_VH_outbound2_H.csv",
+    "sha": "10ad419b4b3752895976b8bdba27ff68377c5a27",
+    "expected": "10ad419b4b3752895976b8bdba27ff68377c5a27",
+    "raw_rows": 7603,
+    "bins": 1880,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant13_HV_outbound1_H.csv",
+    "sha": "d8fcce181c5ef0ff4005f3ba7001cf3f187fbb3d",
+    "expected": "d8fcce181c5ef0ff4005f3ba7001cf3f187fbb3d",
+    "raw_rows": 7662,
+    "bins": 1895,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant13_HV_outbound2_V.csv",
+    "sha": "f7516f73cb8d3ff5af5e8cf56fc6d55bd2413ef2",
+    "expected": "f7516f73cb8d3ff5af5e8cf56fc6d55bd2413ef2",
+    "raw_rows": 8017,
+    "bins": 1982,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant14_VH_outbound2_H.csv",
+    "sha": "4071c86efb2db64bd6ed6e2af1e6c57547800eda",
+    "expected": "4071c86efb2db64bd6ed6e2af1e6c57547800eda",
+    "raw_rows": 7616,
+    "bins": 1885,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant14_VH_outbound1_V.csv",
+    "sha": "885fc3561f7d69353c511a68e875fc6fdd5ae766",
+    "expected": "885fc3561f7d69353c511a68e875fc6fdd5ae766",
+    "raw_rows": 7616,
+    "bins": 1892,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant16_VH_outbound2_H.csv",
+    "sha": "14adc4b48a3445d7ffc2966a873eb1695e8886de",
+    "expected": "14adc4b48a3445d7ffc2966a873eb1695e8886de",
+    "raw_rows": 7726,
+    "bins": 1893,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant16_VH_outbound1_V.csv",
+    "sha": "ccc3808cbccb0eaacd662734f929996cfb4135e9",
+    "expected": "ccc3808cbccb0eaacd662734f929996cfb4135e9",
+    "raw_rows": 7812,
+    "bins": 1935,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant15_HV_outbound1_H.csv",
+    "sha": "031a24c7f656d0fa66410f93379a1c8319ea0d28",
+    "expected": "031a24c7f656d0fa66410f93379a1c8319ea0d28",
+    "raw_rows": 7660,
+    "bins": 1890,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant15_HV_outbound2_V.csv",
+    "sha": "88661a327b99953a88f91efeddf14510ac3089eb",
+    "expected": "88661a327b99953a88f91efeddf14510ac3089eb",
+    "raw_rows": 7730,
+    "bins": 1911,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant17_HV_outbound1_H.csv",
+    "sha": "74893cc688af958b826978b4ec385685fd0d7c01",
+    "expected": "74893cc688af958b826978b4ec385685fd0d7c01",
+    "raw_rows": 8010,
+    "bins": 1975,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant17_HV_outbound2_V.csv",
+    "sha": "9801bd698f9179924d51d14789f90e20a5f7e91e",
+    "expected": "9801bd698f9179924d51d14789f90e20a5f7e91e",
+    "raw_rows": 7687,
+    "bins": 1899,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant18_VH_outbound2_H.csv",
+    "sha": "aa806911b20e8df7d2746f8ac9d1556de508e850",
+    "expected": "aa806911b20e8df7d2746f8ac9d1556de508e850",
+    "raw_rows": 7761,
+    "bins": 1916,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant19_HV_outbound1_H.csv",
+    "sha": "494a00a1b627fcaafd8e00e7e9e6ce6f3760ea8f",
+    "expected": "494a00a1b627fcaafd8e00e7e9e6ce6f3760ea8f",
+    "raw_rows": 7781,
+    "bins": 1924,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant19_HV_outbound2_V.csv",
+    "sha": "68dd74c752ef63b903e141ad807ccd5ff67602d7",
+    "expected": "68dd74c752ef63b903e141ad807ccd5ff67602d7",
+    "raw_rows": 7862,
+    "bins": 1899,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant18_VH_outbound1_V.csv",
+    "sha": "9f5a3c55296b075fcb5cd3b9cd14bdf7082dfd4e",
+    "expected": "9f5a3c55296b075fcb5cd3b9cd14bdf7082dfd4e",
+    "raw_rows": 7655,
+    "bins": 1889,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant22_VH_outbound1_V.csv",
+    "sha": "c5d85e966e7acde1790f323fb88bcdc167577fef",
+    "expected": "c5d85e966e7acde1790f323fb88bcdc167577fef",
+    "raw_rows": 7747,
+    "bins": 1910,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant20_VH_outbound2_H.csv",
+    "sha": "ae8f8a6f20fb323ac0bbac40538c90e8c24b99e5",
+    "expected": "ae8f8a6f20fb323ac0bbac40538c90e8c24b99e5",
+    "raw_rows": 7656,
+    "bins": 1886,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant20_VH_outbound1_V.csv",
+    "sha": "4fabf4c8eb522c63bda18ed9fe985faa738db061",
+    "expected": "4fabf4c8eb522c63bda18ed9fe985faa738db061",
+    "raw_rows": 7623,
+    "bins": 1888,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant21_HV_outbound2_V.csv",
+    "sha": "729785ef31b4dbc6b48a1aa937e6c23a7fadaaa1",
+    "expected": "729785ef31b4dbc6b48a1aa937e6c23a7fadaaa1",
+    "raw_rows": 7622,
+    "bins": 1887,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant21_HV_outbound1_H.csv",
+    "sha": "c2c43ff93c829c5b424e9f10ff0eaed4fe66367e",
+    "expected": "c2c43ff93c829c5b424e9f10ff0eaed4fe66367e",
+    "raw_rows": 7652,
+    "bins": 1889,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant25_HV_outbound2_V.csv",
+    "sha": "4871129dcf988f667a1c1e0206aa9f78bb470872",
+    "expected": "4871129dcf988f667a1c1e0206aa9f78bb470872",
+    "raw_rows": 7680,
+    "bins": 1893,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant24_VH_outbound2_H.csv",
+    "sha": "e0565944685cc07a86882066fd43adc7be84866f",
+    "expected": "e0565944685cc07a86882066fd43adc7be84866f",
+    "raw_rows": 7620,
+    "bins": 1885,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant25_HV_outbound1_H.csv",
+    "sha": "1a9dfd341f43530ef56ccb7768250bf3e3c3f988",
+    "expected": "1a9dfd341f43530ef56ccb7768250bf3e3c3f988",
+    "raw_rows": 7661,
+    "bins": 1892,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant22_VH_outbound2_H.csv",
+    "sha": "6ac7d4dad06f5a71a0889788ce0ba1929aacf6e2",
+    "expected": "6ac7d4dad06f5a71a0889788ce0ba1929aacf6e2",
+    "raw_rows": 7631,
+    "bins": 1883,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant24_VH_outbound1_V.csv",
+    "sha": "2ed4c86eecd353309645e1364f0b27bdcccf9b65",
+    "expected": "2ed4c86eecd353309645e1364f0b27bdcccf9b65",
+    "raw_rows": 7654,
+    "bins": 1891,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant26_VH_outbound2_H.csv",
+    "sha": "ea38a25dac4d4a6fffca527042a43984ec7006c8",
+    "expected": "ea38a25dac4d4a6fffca527042a43984ec7006c8",
+    "raw_rows": 7717,
+    "bins": 1891,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant32_VH_outbound1_V.csv",
+    "sha": "f3b77a4854463ca8542709add096d6fa8ddc9453",
+    "expected": "f3b77a4854463ca8542709add096d6fa8ddc9453",
+    "raw_rows": 7683,
+    "bins": 1891,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant26_VH_outbound1_V.csv",
+    "sha": "43719453becd81e1f50d6256e2bde71ef2d80b1a",
+    "expected": "43719453becd81e1f50d6256e2bde71ef2d80b1a",
+    "raw_rows": 7621,
+    "bins": 1885,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant27_HV_outbound2_V.csv",
+    "sha": "b6dbbae4bf9aaac406ec95520d1a6fd5d5c13ca4",
+    "expected": "b6dbbae4bf9aaac406ec95520d1a6fd5d5c13ca4",
+    "raw_rows": 7669,
+    "bins": 1893,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant27_HV_outbound1_H.csv",
+    "sha": "bb92bff7819470f8b17df51be9c2e27bf7820ac1",
+    "expected": "bb92bff7819470f8b17df51be9c2e27bf7820ac1",
+    "raw_rows": 7730,
+    "bins": 1910,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant03_HV_outbound1_H.csv",
+    "sha": "b92153d620c4e12d78edbef369005a536f7ab842",
+    "expected": "b92153d620c4e12d78edbef369005a536f7ab842",
+    "raw_rows": 7619,
+    "bins": 1883,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant01_VH_outbound1_V.csv",
+    "sha": "3c93e2c3442c3e8843c667a8e4f08d851a4e4b15",
+    "expected": "3c93e2c3442c3e8843c667a8e4f08d851a4e4b15",
+    "raw_rows": 7635,
+    "bins": 1889,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant01_VH_outbound2_H.csv",
+    "sha": "91cdb55d58d1da6edd95d6a1cf616d9efbfe5d0f",
+    "expected": "91cdb55d58d1da6edd95d6a1cf616d9efbfe5d0f",
+    "raw_rows": 7650,
+    "bins": 1886,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant32_VH_outbound2_H.csv",
+    "sha": "fc62062ccd1f9840fb1bb39a451190a8aea0b5da",
+    "expected": "fc62062ccd1f9840fb1bb39a451190a8aea0b5da",
+    "raw_rows": 7656,
+    "bins": 1892,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant03_HV_outbound2_V.csv",
+    "sha": "ee504484d45c4bbc075f49296c7b2539ab504127",
+    "expected": "ee504484d45c4bbc075f49296c7b2539ab504127",
+    "raw_rows": 7638,
+    "bins": 1888,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant08_VH_outbound1_V.csv",
+    "sha": "94704a26865ef43d636ba868e4fbe97e82868bda",
+    "expected": "94704a26865ef43d636ba868e4fbe97e82868bda",
+    "raw_rows": 7669,
+    "bins": 1888,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant04_VH_outbound2_H.csv",
+    "sha": "e0fd8ad03c224da191c3793d57c7222ca3bb866c",
+    "expected": "e0fd8ad03c224da191c3793d57c7222ca3bb866c",
+    "raw_rows": 7674,
+    "bins": 1895,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant06_VH_outbound2_H.csv",
+    "sha": "338a30d4083fc575cffed29e4597cdc72a6cc839",
+    "expected": "338a30d4083fc575cffed29e4597cdc72a6cc839",
+    "raw_rows": 7681,
+    "bins": 1897,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant06_VH_outbound1_V.csv",
+    "sha": "c68333060452914fda1f8cbe66879a15a1e48a14",
+    "expected": "c68333060452914fda1f8cbe66879a15a1e48a14",
+    "raw_rows": 7760,
+    "bins": 1913,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant04_VH_outbound1_V.csv",
+    "sha": "89d9bbd2c5d22897298c2d2dbbdb4b586b3f49dc",
+    "expected": "89d9bbd2c5d22897298c2d2dbbdb4b586b3f49dc",
+    "raw_rows": 7707,
+    "bins": 1890,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant09_HV_outbound2_V.csv",
+    "sha": "f44d931ac8567c95c88467fc5b6c954293b9ebeb",
+    "expected": "f44d931ac8567c95c88467fc5b6c954293b9ebeb",
+    "raw_rows": 7626,
+    "bins": 1887,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant09_HV_outbound1_H.csv",
+    "sha": "9581cd9ab30202adf7bc82069043ce2acb7e968e",
+    "expected": "9581cd9ab30202adf7bc82069043ce2acb7e968e",
+    "raw_rows": 7661,
+    "bins": 1897,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  },
+  {
+    "path": "Data_raw/LED_Arena_Experiment_Free_Bars/ant08_VH_outbound2_H.csv",
+    "sha": "63a66cfd1e9ba85b3e95d2330deb1d8239b996fe",
+    "expected": "63a66cfd1e9ba85b3e95d2330deb1d8239b996fe",
+    "raw_rows": 7649,
+    "bins": 1888,
+    "invalid": 0,
+    "header": "\"X\";\"Y\";\"cond\";\"time_sec\";\"lag_time_sec\";\"count\"",
+    "exit": 0
+  }
+]

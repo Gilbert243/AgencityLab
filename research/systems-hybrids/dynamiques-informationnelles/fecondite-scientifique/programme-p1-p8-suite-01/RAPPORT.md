@@ -1,0 +1,53 @@
+# Programme P1–P8 — Suite 01 : épreuves biologique, interventionnelle et thermique
+Direction scientifique : Ir Gilbert BEMWIZ — 1 janvier 2027. Continuité du [plan permanent](../programme-p1-p8/PLAN-PERMANENT.md) (commit 04d68aa688bd75d3f60ee403bc7c50b1a0484111). Aucune modification de la théorie de b.
+
+## Contrat
+La propriété recherchée est la structuration matériellement réalisée d'une dynamique parmi ses possibilités, et non la totalité de ces possibilités ni une intention. Trois tests : (i) β historique améliore-t-il une prédiction biologique extérieure à sa définition ? (ii) peut-il servir à choisir un acte physique utile à partir d'observations sous intervention ? (iii) l'organisation de voies physiques à ressources globales constantes change-t-elle les possibilités de transformation ? Critère P6 conservé : gain prospectif robuste ≥10 % ou facteur 2 de frugalité à précision équivalente, puis réplication distincte. Aucune revendication de nouvelle loi.
+
+## 1. Biologie : observations externes
+Dauzere-Peres et Wystrach, Nature Communications 15, 10205 (2024), DOI 10.1038/s41467-024-53856-4. Corpus public antnavteam/ant_visual_prediction, Data_raw/LED_Arena_Experiment_Free_Bars. Les auteurs ont déjà montré la dépendance du comportement à la situation visuelle. Il ne s'agit pas de redécouvrir ce phénomène. Trajectoires virtuelles XY de fourmis libres de tourner sur une boule, barres horizontales H ou verticales V. 24 individus possèdent les deux essais ; inclusion de toutes ces paires, 48 essais, 369023 lignes sources, 91094 bins 100 ms, 48 empreintes Git vérifiées. Position de l'export non calibrée physiquement ici : pas de Pc physique ni d'agencité en W·nat revendiquée, uniquement β numérique en convention déclarée. Coordonnées bin-moyennées, interpolation intra-segment, lissage passé 0.5 s. Paramètres primaires τ=1 s, w=2.5 s, Aref=1 unité source, variation w=1/5 s, Aref=0.1/10, lissage 2 s (pas de recherche du meilleur). 0–30 s pour les features ; 60–150 s pour les cibles. Modèles fixés, validation leave-one-ant-out, deux essais exclus simultanément. Dix caractéristiques classiques (vitesse, virage, persistance, rectitude, cohérence directionnelle), six résumés β ; classification H/V par logistique et prédiction future (persistance du virage et rectitude) par ridge avec condition et ordre connus. Aucun réglage sur les individus test. Le contrat est interne et écrit avant exécution, non préenregistré extérieurement.
+
+| Méthode | H/V exactitude | log-loss (bas mieux) | Persistance MAE | Rectitude MAE |
+|---|---:|---:|---:|---:|
+| Contexte seul | — | — | 0.073229 | 0.114525 |
+| Classique | 66.67 % | 0.758231 | 0.069674 | 0.113232 |
+| β seul | 45.83 % | 0.799533 | 0.065411 | 0.119806 |
+| Classique+β | 68.75 % | 0.763681 | 0.069901 | 0.119046 |
+
+Classique+β identifie 33/48 essais vs 32/48, classe correctement l'ordre H/V de 18/24 paires vs 15/24, mais log-loss légèrement pire. Prédiction prospective : β seul réduit l'erreur de persistance de 6.12 % vs classique (10.68 % vs contexte seul, comparateur plus faible), dégrade la rectitude de 5.8 %. Ajout de β dégrade les deux cibles au contrat principal ; les gains observés dans certaines sensibilités ne sont pas stables. En rapportant les écarts H−V, persistance moyenne +0.02253 (16/24 positives, p signe descriptif 0.152), rectitude +0.00632 (12/24, p=1). Ces cibles ne sont pas celles de l'article original ; pas de réfutation de ses résultats. Absence de gain robustement qualifiable sur ces contrats, non preuve d'inutilité biologique générale. Taille limitée, dépendance à la représentation et prétraitement, absence de calibration mécanique et de réplication indépendante. Les scores de classification n'identifient pas la cause interne d'une dynamique. Aucun b physique biologique calculé.
+
+## 2. Intervention : deux mobilités, même loi passive
+Modèle mécanique effectif suramorti dq=(-a q+μ f)dt+sqrt(2D)dW, a=1/s, D=.02 m²/s. Mobilités μ=1 et .5 m/(N s), par exemple amortissements 1 et 2 N s/m, même raideur k et force de rétroaction (k−c a)q, c=1/μ. Bruit de force adapté au même D (bain effectif actif, non équilibre thermique à température identique). État initial gaussien stationnaire. Avec f=0 les lois de trajectoire sont exactement les mêmes ; bruits appariés donnent q(t) identique, et toute fonction déterministe de la même histoire est identique. Cette impossibilité concerne l'inférence de mobilité, pas la description de la réalisation effective actuelle. Aucun choix futur arbitraire attribué à b. (Théorie d'identification et statistique classique.)
+
+Intervention constante de 6 s, pas 0.1 s, forces 0/.05/.1/.2/.4/.8 N. Propagation OU exacte, r_j=q_{j+1}−rho q_j, rho=exp(−a dt), r_j gaussiens indépendants de moyenne μ f (1−rho)/a, variance sigma²=D/a(1−rho²). Le log rapport de vraisemblance est linéaire en somme des r_j ; statistique suffisante. À a,D connus, Bayes à a priori équiprobable donne exactitude Phi(|μ0−μ1| f(1−rho)sqrt(n)/(2a sigma)). Par principe de traitement des données, toute statistique de la trajectoire, y compris β, ne peut faire mieux que Bayes exact sous cette perte et cette famille. Ceci ne préjuge pas de son intérêt lorsqu'on ne dispose pas du modèle ou sous ressources contraintes.
+
+Décision externe : après sonde, état remis à zéro (coût de remise à zéro non modélisé), choisir une force constante ≤.5 N sur 1 s pour viser un déplacement moyen .1 m. g_i=μ_i(1−exp(−1)); perte (g_i F−.1)^2, minimisée par F=.1 E[g]/E[g²], tronquée à la limite. Variance stochastique terminale commune additive, non incluse dans l'erreur de moyenne. Coûts de rétroaction et bruit actif non modélisés : travail net moyen de la sonde f² E[μ](1−rho^n)/a seulement ; pas un coût total ni une dissipation. Train/test par paires séparées (1200 paires chacun, mêmes bruits dans une paire, mêmes graines entre niveaux de force). Six niveaux, 14400 observations de décision test par méthode ; pas des réalisations matérielles. β : six résumés complets sur fenêtres w=2.5 s, τ=1 s, Aref=1 m, aucune Pc requise; vectorisation numérique comparée à canonical sur 18 trajectoires, erreur max 1.40e−15.
+
+| Force | Travail net J | β exactitude | Fin de trajectoire | Vraisemblance exacte |
+|---|---:|---:|---:|---:|
+| 0 | 0 | 50.0% | 50.0% | 50.0% |
+| .2 | .02993 | 51.0% | 64.54% | 73.17% |
+| .4 | .11970 | 52.92% | 76.79% | 89.46% |
+| .8 | .47881 | 54.29% | 93.63% | 99.13% |
+
+À .4 N erreur de décision moyenne 0.000998 m² pour β, 0.000343 pour vraisemblance, 0.001000 pour a priori. L'avantage du modèle classique est substantiel. β testé = résumé particulier de son histoire, pas tout le flux ; on ne peut conclure à l'insuffisance de toute exploitation possible de β après intervention. Le résultat passif est une impossibilité exacte quel que soit le résumé. Pas de découverte internationale ; exemple discriminant de limite et de comparateur optimal.
+
+## 3. Thermique : redistribution des possibilités, sans hausse de ressources globales
+Deux nœuds de capacité C=20 J/K, chacun relié par deux conductances égales G_i aux bains 320 et 280 K. État stationnaire des deux nœuds 300 K, stock interne identique. Permuter (G1,G2)=(1,3) à (3,1) W/K conserve somme de conductances 4 W/K, débit traversant total 80 W et production stationnaire d'entropie du système+bains 80(1/280−1/320)=.035714 W/K. Les flux locaux diffèrent, donc ne pas parler d'identité de toutes les observables. Avec source locale P=15 W au nœud 1, température T1=300+P/(2G1)(1−exp(−2G1 t/C)). Limite 305 K : maximum soutenable 10 W et franchissement en 10.986 s pour G1=1, maximum 30 W pour G1=3 (aucun franchissement). La permutabilité physique des conductances en temps réel et son coût ne sont pas modélisés. À somme Gtot fixe, les capacités locales sont 2G_i ΔT : compromis exact entre services locaux, pas création gratuite de capacité. La loi de Fourier et les bilans classiques suffisent ; b d'état stationnaire ne détecte pas la distribution des voies. Ce test ne mesure pas b thermique faute de contrat métrologique validé. Il prolonge le cas de conduction stationnaire en portant sur les possibilités futures ; aucun couplage inter-substrat matériel exécuté. Ne pas en faire une loi d'agencité.
+
+## Bilan cumulatif P1–P8
+| Volet | Résultat et décision |
+|---|---|
+| P1 | Patrimoine conservé ; nouvelle suite sans écrasement. |
+| P2 | Corpus biologique réel acquis ; pas d'insuffisance des méthodes classiques démontrée par ce test. |
+| P3 | Indiscernabilité exacte sous observation passive ; distinguer mesure de manifestation et inférence causale. |
+| P4 | Structure de répartition thermique à bilans globaux identiques ; couplage inter-substrat non exécuté, demeure ouvert. |
+| P5 | Compromis de réalisation thermique et choix d'acte sous sonde avec coût partiel ; modèle classique suffit. |
+| P6 | Contrats de prédiction biologique et de décision sous sonde non qualifiés pour β ; aucune preuve de supériorité robuste. |
+| P7 | Biologie réelle testée, computation via statistique suffisante ; pas de gain nouveau de compression ou d'exploitation. |
+| P8 | 48 empreintes sources, 24 paires externes, contrôle sans fuite inter-individu, 18 vérifications numériques, test passif exact. Reproduction indépendante et expérience physique couplée non réalisées. |
+
+Décision : clore ces contrats particuliers négativement, maintenir nature et mesure ouvertes et l'ensemble du plan. Ne pas remplacer la théorie dans le seul but d'améliorer des scores. Le prochain contrat doit viser une information utile à une décision externe sous budget d'observation ou de calcul réellement limitant, sur données distinctes avec comparateur fort et mesure adaptée au substrat. Les échecs ne démontrent pas que la propriété visée est inexistante. Pas d'antériorité internationale revendiquée sur les exemples classiques, ni revue exhaustive. Référence biologique vérifiée par article et données sources : https://doi.org/10.1038/s41467-024-53856-4 ; https://github.com/antnavteam/ant_visual_prediction. Comparateurs : vraisemblance gaussienne et statistique suffisante dérivées explicitement ci-dessus, bilan Fourier.
+
+## Reproductibilité
+Python : numpy, pandas, scipy, scikit-learn et dépendances de experience.py du programme antérieur. python download_ants.py (accès GitHub public, SHA immuables), python ants_analysis.py, python interventions.py. Les entrées dérivées, journaux, scores, prédictions et provenance sont conservés lorsqu'inclus ; les données brutes restent au dépôt source. Les scripts reproduisent les scores ; différences microscopiques possibles selon version numérique. Les sorties d'intervention détaillées sont régénérables par graine fixe, conditions indiquées.
