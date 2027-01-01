@@ -1,0 +1,14 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "windows": 6004,
+  "eligible": 5767,
+  "groups": 38,
+  "fit_count": 66,
+  "permutation_count": 6534,
+  "max_classical_electric_balance_error": 1.0658141036401503e-13,
+  "median_non_identity_voltage_current_error": 1.5009510091688636,
+  "max_two_motor_electric_error": 0.0,
+  "max_normalized_complex_shape_radius": 1.0,
+  "criteria": "Conditional mixed structure robust only if corr test >0.5 & exceeds empirical 95% shifted null & median within group corr>0.3 & multioutput relative residual RMSE mean reduction >=5%, in both campaign transfers at 10/30/60 s; descriptive no significance claim",
+  "positive_count": 4
+}

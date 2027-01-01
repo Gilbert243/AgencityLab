@@ -1,0 +1,77 @@
+{
+  "split_original": "points_selected.csv.gz",
+  "bytes": 10373434,
+  "sha256": "108fa441194179fd3e69383415a0c213d6e6883358ab4c44b95515fc848503c9",
+  "parts": [
+    {
+      "path": "points_selected.csv.gz.part00",
+      "bytes": 800000,
+      "sha256": "57d142d7d8f7a543eb4ca5fefc7ea43c565409710784fd129410d6bfe71989f3"
+    },
+    {
+      "path": "points_selected.csv.gz.part01",
+      "bytes": 800000,
+      "sha256": "d0790336ec084c08c34e46066b33ae7cddf9c4c1c889510c23e3431a1453e1d3"
+    },
+    {
+      "path": "points_selected.csv.gz.part02",
+      "bytes": 800000,
+      "sha256": "892d09cbfa0b228c367c9815fef7e430452c1433f539347abaa5d8e9088c595d"
+    },
+    {
+      "path": "points_selected.csv.gz.part03",
+      "bytes": 800000,
+      "sha256": "07a99706cae72292f4e6393a044f64115e3e082391fa951ca55383898e9acb86"
+    },
+    {
+      "path": "points_selected.csv.gz.part04",
+      "bytes": 800000,
+      "sha256": "60f1c0fefe8d9e1e0d912420984163bab0da22abe76ad31299a5d869acb35337"
+    },
+    {
+      "path": "points_selected.csv.gz.part05",
+      "bytes": 800000,
+      "sha256": "fb80db36d547479e2444f5132bb0075c27311cd4566fff1b389d99298dfb1254"
+    },
+    {
+      "path": "points_selected.csv.gz.part06",
+      "bytes": 800000,
+      "sha256": "28a032b7617a3180147d4264cadb617fb6816e95696330dc81fbebd8be3023f5"
+    },
+    {
+      "path": "points_selected.csv.gz.part07",
+      "bytes": 800000,
+      "sha256": "46f45c02de51e225cecf2917c26913e403cc769181aa372fcd9b7b1124e8dca5"
+    },
+    {
+      "path": "points_selected.csv.gz.part08",
+      "bytes": 800000,
+      "sha256": "4c5f4aee1fe29c25a6742493af5efb6fa8f9b98b66575de3e605602fa07e2641"
+    },
+    {
+      "path": "points_selected.csv.gz.part09",
+      "bytes": 800000,
+      "sha256": "a254bfa17869ed5917d8bb8834881580a7bbb6f2cd8c6d3b4e532ef484c123f1"
+    },
+    {
+      "path": "points_selected.csv.gz.part10",
+      "bytes": 800000,
+      "sha256": "4f6ffe7200bfef1663f5a2aefac3b28f99ca717c8c09819dcf8dd73b19567aa9"
+    },
+    {
+      "path": "points_selected.csv.gz.part11",
+      "bytes": 800000,
+      "sha256": "221a72b718d6335e4b867d7aadcbaf32a1dc6b75bb48b656c93b4c2a6195ec56"
+    },
+    {
+      "path": "points_selected.csv.gz.part12",
+      "bytes": 773434,
+      "sha256": "d625f770c9086289b02c517947391a716ef2ccdd0c30f3a70ce5c590ad9b438b"
+    }
+  ],
+  "compressed_original": "ordinal_by_group.csv",
+  "original_bytes": 1748925,
+  "original_sha256": "b77945dac7bd183db0966ce90eb487d24b6e5315870676a1e099f41d6d2b29d4",
+  "compressed_file": "ordinal_by_group.csv.gz",
+  "compressed_sha256": "720389dde9f84d143e60b299f8f55cc87b87a223fa0bc231b02e76842f940246"
+}

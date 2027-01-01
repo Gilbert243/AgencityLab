@@ -1,0 +1,9 @@
+{
+  "weighted_identities": 10,
+  "weighted_max_abs": 2.3900819564831888e-14,
+  "resistance_witness_cases": 6,
+  "resistance_witness_steps": 2400,
+  "max_position_deviation_m": 2.984279490192421e-13,
+  "Pc_W": 6.0,
+  "witness": "steady state mechanical translation prescribed, controlled force and same k; source large enough and no voltage clamp; ideal mathematical positions exactly represented for agencity (floating roundoff would cause spurious nonzero velocity variance)"
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[workdir]/science-05/work/loop/intervention.py", line 62, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--stable',type=Path,required=True);p.add_argument('--out',type=Path,default=HERE/'resultats');a=p.parse_args();run(load(a.stable),a.stable,a.out)
+                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[workdir]/science-05/work/loop/intervention.py", line 28, in run
+    assert np.array_equal(p['b'][idx],ref['b'][idx]),(dt,m,amp,om,J,krel,crel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (0.05, 6.0, 0.5, 1.2, 1.0, 0.25, 0.25)

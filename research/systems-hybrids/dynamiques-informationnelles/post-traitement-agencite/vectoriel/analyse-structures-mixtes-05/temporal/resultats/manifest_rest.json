@@ -1,0 +1,10 @@
+{
+  "rows_short_window": 5321,
+  "runs": 225,
+  "trajectories": 38,
+  "threshold_rest": 1e-12,
+  "threshold_b_nonzero": 1e-09,
+  "nonzero_after_w": 0,
+  "max_last_nonzero_elapsed_s": 2.3000000000011767,
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2"
+}

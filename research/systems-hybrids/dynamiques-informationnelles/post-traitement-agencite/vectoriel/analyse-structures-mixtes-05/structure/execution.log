@@ -1,0 +1,28 @@
+0.24 5.4 0.1 verified 64
+0.24 5.4 0.025 verified 128
+0.24 6.1 0.1 verified 192
+0.24 6.1 0.025 verified 256
+0.36 5.4 0.1 verified 320
+0.36 5.4 0.025 verified 384
+0.36 6.1 0.1 verified 448
+0.36 6.1 0.025 verified 512
+{
+  "cases": 512,
+  "motion_families": 8,
+  "physical_cases_per_motion": 64,
+  "max_target_error_mixed_SI": 7.94194487951927e-09,
+  "max_motion_error_m": 2.5934809855243657e-12,
+  "max_b_error_W_nat": 7.211260489687675e-10,
+  "max_balance_error_W": 1.4210854715202004e-14,
+  "min_temperature_K": 290.0,
+  "min_mass_kg": 0.4147298781357727,
+  "min_resistance_ohm": 0.16,
+  "min_gamma": 0.13818663562474717,
+  "max_beta_spread_fixed_motion": 0.0,
+  "design": "same \u03b2 by same observation; independent physical degrees of freedom, not statistical independence",
+  "pipeline_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "similarity_cases": 27,
+  "similarity_max_parameter_error": 0.0,
+  "similarity_max_b_error_W_nat": 3.3306690738754696e-16,
+  "local_beta_jacobian_min_abs_det": 0.003543545695402849
+}

@@ -1,0 +1,7 @@
+{
+  "cycles": 2493,
+  "max_spectral_polygon_error": 2.2243506013095567e-13,
+  "max_relative_error_per_unit": 1.3168467605286539e-14,
+  "synthetic_generic_signal_cases": 20,
+  "meaning": "Discrete Fourier index parameter, not physical frequency at nonuniform interpolated endpoints. Synthetic signals demonstrate mathematical phase effect, not realizable b of any prescribed mechanical motion."
+}

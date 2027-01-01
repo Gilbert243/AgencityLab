@@ -1,0 +1,7 @@
+campagne  stride_s  horizon_s source  tolerance     kind  trajectories  pairs  theta_pairs  median_theta_abs_rad
+     001         1        2.5 future       0.35 opposite            11     53           49              0.194782
+     001         1        2.5   past       0.35 opposite             6     21           20              1.446683
+     002         1        2.5 future       0.35 opposite            10   2617         2539              0.352769
+     002         1        2.5   past       0.35 opposite            10   2100         1970              1.408774
+     002         5        2.5 future       0.35 opposite            10    484          468              0.442988
+     002         5        2.5   past       0.35 opposite            10    383          361              1.413290

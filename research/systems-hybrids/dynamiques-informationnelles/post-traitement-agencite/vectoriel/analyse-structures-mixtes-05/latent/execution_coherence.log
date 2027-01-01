@@ -1,0 +1,78 @@
+mkdir -p failed for path [user-config]/matplotlib: [Errno 30] Read-only file system: '[user-config]/matplotlib'
+Matplotlib created a temporary cache directory at [temporary-cache] because there was an issue with the default path ([user-config]/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+    scenario  w representation  train_n  test_n  rmse_classic  rmse_mixed  relative_change  spearman_residual_test                                      coef
+001_to_other 10            C_b      327    3498      1.779826    1.651545        -0.072075                0.505391                       0.05362034733764551
+001_to_other 10        C_Theta      327    3498      1.779826    1.714184        -0.036881                0.439406                      -0.02840067333862163
+001_to_other 10           both      327    3498      1.779826    1.685604        -0.052939                     NaN  0.06197031483553663;-0.03683731351913969
+002_to_other 10            C_b     3498     327      0.606716    0.647187         0.066705               -0.226867                       0.15484738868465645
+002_to_other 10        C_Theta     3498     327      0.606716    0.611843         0.008450               -0.723336                       0.01949958293852853
+002_to_other 10           both     3498     327      0.606716    0.641250         0.056920                     NaN  0.15997914675764682;-0.02150269614917118
+001_to_other 30            C_b      115    1181      1.019965    1.019018        -0.000929                0.027785                      0.047803686157048816
+001_to_other 30        C_Theta      115    1181      1.019965    1.123512         0.101520                0.575335                      -0.08839765488279298
+001_to_other 30           both      115    1181      1.019965    1.123092         0.101108                     NaN  0.04543618933206358;-0.08731126799492292
+002_to_other 30            C_b     1181     115      1.187756    2.215670         0.865425               -0.021954                       0.10461841820607203
+002_to_other 30        C_Theta     1181     115      1.187756    2.305476         0.941035               -0.826591                       0.07867238127669518
+002_to_other 30           both     1181     115      1.187756    2.267492         0.909055                     NaN    0.09805314488585548;0.0654749042595059
+001_to_other 60            C_b       56     590      2.271433    3.040674         0.338659               -0.000684                      -0.00801539526516794
+001_to_other 60        C_Theta       56     590      2.271433    3.071901         0.352407                0.759755                      -0.09365683116893209
+001_to_other 60           both       56     590      2.271433    3.068824         0.351052                     NaN 0.000826484980200231;-0.09373102538268327
+002_to_other 60            C_b      590      56      1.330922    2.593976         0.949007                0.006700                      -0.02629826128653919
+002_to_other 60        C_Theta      590      56      1.330922    2.662614         1.000578               -0.715594                       0.09738476636713082
+002_to_other 60           both      590      56      1.330922    2.672814         1.008243                     NaN -0.032056477298806035;0.09937741147333991

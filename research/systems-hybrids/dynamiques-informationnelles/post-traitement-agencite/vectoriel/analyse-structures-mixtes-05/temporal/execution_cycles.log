@@ -1,0 +1,78 @@
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "source_trajectories": 38,
+  "observations_source_dedup": 122438,
+  "cycles_total": 2493,
+  "shift_control_cycles": 29916,
+  "matched_cadence_pairs": 1420,
+  "max_exact_kinetic_cycle_control": 8.412810107837759e-13,
+  "max_H_complex": 0.9960688224649404,
+  "qualification": "Closed excursions in same archived simulator. No physical law, no p-values; serial temporal dependence."
+}
+campagne  cadence_s  trajectories  cycles  H_re_median_of_trajectories  H_re_shift_median_of_trajectories  H_re_trajectory_positive  H_im_median_of_trajectories  H_im_shift_median_of_trajectories  H_im_trajectory_positive  H_abs_median_of_trajectories  H_abs_shift_median_of_trajectories  H_abs_trajectory_positive  H_complex_median_of_trajectories  H_complex_shift_median_of_trajectories  H_complex_trajectory_positive
+     001        0.5             4      24                    -0.122223                          -0.042279                         1                    -0.014315                          -0.119821                         2                      0.240421                            0.000253                          3                          0.435737                                0.724123                              4
+     001        1.0             4      24                    -0.071768                          -0.010155                         1                     0.114275                          -0.064233                         4                      0.142110                            0.032546                          3                          0.566072                                0.513747                              4
+     002        0.5            10     866                    -0.058819                          -0.005509                         1                    -0.174485                          -0.018606                         3                      0.052282                            0.025192                          9                          0.418105                                0.621013                             10
+     002        1.0            10     845                    -0.038323                          -0.003172                         2                    -0.130933                          -0.010838                         4                      0.101718                            0.013696                          8                          0.527940                                0.597215                             10
+     002        2.0            10     734                    -0.012590                          -0.007814                         2                    -0.145752                          -0.007233                         4                      0.132635                            0.030888                          9                          0.485443                                0.536619                             10
+campagne  cadence_s  pairs  H_re_median_abs_change  H_re_sign_agreement  H_im_median_abs_change  H_im_sign_agreement  H_abs_median_abs_change  H_abs_sign_agreement  H_complex_median_abs_change  H_complex_sign_agreement
+     001        1.0     24                0.186655             0.916667                0.073662             0.791667                 0.055772              0.958333                     0.094235                       1.0
+     002        1.0    818                0.089787             0.760391                0.114648             0.894866                 0.105386              0.759169                     0.095802                       1.0
+     002        2.0    578                0.197960             0.634948                0.154761             0.849481                 0.087193              0.771626                     0.141053                       1.0

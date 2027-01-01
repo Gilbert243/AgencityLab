@@ -1,0 +1,11 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "source_trajectories": 38,
+  "observations_source_dedup": 122438,
+  "cycles_total": 2493,
+  "shift_control_cycles": 29916,
+  "matched_cadence_pairs": 1420,
+  "max_exact_kinetic_cycle_control": 8.412810107837759e-13,
+  "max_H_complex": 0.9960688224649404,
+  "qualification": "Closed excursions in same archived simulator. No physical law, no p-values; serial temporal dependence."
+}

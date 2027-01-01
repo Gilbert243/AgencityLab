@@ -1,0 +1,70 @@
+{'simulator_sha256': '48440664e024aac317c89b20c2e34547737d7913949606dca52d370ea6b3aeeb', 'motor_sha256': 'c593eb59792abf500b3c031fc317ddb8c4c4d331995eba36a4e214ac59ca35c1', 'stable_sha256': '193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688', 'scenarios': 30, 'rows': 5430, 'max_invariant_error': 0.0, 'max_covariant_error': 0.0, 'max_agencity_error': 0.0, 'exact_scenarios': 30, 'parameters': {'R_ohm': 1.2, 'k_Nm_per_A': 0.18, 'Umax_V': 12.0}, 'scope': 'Actual archived closed-loop simulator executed with parameters scaled jointly; no hardware experiments; changing source voltage limit is part of the transformation.'}
+{'cases': 512, 'motion_families': 8, 'physical_cases_per_motion': 64, 'max_target_error_mixed_SI': 7.94194487951927e-09, 'max_motion_error_m': 2.5934809855243657e-12, 'max_b_error_W_nat': 7.211260489687675e-10, 'max_balance_error_W': 1.4210854715202004e-14, 'min_temperature_K': 290.0, 'min_mass_kg': 0.4147298781357727, 'min_resistance_ohm': 0.16, 'min_gamma': 0.13818663562474717, 'max_beta_spread_fixed_motion': 0.0, 'design': 'same β by same observation; independent physical degrees of freedom, not statistical independence', 'pipeline_sha256': '193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688', 'similarity_cases': 27, 'similarity_max_parameter_error': 0.0, 'similarity_max_b_error_W_nat': 3.3306690738754696e-16, 'local_beta_jacobian_min_abs_det': 0.003543545695402849}
+       h  epsilon  rank  ...  largest_singular       det   condition
+0  0.100  0.00010     8  ...               1.0 -0.005900  159.901449
+1  0.100  0.00001     8  ...               1.0 -0.005900  159.901483
+2  0.025  0.00010     8  ...               1.0 -0.006448  146.245996
+3  0.025  0.00001     8  ...               1.0 -0.006448  146.246031
+
+[4 rows x 7 columns]
+<IPython.core.display.Image object>
+     campagne  spread_limit_J  ...  max_group_alpha pooled_positive
+114         1            0.06  ...         0.131054        1.000000
+339         2            0.06  ...         0.189363        0.998644
+
+[2 rows x 14 columns]
+   campagne                      group  ...  plus_mode  minus_mode
+0         2  002|graine_1901|Erratique  ...      drive       drive
+1         2  002|graine_1901|Erratique  ...      drive       drive
+2         2  002|graine_1901|Erratique  ...      drive       drive
+3         2  002|graine_1901|Erratique  ...      drive       drive
+4         2  002|graine_1901|Erratique  ...      drive       drive
+
+[5 rows x 44 columns]
+    campagne     scheme      feature  count    median       min       max
+0          1        age     abs_elec     28  1.000000  0.666667  1.000000
+1          1        age    abs_force     28  0.500000  0.416667  0.500000
+2          1        age    abs_power     28  1.000000  0.833333  1.000000
+3          1        age      abs_tau     28  1.000000  0.666667  1.000000
+4          1        age          age     28  0.679167  0.025000  1.000000
+5          1        age  b_abs_W_nat     28  0.527431  0.333333  1.000000
+6          1  unmatched     abs_elec     28  1.000000  0.937500  1.000000
+7          1  unmatched    abs_force     28  0.500000  0.483871  0.500000
+8          1  unmatched    abs_power     28  1.000000  0.967742  1.000000
+9          1  unmatched      abs_tau     28  1.000000  0.937500  1.000000
+10         1  unmatched          age     28  0.018814  0.006048  0.193548
+11         1  unmatched  b_abs_W_nat     28  0.981858  0.725806  0.997396
+12         2        age     abs_elec     10  0.703458  0.473075  0.801591
+13         2        age    abs_force     10  0.300374  0.157022  0.334299
+14         2        age    abs_power     10  0.834913  0.723856  0.911785
+<IPython.core.display.Image object>
+{'cycles': 2493, 'max_spectral_polygon_error': 2.2243506013095567e-13, 'max_relative_error_per_unit': 1.3168467605286539e-14, 'synthetic_generic_signal_cases': 20, 'meaning': 'Discrete Fourier index parameter, not physical frequency at nonuniform interpolated endpoints. Synthetic signals demonstrate mathematical phase effect, not realizable b of any prescribed mechanical motion.'}
+   campagne         subset  runs  ...     max_b  max_last_nonzero_s  nonzero_after_w
+0         1            all    45  ...  2.321977                 2.3                0
+1         1  longer_than_w    41  ...  2.321977                 2.3                0
+2         2            all   180  ...  3.057524                 1.5                0
+3         2  longer_than_w   107  ...  2.411711                 1.5                0
+
+[4 rows x 8 columns]
+{'source_sha256': '6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2', 'windows': 6004, 'eligible': 5767, 'groups': 38, 'fit_count': 66, 'permutation_count': 6534, 'max_classical_electric_balance_error': 1.0658141036401503e-13, 'median_non_identity_voltage_current_error': 1.5009510091688636, 'max_two_motor_electric_error': 0.0, 'max_normalized_complex_shape_radius': 1.0, 'criteria': 'Conditional mixed structure robust only if corr test >0.5 & exceeds empirical 95% shifted null & median within group corr>0.3 & multioutput relative residual RMSE mean reduction >=5%, in both campaign transfers at 10/30/60 s; descriptive no significance claim', 'positive_count': 4}
+<IPython.core.display.Image object>
+{'scenarios': 768, 'families': 48, 'pre_b_exact_max': 0.0, 'max_trapezoid_bias_J': 0.010006634646217871, 'pre_points': 115200, 'max_kinetic_mean_spread_J': 1.3795076499028536, 'max_integral_b_spread': 7.846519046413499, 'ordered_pairs': 5424, 'discordant_pairs': 4474, 'max_relative_energy_balance_error_J': 1.1879386363489175e-14, 'max_integrated_extraction_budget_excess_J': -4.475586568020162e-16, 'stable_sha256': '193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688', 'interpretation': 'Analytic linear tracking dynamics with virtual damping; feedback extraction relative-coordinate budget, not measured heat. No physical experiment. No future leakage; compare pre-event only through t < -1.5 delta.'}
+{'scenarios': 240, 'families': 16, 'pre_b_exact_max': 0.0, 'max_trapezoid_bias_J': 0.2139277661353416, 'pre_points': 72000, 'max_kinetic_mean_spread_J': 1.2647786537803611, 'max_integral_b_spread': 12.82659999375499, 'ordered_pairs': 1600, 'discordant_pairs': 1260, 'max_relative_energy_balance_error_J': 6.816769371198461e-14, 'max_integrated_extraction_budget_excess_J': 2.220446049250313e-16, 'stable_sha256': '193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688', 'interpretation': 'Analytic linear tracking dynamics with virtual damping; feedback extraction relative-coordinate budget, not measured heat. No physical experiment. No future leakage; compare pre-event only through t < -1.5 delta.'}
+      dt  k_over_m    n  neg  incE  opposite     min_dB    max_dB
+0  0.025      0.25  144  144   144       144  -6.852686 -0.101538
+1  0.025      1.00  144  144   120       120  -8.680192 -0.098830
+2  0.025      4.00  144  144   144       144 -13.956765 -0.112512
+3  0.025     16.00  144  144   144       144  -9.494857 -0.098939
+4  0.050      0.25  144  144   144       144  -6.886724 -0.101636
+5  0.050      1.00  144  144   120       120  -8.686471 -0.098947
+6  0.050      4.00  144  144   144       144 -14.020043 -0.112637
+7  0.050     16.00  144  144   144       144  -9.487973 -0.098354
+       dt  k_over_m   n  neg  incE  opposite     min_dB    max_dB
+0  0.0125      0.05  80   78    80        78  -8.193168  1.300662
+1  0.0125      0.50  80   75    72        71 -16.854152  0.631254
+2  0.0125     64.00  80   78    64        72 -16.955625  0.244571
+3  0.0250      0.05  80   78    80        78  -8.243964  1.234012
+4  0.0250      0.50  80   75    72        71 -16.843313  0.621128
+5  0.0250     64.00  80   78    64        72 -16.897082  0.219617
+<IPython.core.display.Image object>
+All code cells completed

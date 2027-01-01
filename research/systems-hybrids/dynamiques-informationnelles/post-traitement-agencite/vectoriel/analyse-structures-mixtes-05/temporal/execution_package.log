@@ -1,0 +1,26 @@
+[
+  {
+    "folder": "resultats",
+    "rows": 13386,
+    "parts": 3,
+    "bytes": 1087407
+  },
+  {
+    "folder": "stress_1s",
+    "rows": 75589,
+    "parts": 16,
+    "bytes": 6896588
+  },
+  {
+    "folder": "resultats",
+    "rows": 2493,
+    "parts": 1,
+    "bytes": 473894
+  },
+  {
+    "folder": "resultats",
+    "rows": 29916,
+    "parts": 3,
+    "bytes": 1099622
+  }
+]

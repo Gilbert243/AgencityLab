@@ -1,0 +1,43 @@
+{
+  "baseline_rms_replay_max": 8.748416879811316e-09,
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "observations": 194472,
+  "sparse_components": 48,
+  "low_variance": 120,
+  "symbolic": 82,
+  "symbolic_verdicts": {
+    "approximation_agencitique_depuis_classiques": 34,
+    "approximation_de_bilan_simulateur": 21,
+    "equation_thermique_du_simulateur": 15,
+    "identite_moteur_classique": 8,
+    "approximation_de_bilan_simulateur_correction_agencitique": 3,
+    "equation_thermique_du_simulateur_correction_agencitique": 1
+  },
+  "symbolic_physical_pairs": 24,
+  "symbolic_pairs_using_agency": 4,
+  "symbolic_physical_pairs_improved_if_mixed": 3,
+  "classical_exact_residual_max": 2.842170943040401e-14,
+  "stress_frozen_candidates": 23,
+  "stress_rows": 115
+}
+campagne         identity      n          max          rms          p99  n_gt_1e_9
+     001           eq_ohm 108060 9.992007e-16 1.208877e-16 4.440892e-16          0
+     001         eq_joule 108060 1.421085e-14 9.143987e-16 3.552714e-15          0
+     001      eq_electric 108060 1.421085e-14 6.293063e-16 3.552714e-15          0
+     001    eq_mechanical 108060 1.776357e-15 1.970163e-16 8.881784e-16          0
+     001       eq_balance 108060 1.199041e-14 6.292853e-16 2.960595e-15          0
+     001  eq_force_torque 108060 7.944109e-16 5.484117e-17 3.972055e-16          0
+     001 thermal_endpoint 108060 4.019975e-03 4.686378e-04 2.696756e-03     108000
+     002           eq_ohm  86412 1.332268e-15 1.707894e-16 6.661338e-16          0
+     002         eq_joule  86412 2.842171e-14 1.944685e-15 7.105427e-15          0
+     002      eq_electric  86412 1.421085e-14 1.226934e-15 7.105427e-15          0
+     002    eq_mechanical  86412 7.105427e-15 3.690942e-16 1.776357e-15          0
+     002       eq_balance  86412 1.776357e-14 1.352728e-15 7.105427e-15          0
+     002  eq_force_torque  86412 7.944109e-16 7.746765e-17 3.972055e-16          0
+     002 thermal_endpoint  86412 2.282011e-02 2.727618e-03 1.211855e-02      86400
+ candidate_index scale representation train  rank  lambda_factor   n      RMS  median_abs  historical_RMS                                                                              formula
+              76   10s          bilan   002     2            1.0 334 0.286471    0.161533        0.286471 -0.65911398 z(V_moteur) +0.70876984 z(I) +0.18501895 z(b_im) +0.17024119 z(cosTheta)
+              77   10s          bilan   002     3            1.0 334 0.291595    0.170519        0.291595 +0.70817986 z(F) -0.66006106 z(V_moteur) +0.18693724 z(b_im) +0.16689862 z(cosTheta)
+             108   30s          bilan   002     4            1.0 116 0.296449    0.158609        0.296449                         +0.68405429 z(V_moteur) -0.67913850 z(I) -0.26615903 z(b_re)
+             109   30s          bilan   002     5            1.0 116 0.307002    0.160076        0.307002                         -0.67879173 z(F) +0.68318025 z(V_moteur) -0.26927038 z(b_re)
+             105   30s          bilan   002     1            1.0 116 0.312464    0.108195        0.312464      -0.63225486 z(F) +0.71822241 z(V_moteur) -0.12269057 z(dEp) -0.26335789 z(b_re)

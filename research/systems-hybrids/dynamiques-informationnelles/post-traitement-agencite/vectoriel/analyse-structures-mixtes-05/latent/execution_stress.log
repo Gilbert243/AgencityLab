@@ -1,0 +1,94 @@
+mkdir -p failed for path [user-config]/matplotlib: [Errno 30] Read-only file system: '[user-config]/matplotlib'
+Matplotlib created a temporary cache directory at [temporary-cache] because there was an issue with the default path ([user-config]/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+         scenario  w                kind  train_corr  test_corr  null_q95  median_within_group_corr  within_group_n  mean_relative_residual_rmse_change
+   0|001_to_other 10 physics_conditioned    0.365027   0.376647  0.101708                  0.377263              10                            0.016545
+   0|001_to_other 10  lifted_conditioned    0.545570   0.266644  0.044485                  0.268267              10                            1.418443
+   0|002_to_other 10 physics_conditioned    0.241646   0.199366  0.181583                  0.088596              28                            0.008900
+   0|002_to_other 10  lifted_conditioned    0.566547   0.669165  0.022411                  0.376300              28                           -0.015926
+   0|001_to_other 30 physics_conditioned    0.595516  -0.537605  0.042346                 -0.529268              10                            0.167609
+   0|001_to_other 30  lifted_conditioned    0.843817  -0.006918  0.065177                 -0.044304              10                            1.826750
+   0|002_to_other 30 physics_conditioned    0.428750   0.035849 -0.057125                  0.528416              11                            0.033794
+   0|002_to_other 30  lifted_conditioned    0.550533   0.364805  0.126930                  0.524087              11                            0.041863
+   0|001_to_other 60 physics_conditioned    0.677975  -0.574745  0.028201                 -0.597917              10                            0.162727
+   0|001_to_other 60  lifted_conditioned    0.942955  -0.544909  0.047839                 -0.602205              10                            8.260076
+   0|002_to_other 60 physics_conditioned    0.445721   0.045520 -0.247547                       NaN               0                            0.051887
+   0|002_to_other 60  lifted_conditioned    0.665436   0.258112  0.300567                       NaN               0                            0.076945
+0.01|001_to_other 10 physics_conditioned    0.365027   0.376129  0.095952                  0.376595              10                            0.016655
+0.01|001_to_other 10  lifted_conditioned    0.545570   0.266851  0.031446                  0.268232              10                            1.420854
+0.01|002_to_other 10 physics_conditioned    0.249273   0.136529  0.204512                 -0.005884              28                            0.009314
+0.01|002_to_other 10  lifted_conditioned    0.561252   0.676549  0.023562                  0.398746              28                           -0.015779
+0.01|001_to_other 30 physics_conditioned    0.595516  -0.537833  0.041975                 -0.529268              10                            0.167724
+0.01|001_to_other 30  lifted_conditioned    0.843817  -0.006779  0.069594                 -0.044304              10                            1.826356
+0.01|002_to_other 30 physics_conditioned    0.413213   0.085417 -0.049117                  0.585693              11                            0.030573
+0.01|002_to_other 30  lifted_conditioned    0.573511   0.502088  0.195875                  0.517544              11                            0.039062
+0.01|001_to_other 60 physics_conditioned    0.677975  -0.574745  0.035593                 -0.597917              10                            0.162727
+0.01|001_to_other 60  lifted_conditioned    0.942955  -0.544909  0.050970                 -0.602205              10                            8.260076
+0.01|002_to_other 60 physics_conditioned    0.445721   0.045520 -0.247547                       NaN               0                            0.051887
+0.01|002_to_other 60  lifted_conditioned    0.665436   0.258112  0.300567                       NaN               0                            0.076945
+0.05|001_to_other 10 physics_conditioned    0.378493   0.128171  0.059766                  0.140202              10                            0.085334
+0.05|001_to_other 10  lifted_conditioned    0.557440   0.340336  0.052418                  0.330425              10                            2.611773
+0.05|002_to_other 10 physics_conditioned    0.257907   0.359192  0.123504                  0.370213              28                           -0.003330
+0.05|002_to_other 10  lifted_conditioned    0.487311   0.615506  0.029875                  0.461086              28                           -0.028206
+0.05|001_to_other 30 physics_conditioned    0.498966   0.308673  0.160425                  0.287825              10                            0.049716
+0.05|001_to_other 30  lifted_conditioned    0.842123   0.268200  0.037584                  0.193550              10                            2.383568
+0.05|002_to_other 30 physics_conditioned    0.345214   0.205340  0.071084                  0.244449               6                            0.038182
+0.05|002_to_other 30  lifted_conditioned    0.566302   0.251091  0.085521                 -0.084370               6                            0.054065
+0.05|002_to_other 60 physics_conditioned    0.454466   0.038603 -0.436156                       NaN               0                            0.092972
+0.05|002_to_other 60  lifted_conditioned    0.642516   0.489431  0.502918                       NaN               0                            0.129812

@@ -1,0 +1,14 @@
+{'source_sha256': '6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2', 'windows': 6004, 'eligible': 5767, 'groups': 38, 'fit_count': 66, 'permutation_count': 6534, 'max_classical_electric_balance_error': 1.0658141036401503e-13, 'median_non_identity_voltage_current_error': 1.5009510091688636, 'max_two_motor_electric_error': 0.0, 'max_normalized_complex_shape_radius': 1.0, 'criteria': 'Conditional mixed structure robust only if corr test >0.5 & exceeds empirical 95% shifted null & median within group corr>0.3 & multioutput relative residual RMSE mean reduction >=5%, in both campaign transfers at 10/30/60 s; descriptive no significance claim', 'positive_count': 4}
+    scenario  w                kind  train_corr  test_corr  null_q95  median_within_group_corr  mean_relative_residual_rmse_change
+001_to_other 10       unconditional    0.295535  -0.097131  0.025084                 -0.052906                            0.046482
+001_to_other 10 physics_conditioned    0.365027   0.376647  0.096225                  0.377263                            0.016545
+002_to_other 10       unconditional    0.617832   0.152635  0.094817                  0.104585                            0.195925
+002_to_other 10 physics_conditioned    0.241646   0.199366  0.178292                  0.088596                            0.008900
+001_to_other 30       unconditional    0.517790  -0.145100  0.059551                 -0.164178                            0.213750
+001_to_other 30 physics_conditioned    0.595516  -0.537605  0.041341                 -0.529268                            0.167609
+002_to_other 30       unconditional    0.742343   0.297309  0.077837                  0.364608                            0.194018
+002_to_other 30 physics_conditioned    0.428750   0.035849 -0.072105                  0.528416                            0.033794
+001_to_other 60       unconditional    0.629186  -0.038667  0.074050                 -0.057617                            0.373501
+001_to_other 60 physics_conditioned    0.677975  -0.574745  0.041878                 -0.597917                            0.162727
+002_to_other 60       unconditional    0.745083   0.159603 -0.215085                       NaN                            0.276674
+002_to_other 60 physics_conditioned    0.445721   0.045520 -0.247547                       NaN                            0.051887

@@ -1,0 +1,15 @@
+{
+  "scenarios": 240,
+  "families": 16,
+  "pre_b_exact_max": 0.0,
+  "max_trapezoid_bias_J": 0.2139277661353416,
+  "pre_points": 72000,
+  "max_kinetic_mean_spread_J": 1.2647786537803611,
+  "max_integral_b_spread": 12.82659999375499,
+  "ordered_pairs": 1600,
+  "discordant_pairs": 1260,
+  "max_relative_energy_balance_error_J": 6.816769371198461e-14,
+  "max_integrated_extraction_budget_excess_J": 2.220446049250313e-16,
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "interpretation": "Analytic linear tracking dynamics with virtual damping; feedback extraction relative-coordinate budget, not measured heat. No physical experiment. No future leakage; compare pre-event only through t < -1.5 delta."
+}

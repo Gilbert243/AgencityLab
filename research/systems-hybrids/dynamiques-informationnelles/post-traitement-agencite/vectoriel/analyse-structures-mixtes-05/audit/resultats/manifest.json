@@ -1,0 +1,22 @@
+{
+  "baseline_rms_replay_max": 8.748416879811316e-09,
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "observations": 194472,
+  "sparse_components": 48,
+  "low_variance": 120,
+  "symbolic": 82,
+  "symbolic_verdicts": {
+    "approximation_agencitique_depuis_classiques": 34,
+    "approximation_de_bilan_simulateur": 21,
+    "equation_thermique_du_simulateur": 15,
+    "identite_moteur_classique": 8,
+    "approximation_de_bilan_simulateur_correction_agencitique": 3,
+    "equation_thermique_du_simulateur_correction_agencitique": 1
+  },
+  "symbolic_physical_pairs": 24,
+  "symbolic_pairs_using_agency": 4,
+  "symbolic_physical_pairs_improved_if_mixed": 3,
+  "classical_exact_residual_max": 2.842170943040401e-14,
+  "stress_frozen_candidates": 23,
+  "stress_rows": 115
+}

@@ -1,0 +1,17 @@
+{
+  "simulator_sha256": "48440664e024aac317c89b20c2e34547737d7913949606dca52d370ea6b3aeeb",
+  "motor_sha256": "c593eb59792abf500b3c031fc317ddb8c4c4d331995eba36a4e214ac59ca35c1",
+  "stable_sha256": "193026fe285cbb2e418c2758e4f4be307a4f7ce21bcb28d7cbeecd43da512688",
+  "scenarios": 30,
+  "rows": 5430,
+  "max_invariant_error": 0.0,
+  "max_covariant_error": 0.0,
+  "max_agencity_error": 0.0,
+  "exact_scenarios": 30,
+  "parameters": {
+    "R_ohm": 1.2,
+    "k_Nm_per_A": 0.18,
+    "Umax_V": 12.0
+  },
+  "scope": "Actual archived closed-loop simulator executed with parameters scaled jointly; no hardware experiments; changing source voltage limit is part of the transformation."
+}

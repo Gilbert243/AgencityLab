@@ -1,0 +1,14 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "points": 81710,
+  "windows": 5358,
+  "groups": 38,
+  "sign_bad_witnesses": 2581,
+  "ordinal_metrics": 17058,
+  "undefined_points": 6906,
+  "rest5_points": 5174,
+  "steady5_points": 23936,
+  "definition": "q=Re((b/Pc)*exp(-iTheta)), only orientation-defined; no CRM intermediates",
+  "kinetic_ref_J": 6.0,
+  "note": "threshold calibration solely train direction; points within trajectories dependent; no p-values or independent physical observations."
+}

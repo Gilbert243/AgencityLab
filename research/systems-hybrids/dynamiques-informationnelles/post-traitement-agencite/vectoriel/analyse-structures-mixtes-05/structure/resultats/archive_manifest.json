@@ -1,0 +1,27 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "rows": 194472,
+  "mass_values": [
+    12.0
+  ],
+  "resistance_values": [
+    1.2
+  ],
+  "retained_groups": 38,
+  "windows": 5358,
+  "classical_errors": {
+    "electric_power_two_motors_W": 0.0,
+    "Joule_two_motors_W": 5.684341886080802e-14,
+    "power_balance_W": 1.1368683772161603e-13
+  },
+  "K_slopes": {
+    "b_re": 11.025788129866656,
+    "b_im": 8.09289271840625
+  },
+  "intercept": 9.879735650631124,
+  "window_csv_uncompressed_sha256": "62bcfc9709abe1342699f336c602a32f5406b9d57ccef7892be2b9ee2e310ef4",
+  "window_csv_uncompressed_bytes": 1275605,
+  "window_csv_gzip_bytes": 536066,
+  "window_csv_exact_roundtrip": true,
+  "warning": "Algebraic sensitivity of archived coordinates under ideal physical similarity; not a rerun of the actual robot model. Dimensionless quotients invariant by construction, not new laws."
+}

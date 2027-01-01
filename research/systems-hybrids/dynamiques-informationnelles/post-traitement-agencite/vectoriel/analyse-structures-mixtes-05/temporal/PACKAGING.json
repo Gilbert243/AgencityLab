@@ -1,0 +1,226 @@
+[
+  {
+    "folder": "resultats",
+    "source_csv_sha256": "3184830bb89649202c9145550f63d0d389986d2aca303f99eaa30afa2fd2172b",
+    "derived_rows": 13386,
+    "omitted_columns": [
+      "kinetic_translation_J_first",
+      "kinetic_rotation_J_first",
+      "motor_force_N_first",
+      "turn_torque_N_m_first",
+      "power_electric_W_first",
+      "power_mechanical_W_first",
+      "power_joule_W_first",
+      "power_drag_W_first",
+      "heat_flux_W_first",
+      "temperature_K_first",
+      "voltage_motor_V_first",
+      "current_motor_A_first",
+      "kinetic_translation_J_second",
+      "kinetic_rotation_J_second",
+      "motor_force_N_second",
+      "turn_torque_N_m_second",
+      "power_electric_W_second",
+      "power_mechanical_W_second",
+      "power_joule_W_second",
+      "power_drag_W_second",
+      "heat_flux_W_second",
+      "temperature_K_second",
+      "voltage_motor_V_second",
+      "current_motor_A_second"
+    ],
+    "exact_reconstruct_from_source": true,
+    "parts": [
+      {
+        "file": "matched_derived_000.parquet",
+        "sha256": "b4dbb15fee6c3a81cc18fd9423739f23de8c3e247e6a53bf267eefb98ff67ae8",
+        "rows": 5000,
+        "bytes": 393849
+      },
+      {
+        "file": "matched_derived_001.parquet",
+        "sha256": "1e5c1f5fb660a0bb8cae00a8f51c373d5bf20a8490ecc78d67acbf8c8fad75af",
+        "rows": 5000,
+        "bytes": 414825
+      },
+      {
+        "file": "matched_derived_002.parquet",
+        "sha256": "4fd3e7e019fdc83a8ba2c73e0daa79278a09f8c9ff544730e7a4f47ca812263b",
+        "rows": 3386,
+        "bytes": 278733
+      }
+    ]
+  },
+  {
+    "folder": "stress_1s",
+    "source_csv_sha256": "902ff974c8ab2b6596bf2719b2a4333d30cc7cced25d9b88ca04f2e21c28bccb",
+    "derived_rows": 75589,
+    "omitted_columns": [
+      "kinetic_translation_J_first",
+      "kinetic_rotation_J_first",
+      "motor_force_N_first",
+      "turn_torque_N_m_first",
+      "power_electric_W_first",
+      "power_mechanical_W_first",
+      "power_joule_W_first",
+      "power_drag_W_first",
+      "heat_flux_W_first",
+      "temperature_K_first",
+      "voltage_motor_V_first",
+      "current_motor_A_first",
+      "kinetic_translation_J_second",
+      "kinetic_rotation_J_second",
+      "motor_force_N_second",
+      "turn_torque_N_m_second",
+      "power_electric_W_second",
+      "power_mechanical_W_second",
+      "power_joule_W_second",
+      "power_drag_W_second",
+      "heat_flux_W_second",
+      "temperature_K_second",
+      "voltage_motor_V_second",
+      "current_motor_A_second"
+    ],
+    "exact_reconstruct_from_source": true,
+    "parts": [
+      {
+        "file": "matched_derived_000.parquet",
+        "sha256": "3256bf6ccae88dc4cf986e59dca0f8206a0af4d8dcfeef5d967ea67a251c1437",
+        "rows": 5000,
+        "bytes": 449650
+      },
+      {
+        "file": "matched_derived_001.parquet",
+        "sha256": "ee4d9d7592e4c2adf0c755ece3b9d4093b8d0726fedc177c2e4315daaf2a0b51",
+        "rows": 5000,
+        "bytes": 472772
+      },
+      {
+        "file": "matched_derived_002.parquet",
+        "sha256": "baff9007fbc751948d03a197958d3a25f2a550e5d2dc2dbcb1c3055eab8ab792",
+        "rows": 5000,
+        "bytes": 419733
+      },
+      {
+        "file": "matched_derived_003.parquet",
+        "sha256": "6b97dee8343e84cdedd088083afcecc979c6e3cfd8bc8c78e584e8d046a18618",
+        "rows": 5000,
+        "bytes": 497183
+      },
+      {
+        "file": "matched_derived_004.parquet",
+        "sha256": "1467ecbb07dc25d6e90a5decbf7c7151550bbaf826f34c2893ed037c19498548",
+        "rows": 5000,
+        "bytes": 408074
+      },
+      {
+        "file": "matched_derived_005.parquet",
+        "sha256": "32f49dfcc10e8fa332d22249084aa02ecee12c614ccd228c002e34f43ed65b75",
+        "rows": 5000,
+        "bytes": 396569
+      },
+      {
+        "file": "matched_derived_006.parquet",
+        "sha256": "f1f9f16282d77a2c105dad46f66dcd2d762a18a7aaca81d9e01e2630169fd2af",
+        "rows": 5000,
+        "bytes": 458036
+      },
+      {
+        "file": "matched_derived_007.parquet",
+        "sha256": "d883166f63cfdfa2caee4bc1cdd78caab78337691b7659689ba653e136a2c82c",
+        "rows": 5000,
+        "bytes": 440986
+      },
+      {
+        "file": "matched_derived_008.parquet",
+        "sha256": "8e98568b91e305d6f9d2c14d993ba1e6352bbcd956ea239e666a297ffde4804a",
+        "rows": 5000,
+        "bytes": 407334
+      },
+      {
+        "file": "matched_derived_009.parquet",
+        "sha256": "980a84123dee97215cacf14f3bc539414105159f0cc9ef68128421aa82f8379b",
+        "rows": 5000,
+        "bytes": 454102
+      },
+      {
+        "file": "matched_derived_010.parquet",
+        "sha256": "ad4c09d14be4b9082c114817dc9a3da13557c142e419c9af22733f7dce887cb3",
+        "rows": 5000,
+        "bytes": 476792
+      },
+      {
+        "file": "matched_derived_011.parquet",
+        "sha256": "9cd49d37e0616e893b8d1d9a41cabad2eba2d8dd644c5f137fdd960ccda13529",
+        "rows": 5000,
+        "bytes": 467281
+      },
+      {
+        "file": "matched_derived_012.parquet",
+        "sha256": "37549e09110a505bec35dff52fefd8057bb69918604350804c6193fe68e36747",
+        "rows": 5000,
+        "bytes": 542719
+      },
+      {
+        "file": "matched_derived_013.parquet",
+        "sha256": "29d2d2b3a2e623c7efd6079bd77348e2572ed4a104aa45ab24883487bb199934",
+        "rows": 5000,
+        "bytes": 486337
+      },
+      {
+        "file": "matched_derived_014.parquet",
+        "sha256": "d6ed2ace2830f7a3509759a92f0075b04ed663e1b32111b1c97ba212b2f55600",
+        "rows": 5000,
+        "bytes": 408283
+      },
+      {
+        "file": "matched_derived_015.parquet",
+        "sha256": "401e845d44a8b46c8ebbe75849a63e8f615a762519009919a712109eaca5cb63",
+        "rows": 589,
+        "bytes": 110737
+      }
+    ]
+  },
+  {
+    "folder": "resultats",
+    "original": "cycles.csv",
+    "source_csv_sha256": "8c0a1d9bf8146283ff4329b24fefe66794c295dd29868c87db943e68dda08d50",
+    "derived_rows": 2493,
+    "omitted_columns": [],
+    "parts": [
+      {
+        "file": "cycles_derived_000.parquet",
+        "sha256": "f1311ce8a9ef3b0ee3fd5f16d06e10b7fa61de941dd1501d4ba1ccecefe5a610",
+        "rows": 2493,
+        "bytes": 473894
+      }
+    ]
+  },
+  {
+    "folder": "resultats",
+    "original": "cycle_shift_controls.csv.gz",
+    "source_csv_sha256": "bd826d964f5d2bc39aa57dc1d8bbbbffbe5cbd2efa9044452ca6401afe14854c",
+    "derived_rows": 29916,
+    "omitted_columns": [],
+    "parts": [
+      {
+        "file": "cycle_shift_controls_derived_000.parquet",
+        "sha256": "d812fc1b527f1710c8796702dca12e9ed77ee91331c57ec54a2a7b175d21087f",
+        "rows": 10000,
+        "bytes": 366617
+      },
+      {
+        "file": "cycle_shift_controls_derived_001.parquet",
+        "sha256": "f9e9b653ab0aafaef1b4fbeff0a10e21417679c871b9def8c1857fd8a9bcb0d2",
+        "rows": 10000,
+        "bytes": 365495
+      },
+      {
+        "file": "cycle_shift_controls_derived_002.parquet",
+        "sha256": "dfddaa7e9c21ae0e6a19668da1047951cc5377788a90aa6ccf1c113815662081",
+        "rows": 9916,
+        "bytes": 367510
+      }
+    ]
+  }
+]

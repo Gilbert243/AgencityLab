@@ -1,0 +1,8 @@
+{
+  "source_sha256": "6b0e76650db15e310aa8228a1d0ee95ccaaddd97aa83bfa2a0f3a2ba8c6bfbd2",
+  "trajectories": 38,
+  "pairs_total": 13386,
+  "opposite_pairs": 3327,
+  "eligible_trajectory_strata": 82,
+  "note": "Matched current classical measured state. Relative matching tolerance descriptive; not equality or causal proof. Future comparator not forecast. No independent or serial p-values."
+}
