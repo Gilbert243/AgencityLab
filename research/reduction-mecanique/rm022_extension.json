@@ -1,0 +1,696 @@
+{
+  "results": [
+    {
+      "noise": 0,
+      "split": "within",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9981634389273257,
+      "rmse": 0.00013246177517481445,
+      "pair_order": 0.9866666666666667,
+      "pairs": 450
+    },
+    {
+      "noise": 0,
+      "split": "within",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9696834602695924,
+      "rmse": 0.0005381801787696232,
+      "pair_order": 0.2511111111111111,
+      "pairs": 450
+    },
+    {
+      "noise": 0,
+      "split": "within",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.1443084383414852,
+      "rmse": 0.21868991954805062,
+      "pair_order": 0.5796460176991151,
+      "pairs": 452
+    },
+    {
+      "noise": 0,
+      "split": "within",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9992171518069894,
+      "rmse": 0.00661468118589651,
+      "pair_order": 0.7920353982300885,
+      "pairs": 452
+    },
+    {
+      "noise": 0,
+      "split": "nominal",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9985548869734577,
+      "rmse": 9.56881563399917e-05,
+      "pair_order": 0.9949874686716792,
+      "pairs": 399
+    },
+    {
+      "noise": 0,
+      "split": "nominal",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9705665745438083,
+      "rmse": 0.00043184478868055285,
+      "pair_order": 0.3032581453634085,
+      "pairs": 399
+    },
+    {
+      "noise": 0,
+      "split": "nominal",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.14641167950108958,
+      "rmse": 0.22935205553819077,
+      "pair_order": 0.7125,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "nominal",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9991530497023354,
+      "rmse": 0.007224492877570814,
+      "pair_order": 0.7625,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "slow_electric",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9963372551989854,
+      "rmse": 0.00010884854720488267,
+      "pair_order": 1.0,
+      "pairs": 395
+    },
+    {
+      "noise": 0,
+      "split": "slow_electric",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.8839774806316063,
+      "rmse": 0.0006126189864940827,
+      "pair_order": 0.21518987341772153,
+      "pairs": 395
+    },
+    {
+      "noise": 0,
+      "split": "slow_electric",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.022025968363131088,
+      "rmse": 0.18068834551926496,
+      "pair_order": 0.2675,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "slow_electric",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9250134486162047,
+      "rmse": 0.0500331873340848,
+      "pair_order": 0.64,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "strong_thermal",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.998263691157547,
+      "rmse": 0.00018207611295987998,
+      "pair_order": 0.965,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "strong_thermal",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.7976693274370726,
+      "rmse": 0.0019654877771418445,
+      "pair_order": 0.2075,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "strong_thermal",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": -0.12246988422652172,
+      "rmse": 0.2933360909562262,
+      "pair_order": 0.6975,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "strong_thermal",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9928369323279892,
+      "rmse": 0.02343298844600385,
+      "pair_order": 0.8325,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "fast_cooling",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9983888874009839,
+      "rmse": 9.217613978384203e-05,
+      "pair_order": 0.9798994974874372,
+      "pairs": 398
+    },
+    {
+      "noise": 0,
+      "split": "fast_cooling",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9511874489649715,
+      "rmse": 0.0005073659551447415,
+      "pair_order": 0.31155778894472363,
+      "pairs": 398
+    },
+    {
+      "noise": 0,
+      "split": "fast_cooling",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.16693505484798976,
+      "rmse": 0.23022309299764757,
+      "pair_order": 0.67,
+      "pairs": 400
+    },
+    {
+      "noise": 0,
+      "split": "fast_cooling",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9989270705306232,
+      "rmse": 0.008262187399122226,
+      "pair_order": 0.7375,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "within",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9779933451933945,
+      "rmse": 0.0004585269844127457,
+      "pair_order": 0.5488888888888889,
+      "pairs": 450
+    },
+    {
+      "noise": 0.0001,
+      "split": "within",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9514288942175061,
+      "rmse": 0.0006812035128778404,
+      "pair_order": 0.3933333333333333,
+      "pairs": 450
+    },
+    {
+      "noise": 0.0001,
+      "split": "within",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.052920657278691996,
+      "rmse": 0.23007176395499773,
+      "pair_order": 0.5221238938053098,
+      "pairs": 452
+    },
+    {
+      "noise": 0.0001,
+      "split": "within",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.971713975773078,
+      "rmse": 0.039760889789334085,
+      "pair_order": 0.5862831858407079,
+      "pairs": 452
+    },
+    {
+      "noise": 0.0001,
+      "split": "nominal",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9733044248835336,
+      "rmse": 0.00041126989452864985,
+      "pair_order": 0.5137844611528822,
+      "pairs": 399
+    },
+    {
+      "noise": 0.0001,
+      "split": "nominal",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9495768551819361,
+      "rmse": 0.0005652261462638451,
+      "pair_order": 0.46115288220551376,
+      "pairs": 399
+    },
+    {
+      "noise": 0.0001,
+      "split": "nominal",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.0843556791115544,
+      "rmse": 0.2375427652496776,
+      "pair_order": 0.53,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "nominal",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9854249246733461,
+      "rmse": 0.02996979751481769,
+      "pair_order": 0.585,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "slow_electric",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.89601723736557,
+      "rmse": 0.0005799625923966299,
+      "pair_order": 0.5088607594936709,
+      "pairs": 395
+    },
+    {
+      "noise": 0.0001,
+      "split": "slow_electric",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.8303420179643222,
+      "rmse": 0.000740809350125051,
+      "pair_order": 0.4607594936708861,
+      "pairs": 395
+    },
+    {
+      "noise": 0.0001,
+      "split": "slow_electric",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": -0.06781697770898476,
+      "rmse": 0.18880560834063956,
+      "pair_order": 0.5325,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "slow_electric",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.569651091739868,
+      "rmse": 0.11986070630393666,
+      "pair_order": 0.575,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "strong_thermal",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9787417976858346,
+      "rmse": 0.0006370928818208972,
+      "pair_order": 0.64,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "strong_thermal",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.8046973858634652,
+      "rmse": 0.0019310499735546156,
+      "pair_order": 0.38,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "strong_thermal",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": -0.14718567293434281,
+      "rmse": 0.29654800628728384,
+      "pair_order": 0.4775,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "strong_thermal",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9764778592554049,
+      "rmse": 0.0424635768499618,
+      "pair_order": 0.61,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "fast_cooling",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9716021294646892,
+      "rmse": 0.000386988854266947,
+      "pair_order": 0.5025125628140703,
+      "pairs": 398
+    },
+    {
+      "noise": 0.0001,
+      "split": "fast_cooling",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9098183246721858,
+      "rmse": 0.0006896277345654525,
+      "pair_order": 0.45226130653266333,
+      "pairs": 398
+    },
+    {
+      "noise": 0.0001,
+      "split": "fast_cooling",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.10414076887200119,
+      "rmse": 0.23874228205606923,
+      "pair_order": 0.4525,
+      "pairs": 400
+    },
+    {
+      "noise": 0.0001,
+      "split": "fast_cooling",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9355395545050159,
+      "rmse": 0.06404070519694466,
+      "pair_order": 0.565,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "within",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9473055467001382,
+      "rmse": 0.0007095293011088824,
+      "pair_order": 0.4711111111111111,
+      "pairs": 450
+    },
+    {
+      "noise": 0.001,
+      "split": "within",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9553533319552603,
+      "rmse": 0.0006531040999551646,
+      "pair_order": 0.38666666666666666,
+      "pairs": 450
+    },
+    {
+      "noise": 0.001,
+      "split": "within",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.07003064388628233,
+      "rmse": 0.227984047315382,
+      "pair_order": 0.5176991150442478,
+      "pairs": 452
+    },
+    {
+      "noise": 0.001,
+      "split": "within",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9642356134795204,
+      "rmse": 0.04470905908451569,
+      "pair_order": 0.5619469026548672,
+      "pairs": 452
+    },
+    {
+      "noise": 0.001,
+      "split": "nominal",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9523608158685711,
+      "rmse": 0.0005494009886303844,
+      "pair_order": 0.48621553884711777,
+      "pairs": 399
+    },
+    {
+      "noise": 0.001,
+      "split": "nominal",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9686151785931703,
+      "rmse": 0.0004459304305288279,
+      "pair_order": 0.39348370927318294,
+      "pairs": 399
+    },
+    {
+      "noise": 0.001,
+      "split": "nominal",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.04629112394758694,
+      "rmse": 0.24242997519136344,
+      "pair_order": 0.4675,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "nominal",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9836544047148086,
+      "rmse": 0.03173794298120438,
+      "pair_order": 0.5475,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "slow_electric",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.7497672264401523,
+      "rmse": 0.0008996869093418268,
+      "pair_order": 0.5012658227848101,
+      "pairs": 395
+    },
+    {
+      "noise": 0.001,
+      "split": "slow_electric",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.8291997297435495,
+      "rmse": 0.0007432990596774437,
+      "pair_order": 0.46582278481012657,
+      "pairs": 395
+    },
+    {
+      "noise": 0.001,
+      "split": "slow_electric",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": -0.1184517524290074,
+      "rmse": 0.19323024606564948,
+      "pair_order": 0.51,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "slow_electric",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.49241935082481425,
+      "rmse": 0.1301724288155272,
+      "pair_order": 0.5825,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "strong_thermal",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9684756222735976,
+      "rmse": 0.0007758231707767822,
+      "pair_order": 0.49,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "strong_thermal",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.7837898221998854,
+      "rmse": 0.0020317840738444644,
+      "pair_order": 0.3275,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "strong_thermal",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": -0.13802095752511523,
+      "rmse": 0.2953610895001599,
+      "pair_order": 0.5475,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "strong_thermal",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9699205238115288,
+      "rmse": 0.0480190192694931,
+      "pair_order": 0.5575,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "fast_cooling",
+      "target": "momentum",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.9300559767909277,
+      "rmse": 0.0006073385864055959,
+      "pair_order": 0.5,
+      "pairs": 398
+    },
+    {
+      "noise": 0.001,
+      "split": "fast_cooling",
+      "target": "momentum",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9205733828387003,
+      "rmse": 0.0006472001400078961,
+      "pair_order": 0.39949748743718594,
+      "pairs": 398
+    },
+    {
+      "noise": 0.001,
+      "split": "fast_cooling",
+      "target": "Joule",
+      "method": "raw_mech_corrected",
+      "d": 242,
+      "r2": 0.1037608166563545,
+      "rmse": 0.23879290443057966,
+      "pair_order": 0.525,
+      "pairs": 400
+    },
+    {
+      "noise": 0.001,
+      "split": "fast_cooling",
+      "target": "Joule",
+      "method": "hybrid",
+      "d": 12,
+      "r2": 0.9839361663351764,
+      "rmse": 0.0319693681992607,
+      "pair_order": 0.555,
+      "pairs": 400
+    }
+  ],
+  "taylor": [
+    {
+      "t": 0.01,
+      "median_relative": 0.007408952873011758,
+      "direction": 1.0
+    },
+    {
+      "t": 0.05,
+      "median_relative": 0.037573186096702224,
+      "direction": 0.999375
+    },
+    {
+      "t": 0.1,
+      "median_relative": 0.07686106363911231,
+      "direction": 0.999375
+    },
+    {
+      "t": 0.25,
+      "median_relative": 0.20645242945243913,
+      "direction": 0.99875
+    },
+    {
+      "t": 0.5,
+      "median_relative": 0.46751543146338104,
+      "direction": 0.99875
+    },
+    {
+      "t": 1.0,
+      "median_relative": 1.239528966156454,
+      "direction": 0.99875
+    }
+  ]
+}
