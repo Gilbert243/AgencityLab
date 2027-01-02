@@ -1,0 +1,16 @@
+{
+  "compatibilite": {
+    "triples": 3375,
+    "pairwiseNonempty": 405,
+    "globalEmpty": 4
+  },
+  "projection": {
+    "all": 225,
+    "proper": 94,
+    "criterion": 225
+  },
+  "fermeture": {
+    "matrices": 625,
+    "closed": 125
+  }
+}
