@@ -1,0 +1,15 @@
+{
+  "ambiguous_binary_margin_profiles": 45,
+  "context_pairs": 256,
+  "contract": "exact finite relation checks and DC ideal algebra, no real experiment",
+  "discrepancies": 0,
+  "distinct_binary_margin_profiles": 166,
+  "equal_margins_but_different_relation_ordered_pairs": 42,
+  "identical_port_testing_profiles": 256,
+  "parity_same_margins_as_cube": true,
+  "port_context_pair_checks": 65536,
+  "rational_resistor_cases": 16,
+  "relations_in_ambiguous_profiles": 135,
+  "ternary_relations": 256,
+  "union_equals_intersection": 16
+}
