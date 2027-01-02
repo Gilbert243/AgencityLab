@@ -1,0 +1,50 @@
+{
+  "binary_exact_label_checks": 2916,
+  "binary_value_histogram": {
+    "0": 1948,
+    "1": 576,
+    "2": 342,
+    "3": 48,
+    "4": 2
+  },
+  "contract": "finite undirected weighted interface graphs; cut weights declared structural costs, not energy",
+  "cycle_vs_two_triangles": {
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "edge_count": 6,
+    "node_count": 6,
+    "terminal_cut": [
+      2,
+      0
+    ]
+  },
+  "discrepancies": 0,
+  "individual_minima_not_composable": {
+    "individual": [
+      0,
+      0
+    ],
+    "joint": 1
+  },
+  "path_vs_star": {
+    "edge_count": 3,
+    "equal_cut_signature": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "node_count": 4,
+    "single_edge_deletions_disconnect": [
+      3,
+      2
+    ]
+  },
+  "triple_associativity_label_checks": 2048
+}
