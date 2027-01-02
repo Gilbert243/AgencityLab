@@ -1,0 +1,101 @@
+{
+  "checks": 50,
+  "results": [
+    {
+      "oppositeElectromagneticCost": null,
+      "territoire": "mécanique",
+      "W_J": "1/13125000",
+      "W_J_approx": 7.619047619047619e-8,
+      "ports_J": [
+        "1/13125000",
+        "0/1",
+        "0/1"
+      ],
+      "pathIntegralStorage_Js": "3/140000000"
+    },
+    {
+      "oppositeElectromagneticCost": null,
+      "territoire": "thermique",
+      "W_J": "1/55125",
+      "W_J_approx": 0.000018140589569160997,
+      "ports_J": [
+        "0/1",
+        "1/55125",
+        "0/1"
+      ],
+      "pathIntegralStorage_Js": "1/126000"
+    },
+    {
+      "oppositeElectromagneticCost": null,
+      "territoire": "mécanique+thermique",
+      "W_J": "5021/275625000",
+      "W_J_approx": 0.000018216780045351472,
+      "ports_J": [
+        "1/13125000",
+        "1/55125",
+        "0/1"
+      ],
+      "pathIntegralStorage_Js": "10027/1260000000"
+    },
+    {
+      "oppositeElectromagneticCost": null,
+      "territoire": "électromagnétique",
+      "W_J": "1/4375000",
+      "W_J_approx": 2.2857142857142858e-7,
+      "ports_J": [
+        "0/1",
+        "0/1",
+        "1/4375000"
+      ],
+      "pathIntegralStorage_Js": "1/10500000"
+    },
+    {
+      "oppositeElectromagneticCost": null,
+      "territoire": "mécanique+électromagnétique",
+      "W_J": "1/3281250",
+      "W_J_approx": 3.0476190476190477e-7,
+      "ports_J": [
+        "1/10500000",
+        "0/1",
+        "11/52500000"
+      ],
+      "pathIntegralStorage_Js": "7/60000000"
+    },
+    {
+      "oppositeElectromagneticCost": {
+        "W_J": "20147/1102500000",
+        "gap_J": "1/5250000",
+        "sameMarginalEnergyHistories": true
+      },
+      "territoire": "thermique+électromagnétique",
+      "W_J": "20357/1102500000",
+      "W_J_approx": 0.000018464399092970522,
+      "ports_J": [
+        "0/1",
+        "8021/441000000",
+        "29/105000000"
+      ],
+      "pathIntegralStorage_Js": "253/31500000"
+    },
+    {
+      "oppositeElectromagneticCost": {
+        "W_J": "20231/1102500000",
+        "gap_J": "1/5250000",
+        "sameMarginalEnergyHistories": true
+      },
+      "territoire": "mécanique+thermique+électromagnétique",
+      "W_J": "20441/1102500000",
+      "W_J_approx": 0.000018540589569160997,
+      "ports_J": [
+        "1/10500000",
+        "8021/441000000",
+        "9/35000000"
+      ],
+      "pathIntegralStorage_Js": "10147/1260000000"
+    }
+  ],
+  "conservative": {
+    "work_J": "0/1",
+    "integralKinetic_Js": "1/52500000"
+  }
+}

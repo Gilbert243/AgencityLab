@@ -1,0 +1,73 @@
+{
+  "integerTriples": 6754,
+  "commuting": 2974,
+  "noncommuting": 3780,
+  "positiveScalingChecks": 6754,
+  "congruenceChecks": 27016,
+  "singularCrossing": [
+    {
+      "t": -1,
+      "detForms": -96,
+      "commutatorNumerator": [
+        [
+          0,
+          -1536
+        ],
+        [
+          1536,
+          0
+        ]
+      ],
+      "sign": -1
+    },
+    {
+      "t": 0,
+      "detForms": 0,
+      "commutatorNumerator": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sign": 0
+    },
+    {
+      "t": 1,
+      "detForms": 96,
+      "commutatorNumerator": [
+        [
+          0,
+          1536
+        ],
+        [
+          -1536,
+          0
+        ]
+      ],
+      "sign": 1
+    }
+  ],
+  "history": {
+    "z": 0.36787944117144233,
+    "w11": 0.3408410484766329,
+    "w12": 0.12629022891382358,
+    "w22": 0.16809124072457832,
+    "determinant": 0.0413431728091974,
+    "terminalNull": {
+      "first": 1,
+      "second": -0.36787944117144233,
+      "terminal": 0,
+      "historyIntegral": 0.27067056647322546
+    },
+    "resetComparison": {
+      "historyIntegral": 0.7615127470288583,
+      "separateFromRest": 0.33618248144915663
+    },
+    "numericalCases": 25,
+    "maxMidpointError": 5.013855108870757e-9
+  }
+}

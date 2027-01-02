@@ -1,0 +1,41 @@
+{
+  "status": "exact rational checks, abstract linear systems; no physical validation or b estimates",
+  "witness_ranks": [
+    3,
+    4,
+    5,
+    5,
+    5
+  ],
+  "single_readings": {
+    "A": [
+      0,
+      0,
+      0
+    ],
+    "B": [
+      0,
+      0,
+      0
+    ]
+  },
+  "compositions": {
+    "A_after_B": [
+      1,
+      0,
+      0
+    ],
+    "B_after_A": [
+      0,
+      0,
+      0
+    ]
+  },
+  "checks": {
+    "families": 150,
+    "kernel_transport": 122,
+    "plateau": 593,
+    "gram_rank": 595,
+    "coordinate_covariance": 891
+  }
+}

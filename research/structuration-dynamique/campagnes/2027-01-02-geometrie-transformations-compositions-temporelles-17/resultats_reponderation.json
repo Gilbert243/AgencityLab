@@ -1,0 +1,13 @@
+{
+  "status": "Exact algebraic PSD test; not physical calibration",
+  "families": 75,
+  "positive_reweightings": 300,
+  "rank_histogram": {
+    "2:2": 12,
+    "2:0": 3,
+    "3:2": 15,
+    "4:4": 15,
+    "5:4": 15,
+    "6:6": 15
+  }
+}
