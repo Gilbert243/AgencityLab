@@ -1,0 +1,37 @@
+{
+  "sameK": {
+    "K_numerator": [
+      [
+        0,
+        -2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "K_denominator": 64,
+    "P1_output_numerator": [
+      2,
+      0
+    ],
+    "P2_output_numerator": [
+      4,
+      0
+    ],
+    "Q_output_numerator": [
+      4,
+      1
+    ],
+    "output_denominator": 8,
+    "storage_ratio_P1": "1/16",
+    "storage_ratio_P2": "1/4"
+  },
+  "mirror_checks": 5000,
+  "order_checks": 5000,
+  "self_real_checks": 25,
+  "isotropic_integer_matrices_tested": 625,
+  "isotropic_commuting": 5,
+  "isotropic_complex_commuting": 0,
+  "zeroK_active": true
+}

@@ -1,0 +1,165 @@
+{
+  "geometry": {
+    "transforms": 104,
+    "detNegative": 52,
+    "comparisons": 8424,
+    "labelExchanges": 104,
+    "arithmetic": "exact integer; P,Q numerator scale 8",
+    "J": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "ports": {
+    "pairs": 256,
+    "marginEqual": 58,
+    "marginEqualDistinct": 42,
+    "contextChecks": 4096,
+    "contextDistinguishes": 42,
+    "witness": {
+      "relation1": [
+        0,
+        3
+      ],
+      "relation2": [
+        1,
+        2
+      ],
+      "context": [
+        0,
+        3
+      ]
+    }
+  },
+  "mechanical": {
+    "flatA": {
+      "sign": 1,
+      "gravity_mm_s2": 0,
+      "samples": [
+        {
+          "t": 900,
+          "x_m": 4050,
+          "v_m_s": 9,
+          "kinetic_J": 40500
+        },
+        {
+          "t": 1800,
+          "x_m": 8100,
+          "v_m_s": 0,
+          "kinetic_J": 0
+        }
+      ],
+      "peak_K_J": 40500,
+      "max_abs_F_N": 10,
+      "positive_work_J": 40500,
+      "negative_work_J": -40500,
+      "net_work_J": 0,
+      "energyChecks": 1800
+    },
+    "flatB": {
+      "sign": -1,
+      "gravity_mm_s2": 0,
+      "samples": [
+        {
+          "t": 900,
+          "x_m": -4050,
+          "v_m_s": -9,
+          "kinetic_J": 40500
+        },
+        {
+          "t": 1800,
+          "x_m": -8100,
+          "v_m_s": 0,
+          "kinetic_J": 0
+        }
+      ],
+      "peak_K_J": 40500,
+      "max_abs_F_N": 10,
+      "positive_work_J": 40500,
+      "negative_work_J": -40500,
+      "net_work_J": 0,
+      "energyChecks": 1800
+    },
+    "gradeA": {
+      "sign": 1,
+      "gravity_mm_s2": 5,
+      "samples": [
+        {
+          "t": 900,
+          "x_m": 4050,
+          "v_m_s": 9,
+          "kinetic_J": 40500
+        },
+        {
+          "t": 1800,
+          "x_m": 8100,
+          "v_m_s": 0,
+          "kinetic_J": 0
+        }
+      ],
+      "peak_K_J": 40500,
+      "max_abs_F_N": 15,
+      "positive_work_J": 60750,
+      "negative_work_J": -20250,
+      "net_work_J": 40500,
+      "energyChecks": 1800
+    },
+    "gradeB": {
+      "sign": -1,
+      "gravity_mm_s2": 5,
+      "samples": [
+        {
+          "t": 900,
+          "x_m": -4050,
+          "v_m_s": -9,
+          "kinetic_J": 40500
+        },
+        {
+          "t": 1800,
+          "x_m": -8100,
+          "v_m_s": 0,
+          "kinetic_J": 0
+        }
+      ],
+      "peak_K_J": 40500,
+      "max_abs_F_N": 15,
+      "positive_work_J": 20250,
+      "negative_work_J": -60750,
+      "net_work_J": -40500,
+      "energyChecks": 1800
+    },
+    "mirroredGrade": {
+      "sign": -1,
+      "gravity_mm_s2": -5,
+      "samples": [
+        {
+          "t": 900,
+          "x_m": -4050,
+          "v_m_s": -9,
+          "kinetic_J": 40500
+        },
+        {
+          "t": 1800,
+          "x_m": -8100,
+          "v_m_s": 0,
+          "kinetic_J": 0
+        }
+      ],
+      "peak_K_J": 40500,
+      "max_abs_F_N": 15,
+      "positive_work_J": 60750,
+      "negative_work_J": -20250,
+      "net_work_J": 40500,
+      "energyChecks": 1800
+    },
+    "budget_J": 50000,
+    "totalBalanceChecks": 9000,
+    "classification": "ideal imposed trajectory; positive mechanical work budget, not measured fuel/electrical energy"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "vectors": 25,
+  "isometries": 8,
+  "transport": 5000,
+  "conjugations": 625,
+  "nonreal": 496,
+  "diag": 25,
+  "bound": 625,
+  "fixedUnderReversal": 129,
+  "example": [
+    7,
+    1
+  ],
+  "reflected": [
+    7,
+    1
+  ],
+  "orderReversed": [
+    7,
+    -1
+  ]
+}
